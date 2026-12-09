@@ -1,0 +1,3036 @@
+{
+  "seed": 39,
+  "scenario": "Margalla Traders \u2014 fictional general store, Islamabad (SAMPLE)",
+  "service": "P39 Data Cleansing Automation Pack \u2014 the scheduled pipeline: watch folder -> clean -> before/after report + run log (P35 proved the one-off service).",
+  "weeks": {
+    "week1": {
+      "dates": "2026-11-02 to 2026-11-08",
+      "planted_defects": {
+        "exact_duplicate": [
+          {
+            "sale_id": "WEEK1-0096",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0082",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0130",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0315",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0138",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0209",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0022",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0383",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0400",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0372",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0183",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK1-0342",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          }
+        ],
+        "fuzzy_duplicate": [
+          {
+            "sale_id": "WEEK1-D001",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK1-0468 (order ORD-WEEK1-0147), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK1-0468"
+          },
+          {
+            "sale_id": "WEEK1-D002",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK1-0014 (order ORD-WEEK1-0040), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK1-0014"
+          },
+          {
+            "sale_id": "WEEK1-D003",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK1-0276 (order ORD-WEEK1-0070), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK1-0276"
+          },
+          {
+            "sale_id": "WEEK1-D004",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK1-0254 (order ORD-WEEK1-0357), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK1-0254"
+          },
+          {
+            "sale_id": "WEEK1-D005",
+            "week": "week1",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK1-0126 (order ORD-WEEK1-0194), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK1-0126"
+          }
+        ],
+        "product_variant": [
+          {
+            "sale_id": "WEEK1-0329",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "non-stick cookware set",
+            "canonical_value": "Non-stick Cookware Set"
+          },
+          {
+            "sale_id": "WEEK1-0030",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "CURTAIN SET",
+            "canonical_value": "Curtain Set"
+          },
+          {
+            "sale_id": "WEEK1-0445",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "basmati rice 5kg",
+            "canonical_value": "Basmati Rice 5kg"
+          },
+          {
+            "sale_id": "WEEK1-0578",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Hair  Oil",
+            "canonical_value": "Hair Oil"
+          },
+          {
+            "sale_id": "WEEK1-0371",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Pressure  Cooker",
+            "canonical_value": "Pressure Cooker"
+          },
+          {
+            "sale_id": "WEEK1-0245",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "MEN KURTA",
+            "canonical_value": "Men Kurta"
+          },
+          {
+            "sale_id": "WEEK1-0585",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "PRESSURE COOKER",
+            "canonical_value": "Pressure Cooker"
+          },
+          {
+            "sale_id": "WEEK1-0129",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "winter shawl",
+            "canonical_value": "Winter Shawl"
+          },
+          {
+            "sale_id": "WEEK1-0557",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Tea  500g",
+            "canonical_value": "Tea 500g"
+          },
+          {
+            "sale_id": "WEEK1-0050",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "PERFUME 100ML",
+            "canonical_value": "Perfume 100ml"
+          },
+          {
+            "sale_id": "WEEK1-0404",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "KIDS SUIT",
+            "canonical_value": "Kids Suit"
+          },
+          {
+            "sale_id": "WEEK1-0071",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "dinner set 32pc",
+            "canonical_value": "Dinner Set 32pc"
+          },
+          {
+            "sale_id": "WEEK1-0480",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "LED  TV  43in",
+            "canonical_value": "LED TV 43in"
+          },
+          {
+            "sale_id": "WEEK1-0482",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "DINNER SET 32PC",
+            "canonical_value": "Dinner Set 32pc"
+          },
+          {
+            "sale_id": "WEEK1-0470",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Atta  10kg",
+            "canonical_value": "Atta 10kg"
+          },
+          {
+            "sale_id": "WEEK1-0398",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "SOFA COVER SET",
+            "canonical_value": "Sofa Cover Set"
+          },
+          {
+            "sale_id": "WEEK1-0227",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Shampoo 1 L",
+            "canonical_value": "Shampoo 1L"
+          },
+          {
+            "sale_id": "WEEK1-0538",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Perfume  100ml",
+            "canonical_value": "Perfume 100ml"
+          },
+          {
+            "sale_id": "WEEK1-0438",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Cooking  Oil  5L",
+            "canonical_value": "Cooking Oil 5L"
+          },
+          {
+            "sale_id": "WEEK1-0422",
+            "week": "week1",
+            "field": "product",
+            "raw_value": "Winter  Shawl",
+            "canonical_value": "Winter Shawl"
+          }
+        ],
+        "category_variant": [
+          {
+            "sale_id": "WEEK1-0239",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "ELECTRONICS",
+            "canonical_value": "Electronics"
+          },
+          {
+            "sale_id": "WEEK1-0336",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "Beauty and Care",
+            "canonical_value": "Beauty & Care"
+          },
+          {
+            "sale_id": "WEEK1-0094",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "groceries",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK1-0098",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "Clothing ",
+            "canonical_value": "Clothing"
+          },
+          {
+            "sale_id": "WEEK1-0433",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "Clothing ",
+            "canonical_value": "Clothing"
+          },
+          {
+            "sale_id": "WEEK1-0047",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "groceries",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK1-0361",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "GROCERIES",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK1-0142",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "CLOTHING",
+            "canonical_value": "Clothing"
+          },
+          {
+            "sale_id": "WEEK1-0406",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "groceries",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK1-0029",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "home & kitchen",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK1-0425",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "Home and Kitchen",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK1-0349",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "Groceries ",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK1-0384",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "CLOTHING",
+            "canonical_value": "Clothing"
+          },
+          {
+            "sale_id": "WEEK1-0266",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "groceries",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK1-0457",
+            "week": "week1",
+            "field": "category",
+            "raw_value": "GROCERIES",
+            "canonical_value": "Groceries"
+          }
+        ],
+        "city_variant": [
+          {
+            "sale_id": "WEEK1-0240",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "Karachi ",
+            "canonical_value": "Karachi"
+          },
+          {
+            "sale_id": "WEEK1-0335",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "Islamabad ",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK1-0186",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "rawalpindi",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK1-0188",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "rawalpindi",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK1-0074",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "Lahore ",
+            "canonical_value": "Lahore"
+          },
+          {
+            "sale_id": "WEEK1-0424",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "islamabad",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK1-0122",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "islamabad",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK1-0274",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "Rawalpindi ",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK1-0307",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "RAWALPINDI",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK1-0505",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "lahore",
+            "canonical_value": "Lahore"
+          },
+          {
+            "sale_id": "WEEK1-0069",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "peshawar",
+            "canonical_value": "Peshawar"
+          },
+          {
+            "sale_id": "WEEK1-0483",
+            "week": "week1",
+            "field": "city",
+            "raw_value": "ISLAMABAD",
+            "canonical_value": "Islamabad"
+          }
+        ],
+        "date_format": [
+          {
+            "sale_id": "WEEK1-0100",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "03/11/2026",
+            "canonical_value": "2026-11-03",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0303",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "05 Nov 2026",
+            "canonical_value": "2026-11-05",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0172",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "04/11/2026",
+            "canonical_value": "2026-11-04",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0153",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "03 Nov 2026",
+            "canonical_value": "2026-11-03",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0053",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "02/11/2026",
+            "canonical_value": "2026-11-02",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0504",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "07 Nov 2026",
+            "canonical_value": "2026-11-07",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0495",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "07/11/2026",
+            "canonical_value": "2026-11-07",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0494",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "07 Nov 2026",
+            "canonical_value": "2026-11-07",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0415",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "06/11/2026",
+            "canonical_value": "2026-11-06",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0509",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "07 Nov 2026",
+            "canonical_value": "2026-11-07",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0284",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "05/11/2026",
+            "canonical_value": "2026-11-05",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0036",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "02 Nov 2026",
+            "canonical_value": "2026-11-02",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0434",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "06/11/2026",
+            "canonical_value": "2026-11-06",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0566",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "08 Nov 2026",
+            "canonical_value": "2026-11-08",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK1-0040",
+            "week": "week1",
+            "field": "sale_date",
+            "raw_value": "02/11/2026",
+            "canonical_value": "2026-11-02",
+            "format": "DD/MM/YYYY"
+          }
+        ],
+        "amount_as_text": [
+          {
+            "sale_id": "WEEK1-0057",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 19,317",
+            "canonical_value": 19317
+          },
+          {
+            "sale_id": "WEEK1-0168",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "13,482",
+            "canonical_value": 13482
+          },
+          {
+            "sale_id": "WEEK1-0437",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "7,742",
+            "canonical_value": 7742
+          },
+          {
+            "sale_id": "WEEK1-0286",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "3,050",
+            "canonical_value": 3050
+          },
+          {
+            "sale_id": "WEEK1-0207",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 3,032",
+            "canonical_value": 3032
+          },
+          {
+            "sale_id": "WEEK1-0193",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 5,584",
+            "canonical_value": 5584
+          },
+          {
+            "sale_id": "WEEK1-0097",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 1,629",
+            "canonical_value": 1629
+          },
+          {
+            "sale_id": "WEEK1-0540",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "45,430",
+            "canonical_value": 45430
+          },
+          {
+            "sale_id": "WEEK1-0600",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 7,978",
+            "canonical_value": 7978
+          },
+          {
+            "sale_id": "WEEK1-0357",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 1,181",
+            "canonical_value": 1181
+          },
+          {
+            "sale_id": "WEEK1-0201",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 48,624",
+            "canonical_value": 48624
+          },
+          {
+            "sale_id": "WEEK1-0544",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "4,874",
+            "canonical_value": 4874
+          },
+          {
+            "sale_id": "WEEK1-0008",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "3,876",
+            "canonical_value": 3876
+          },
+          {
+            "sale_id": "WEEK1-0278",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 5,514",
+            "canonical_value": 5514
+          },
+          {
+            "sale_id": "WEEK1-0230",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "4,874",
+            "canonical_value": 4874
+          },
+          {
+            "sale_id": "WEEK1-0061",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "4,108",
+            "canonical_value": 4108
+          },
+          {
+            "sale_id": "WEEK1-0277",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "56,903",
+            "canonical_value": 56903
+          },
+          {
+            "sale_id": "WEEK1-0392",
+            "week": "week1",
+            "field": "line_amount_pkr",
+            "raw_value": "1,006",
+            "canonical_value": 1006
+          }
+        ],
+        "qty_as_text": [
+          {
+            "sale_id": "WEEK1-0527",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0564",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0202",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK1-0099",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "3 pcs",
+            "canonical_value": 3
+          },
+          {
+            "sale_id": "WEEK1-0235",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0510",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0461",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0396",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK1-0076",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0337",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK1-0301",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK1-0427",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK1-0212",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "3 pcs",
+            "canonical_value": 3
+          },
+          {
+            "sale_id": "WEEK1-0412",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK1-0442",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          }
+        ],
+        "phone_format": [
+          {
+            "sale_id": "WEEK1-0273",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0331.8136113",
+            "canonical_value": "0331-8136113"
+          },
+          {
+            "sale_id": "WEEK1-0086",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0389.8627674",
+            "canonical_value": "0389-8627674"
+          },
+          {
+            "sale_id": "WEEK1-0080",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "03306038811",
+            "canonical_value": "0330-6038811"
+          },
+          {
+            "sale_id": "WEEK1-0293",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0310.3115095",
+            "canonical_value": "0310-3115095"
+          },
+          {
+            "sale_id": "WEEK1-0369",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "+92 366 4495845",
+            "canonical_value": "0366-4495845"
+          },
+          {
+            "sale_id": "WEEK1-0379",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "03758646534",
+            "canonical_value": "0375-8646534"
+          },
+          {
+            "sale_id": "WEEK1-0475",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0348.3383364",
+            "canonical_value": "0348-3383364"
+          },
+          {
+            "sale_id": "WEEK1-0449",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "+92 310 7351077",
+            "canonical_value": "0310-7351077"
+          },
+          {
+            "sale_id": "WEEK1-0160",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "+92 389 2177379",
+            "canonical_value": "0389-2177379"
+          },
+          {
+            "sale_id": "WEEK1-0107",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0397 6005342",
+            "canonical_value": "0397-6005342"
+          },
+          {
+            "sale_id": "WEEK1-0268",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0326.6312783",
+            "canonical_value": "0326-6312783"
+          },
+          {
+            "sale_id": "WEEK1-0577",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0340.1146822",
+            "canonical_value": "0340-1146822"
+          },
+          {
+            "sale_id": "WEEK1-0489",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "03258399273",
+            "canonical_value": "0325-8399273"
+          },
+          {
+            "sale_id": "WEEK1-0352",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0313.6157174",
+            "canonical_value": "0313-6157174"
+          },
+          {
+            "sale_id": "WEEK1-0414",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "+92 388 4612278",
+            "canonical_value": "0388-4612278"
+          },
+          {
+            "sale_id": "WEEK1-0518",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0326.6717218",
+            "canonical_value": "0326-6717218"
+          },
+          {
+            "sale_id": "WEEK1-0269",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "03224684359",
+            "canonical_value": "0322-4684359"
+          },
+          {
+            "sale_id": "WEEK1-0199",
+            "week": "week1",
+            "field": "phone",
+            "raw_value": "0375.8646534",
+            "canonical_value": "0375-8646534"
+          }
+        ],
+        "email_invalid": [
+          {
+            "sale_id": "WEEK1-0417",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0359",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0567",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0507",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0221",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0477",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "ahmed@",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0343",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "no-email",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK1-0112",
+            "week": "week1",
+            "field": "email",
+            "raw_value": "ali.gmail.com",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          }
+        ],
+        "whitespace": [
+          {
+            "sale_id": "WEEK1-0464",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Imran Hussain '",
+            "canonical_value": "Imran Hussain"
+          },
+          {
+            "sale_id": "WEEK1-0165",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Arslan Chaudhry'",
+            "canonical_value": "Arslan Chaudhry"
+          },
+          {
+            "sale_id": "WEEK1-0395",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Rabia Ahmed'",
+            "canonical_value": "Rabia Ahmed"
+          },
+          {
+            "sale_id": "WEEK1-0551",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "'Hamza Khan '",
+            "canonical_value": "Hamza Khan"
+          },
+          {
+            "sale_id": "WEEK1-0365",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "'Fatima Warraich '",
+            "canonical_value": "Fatima Warraich"
+          },
+          {
+            "sale_id": "WEEK1-0311",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Hira Chaudhry '",
+            "canonical_value": "Hira Chaudhry"
+          },
+          {
+            "sale_id": "WEEK1-0146",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Rabia Raza'",
+            "canonical_value": "Rabia Raza"
+          },
+          {
+            "sale_id": "WEEK1-0132",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Noor Malik'",
+            "canonical_value": "Noor Malik"
+          },
+          {
+            "sale_id": "WEEK1-0173",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "'Fatima Warraich '",
+            "canonical_value": "Fatima Warraich"
+          },
+          {
+            "sale_id": "WEEK1-0403",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "'Ali Awan '",
+            "canonical_value": "Ali Awan"
+          },
+          {
+            "sale_id": "WEEK1-0430",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Usman Gill'",
+            "canonical_value": "Usman Gill"
+          },
+          {
+            "sale_id": "WEEK1-0502",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Noor Khan '",
+            "canonical_value": "Noor Khan"
+          },
+          {
+            "sale_id": "WEEK1-0291",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Omar Butt'",
+            "canonical_value": "Omar Butt"
+          },
+          {
+            "sale_id": "WEEK1-0147",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Imran Ahmed'",
+            "canonical_value": "Imran Ahmed"
+          },
+          {
+            "sale_id": "WEEK1-0524",
+            "week": "week1",
+            "field": "customer_name",
+            "raw_value": "' Fatima Raza '",
+            "canonical_value": "Fatima Raza"
+          }
+        ],
+        "missing_qty_price": [
+          {
+            "sale_id": "WEEK1-0319",
+            "week": "week1",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK1-0190",
+            "week": "week1",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK1-0019",
+            "week": "week1",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK1-0006",
+            "week": "week1",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK1-0487",
+            "week": "week1",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          }
+        ],
+        "negative_qty_return": [
+          {
+            "sale_id": "WEEK1-0402",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "qty -2",
+            "action": "kept as a return, flagged return_flag=1"
+          },
+          {
+            "sale_id": "WEEK1-0162",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "qty -1",
+            "action": "kept as a return, flagged return_flag=1"
+          },
+          {
+            "sale_id": "WEEK1-0024",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "qty -1",
+            "action": "kept as a return, flagged return_flag=1"
+          },
+          {
+            "sale_id": "WEEK1-0512",
+            "week": "week1",
+            "field": "qty",
+            "raw_value": "qty -2",
+            "action": "kept as a return, flagged return_flag=1"
+          }
+        ]
+      },
+      "counts": {
+        "rows_in_file": 617,
+        "base_sale_lines": 600,
+        "rows_quarantined": 5,
+        "rows_clean": 595,
+        "total_defects": 162,
+        "exact_duplicate": 12,
+        "fuzzy_duplicate": 5,
+        "product_variant": 20,
+        "category_variant": 15,
+        "city_variant": 12,
+        "date_format": 15,
+        "amount_as_text": 18,
+        "qty_as_text": 15,
+        "phone_format": 18,
+        "email_invalid": 8,
+        "whitespace": 15,
+        "missing_qty_price": 5,
+        "negative_qty_return": 4,
+        "duplicates_removed": 17,
+        "field_defect_rows": 145
+      },
+      "totals": {
+        "revenue_before_pkr": 6459301.0,
+        "revenue_after_pkr": 6290403.0,
+        "duplicate_revenue_pkr": 168898.0,
+        "revenue_bridge_check_pkr": 6290403.0
+      }
+    },
+    "week2": {
+      "dates": "2026-11-09 to 2026-11-15",
+      "planted_defects": {
+        "exact_duplicate": [
+          {
+            "sale_id": "WEEK2-0337",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0134",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0225",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0461",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0052",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0408",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0552",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0271",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0146",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK2-0051",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          }
+        ],
+        "fuzzy_duplicate": [
+          {
+            "sale_id": "WEEK2-D001",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK2-0399 (order ORD-WEEK2-0116), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK2-0399"
+          },
+          {
+            "sale_id": "WEEK2-D002",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK2-0265 (order ORD-WEEK2-0263), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK2-0265"
+          },
+          {
+            "sale_id": "WEEK2-D003",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK2-0464 (order ORD-WEEK2-0101), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK2-0464"
+          },
+          {
+            "sale_id": "WEEK2-D004",
+            "week": "week2",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK2-0334 (order ORD-WEEK2-0182), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK2-0334"
+          }
+        ],
+        "product_variant": [
+          {
+            "sale_id": "WEEK2-0082",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "Face  Cream",
+            "canonical_value": "Face Cream"
+          },
+          {
+            "sale_id": "WEEK2-0117",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "perfume 100ml",
+            "canonical_value": "Perfume 100ml"
+          },
+          {
+            "sale_id": "WEEK2-0014",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "non-stick cookware set",
+            "canonical_value": "Non-stick Cookware Set"
+          },
+          {
+            "sale_id": "WEEK2-0595",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "CURTAIN SET",
+            "canonical_value": "Curtain Set"
+          },
+          {
+            "sale_id": "WEEK2-0184",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "NON-STICK COOKWARE SET",
+            "canonical_value": "Non-stick Cookware Set"
+          },
+          {
+            "sale_id": "WEEK2-0573",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "ceiling fan",
+            "canonical_value": "Ceiling Fan"
+          },
+          {
+            "sale_id": "WEEK2-0106",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "led tv 43in",
+            "canonical_value": "LED TV 43in"
+          },
+          {
+            "sale_id": "WEEK2-0293",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "WINTER SHAWL",
+            "canonical_value": "Winter Shawl"
+          },
+          {
+            "sale_id": "WEEK2-0397",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "Basmati  Rice  5kg",
+            "canonical_value": "Basmati Rice 5kg"
+          },
+          {
+            "sale_id": "WEEK2-0607",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "microwave oven",
+            "canonical_value": "Microwave Oven"
+          },
+          {
+            "sale_id": "WEEK2-0046",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "WINTER SHAWL",
+            "canonical_value": "Winter Shawl"
+          },
+          {
+            "sale_id": "WEEK2-0579",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "Winter  Shawl",
+            "canonical_value": "Winter Shawl"
+          },
+          {
+            "sale_id": "WEEK2-0453",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "Sofa  Cover  Set",
+            "canonical_value": "Sofa Cover Set"
+          },
+          {
+            "sale_id": "WEEK2-0194",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "Kurti  2pc",
+            "canonical_value": "Kurti 2pc"
+          },
+          {
+            "sale_id": "WEEK2-0511",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "face cream",
+            "canonical_value": "Face Cream"
+          },
+          {
+            "sale_id": "WEEK2-0170",
+            "week": "week2",
+            "field": "product",
+            "raw_value": "Atta  10kg",
+            "canonical_value": "Atta 10kg"
+          }
+        ],
+        "category_variant": [
+          {
+            "sale_id": "WEEK2-0483",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "ELECTRONICS",
+            "canonical_value": "Electronics"
+          },
+          {
+            "sale_id": "WEEK2-0063",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "home & kitchen",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK2-0565",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "Home & Kitchen ",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK2-0137",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "Beauty & Care ",
+            "canonical_value": "Beauty & Care"
+          },
+          {
+            "sale_id": "WEEK2-0500",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "HOME & KITCHEN",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK2-0450",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "Groceries ",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK2-0186",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "Home & Kitchen ",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK2-0512",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "Beauty and Care",
+            "canonical_value": "Beauty & Care"
+          },
+          {
+            "sale_id": "WEEK2-0270",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "ELECTRONICS",
+            "canonical_value": "Electronics"
+          },
+          {
+            "sale_id": "WEEK2-0438",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "Beauty & Care ",
+            "canonical_value": "Beauty & Care"
+          },
+          {
+            "sale_id": "WEEK2-0218",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "beauty & care",
+            "canonical_value": "Beauty & Care"
+          },
+          {
+            "sale_id": "WEEK2-0005",
+            "week": "week2",
+            "field": "category",
+            "raw_value": "beauty & care",
+            "canonical_value": "Beauty & Care"
+          }
+        ],
+        "city_variant": [
+          {
+            "sale_id": "WEEK2-0257",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "rawalpindi",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK2-0261",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "PESHAWAR",
+            "canonical_value": "Peshawar"
+          },
+          {
+            "sale_id": "WEEK2-0519",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "RAWALPINDI",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK2-0061",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "Lahore ",
+            "canonical_value": "Lahore"
+          },
+          {
+            "sale_id": "WEEK2-0481",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "islamabad",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK2-0302",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "Islamabad ",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK2-0301",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "Islamabad ",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK2-0420",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "LAHORE",
+            "canonical_value": "Lahore"
+          },
+          {
+            "sale_id": "WEEK2-0325",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "ISLAMABAD",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK2-0041",
+            "week": "week2",
+            "field": "city",
+            "raw_value": "Islamabad ",
+            "canonical_value": "Islamabad"
+          }
+        ],
+        "date_format": [
+          {
+            "sale_id": "WEEK2-0032",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "09/11/2026",
+            "canonical_value": "2026-11-09",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0425",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "13 Nov 2026",
+            "canonical_value": "2026-11-13",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0537",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "15/11/2026",
+            "canonical_value": "2026-11-15",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0437",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "13 Nov 2026",
+            "canonical_value": "2026-11-13",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0612",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "15/11/2026",
+            "canonical_value": "2026-11-15",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0571",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "15 Nov 2026",
+            "canonical_value": "2026-11-15",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0201",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "11/11/2026",
+            "canonical_value": "2026-11-11",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0321",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "12 Nov 2026",
+            "canonical_value": "2026-11-12",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0593",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "15/11/2026",
+            "canonical_value": "2026-11-15",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0143",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "10 Nov 2026",
+            "canonical_value": "2026-11-10",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0422",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "13/11/2026",
+            "canonical_value": "2026-11-13",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK2-0463",
+            "week": "week2",
+            "field": "sale_date",
+            "raw_value": "14 Nov 2026",
+            "canonical_value": "2026-11-14",
+            "format": "D Mon YYYY"
+          }
+        ],
+        "amount_as_text": [
+          {
+            "sale_id": "WEEK2-0340",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 20,249",
+            "canonical_value": 20249
+          },
+          {
+            "sale_id": "WEEK2-0222",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "11,670",
+            "canonical_value": 11670
+          },
+          {
+            "sale_id": "WEEK2-0037",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 2,601",
+            "canonical_value": 2601
+          },
+          {
+            "sale_id": "WEEK2-0178",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 9,307",
+            "canonical_value": 9307
+          },
+          {
+            "sale_id": "WEEK2-0480",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "2,085",
+            "canonical_value": 2085
+          },
+          {
+            "sale_id": "WEEK2-0343",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 3,504",
+            "canonical_value": 3504
+          },
+          {
+            "sale_id": "WEEK2-0077",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 4,470",
+            "canonical_value": 4470
+          },
+          {
+            "sale_id": "WEEK2-0127",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "46,903",
+            "canonical_value": 46903
+          },
+          {
+            "sale_id": "WEEK2-0309",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 2,512",
+            "canonical_value": 2512
+          },
+          {
+            "sale_id": "WEEK2-0216",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 11,910",
+            "canonical_value": 11910
+          },
+          {
+            "sale_id": "WEEK2-0211",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "1,362",
+            "canonical_value": 1362
+          },
+          {
+            "sale_id": "WEEK2-0107",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "5,222",
+            "canonical_value": 5222
+          },
+          {
+            "sale_id": "WEEK2-0551",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 23,018",
+            "canonical_value": 23018
+          },
+          {
+            "sale_id": "WEEK2-0385",
+            "week": "week2",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 2,378",
+            "canonical_value": 2378
+          }
+        ],
+        "qty_as_text": [
+          {
+            "sale_id": "WEEK2-0094",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK2-0535",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "3 pcs",
+            "canonical_value": 3
+          },
+          {
+            "sale_id": "WEEK2-0381",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK2-0205",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK2-0264",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK2-0504",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "4 pcs",
+            "canonical_value": 4
+          },
+          {
+            "sale_id": "WEEK2-0164",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK2-0026",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK2-0040",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "3 pcs",
+            "canonical_value": 3
+          },
+          {
+            "sale_id": "WEEK2-0568",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK2-0506",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK2-0429",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          }
+        ],
+        "phone_format": [
+          {
+            "sale_id": "WEEK2-0068",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "0369 9859047",
+            "canonical_value": "0369-9859047"
+          },
+          {
+            "sale_id": "WEEK2-0599",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "+92 376 1502904",
+            "canonical_value": "0376-1502904"
+          },
+          {
+            "sale_id": "WEEK2-0474",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "03331925680",
+            "canonical_value": "0333-1925680"
+          },
+          {
+            "sale_id": "WEEK2-0241",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "+92 321 6320132",
+            "canonical_value": "0321-6320132"
+          },
+          {
+            "sale_id": "WEEK2-0196",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "0317.9987596",
+            "canonical_value": "0317-9987596"
+          },
+          {
+            "sale_id": "WEEK2-0323",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "0371 5968829",
+            "canonical_value": "0371-5968829"
+          },
+          {
+            "sale_id": "WEEK2-0345",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "0394.4730446",
+            "canonical_value": "0394-4730446"
+          },
+          {
+            "sale_id": "WEEK2-0087",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "03934154540",
+            "canonical_value": "0393-4154540"
+          },
+          {
+            "sale_id": "WEEK2-0079",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "0392 6577580",
+            "canonical_value": "0392-6577580"
+          },
+          {
+            "sale_id": "WEEK2-0266",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "03758646534",
+            "canonical_value": "0375-8646534"
+          },
+          {
+            "sale_id": "WEEK2-0296",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "+92 364 8281424",
+            "canonical_value": "0364-8281424"
+          },
+          {
+            "sale_id": "WEEK2-0613",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "0356.2355251",
+            "canonical_value": "0356-2355251"
+          },
+          {
+            "sale_id": "WEEK2-0466",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "+92 356 5756703",
+            "canonical_value": "0356-5756703"
+          },
+          {
+            "sale_id": "WEEK2-0350",
+            "week": "week2",
+            "field": "phone",
+            "raw_value": "03415781291",
+            "canonical_value": "0341-5781291"
+          }
+        ],
+        "email_invalid": [
+          {
+            "sale_id": "WEEK2-0363",
+            "week": "week2",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK2-0583",
+            "week": "week2",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK2-0538",
+            "week": "week2",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK2-0189",
+            "week": "week2",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK2-0235",
+            "week": "week2",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK2-0255",
+            "week": "week2",
+            "field": "email",
+            "raw_value": "ahmed@",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          }
+        ],
+        "whitespace": [
+          {
+            "sale_id": "WEEK2-0316",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "'Sana Ansari '",
+            "canonical_value": "Sana Ansari"
+          },
+          {
+            "sale_id": "WEEK2-0578",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Ali Ali '",
+            "canonical_value": "Ali Ali"
+          },
+          {
+            "sale_id": "WEEK2-0016",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Bilal Ali '",
+            "canonical_value": "Bilal Ali"
+          },
+          {
+            "sale_id": "WEEK2-0151",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Imran Abbasi '",
+            "canonical_value": "Imran Abbasi"
+          },
+          {
+            "sale_id": "WEEK2-0112",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Rabia Siddiqui'",
+            "canonical_value": "Rabia Siddiqui"
+          },
+          {
+            "sale_id": "WEEK2-0509",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Danish Gill'",
+            "canonical_value": "Danish Gill"
+          },
+          {
+            "sale_id": "WEEK2-0097",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Amna Ali'",
+            "canonical_value": "Amna Ali"
+          },
+          {
+            "sale_id": "WEEK2-0160",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Ali Ali'",
+            "canonical_value": "Ali Ali"
+          },
+          {
+            "sale_id": "WEEK2-0531",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Hamza Ansari'",
+            "canonical_value": "Hamza Ansari"
+          },
+          {
+            "sale_id": "WEEK2-0268",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "'Hassan Chaudhry '",
+            "canonical_value": "Hassan Chaudhry"
+          },
+          {
+            "sale_id": "WEEK2-0091",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Ahmed Abbasi '",
+            "canonical_value": "Ahmed Abbasi"
+          },
+          {
+            "sale_id": "WEEK2-0003",
+            "week": "week2",
+            "field": "customer_name",
+            "raw_value": "' Khadija Awan '",
+            "canonical_value": "Khadija Awan"
+          }
+        ],
+        "missing_qty_price": [
+          {
+            "sale_id": "WEEK2-0604",
+            "week": "week2",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK2-0580",
+            "week": "week2",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK2-0171",
+            "week": "week2",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK2-0542",
+            "week": "week2",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          }
+        ],
+        "negative_qty_return": [
+          {
+            "sale_id": "WEEK2-0584",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "qty -2",
+            "action": "kept as a return, flagged return_flag=1"
+          },
+          {
+            "sale_id": "WEEK2-0615",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "qty -2",
+            "action": "kept as a return, flagged return_flag=1"
+          },
+          {
+            "sale_id": "WEEK2-0327",
+            "week": "week2",
+            "field": "qty",
+            "raw_value": "qty -2",
+            "action": "kept as a return, flagged return_flag=1"
+          }
+        ]
+      },
+      "counts": {
+        "rows_in_file": 634,
+        "base_sale_lines": 620,
+        "rows_quarantined": 4,
+        "rows_clean": 616,
+        "total_defects": 129,
+        "exact_duplicate": 10,
+        "fuzzy_duplicate": 4,
+        "product_variant": 16,
+        "category_variant": 12,
+        "city_variant": 10,
+        "date_format": 12,
+        "amount_as_text": 14,
+        "qty_as_text": 12,
+        "phone_format": 14,
+        "email_invalid": 6,
+        "whitespace": 12,
+        "missing_qty_price": 4,
+        "negative_qty_return": 3,
+        "duplicates_removed": 14,
+        "field_defect_rows": 115
+      },
+      "totals": {
+        "revenue_before_pkr": 6261692.0,
+        "revenue_after_pkr": 6148779.0,
+        "duplicate_revenue_pkr": 112913.0,
+        "revenue_bridge_check_pkr": 6148779.0
+      }
+    },
+    "week3": {
+      "dates": "2026-11-16 to 2026-11-22",
+      "planted_defects": {
+        "exact_duplicate": [
+          {
+            "sale_id": "WEEK3-0274",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0312",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0228",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0366",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0484",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0420",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0466",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          },
+          {
+            "sale_id": "WEEK3-0227",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "identical copy of the same sale_id",
+            "action": "removed \u2014 first occurrence kept"
+          }
+        ],
+        "fuzzy_duplicate": [
+          {
+            "sale_id": "WEEK3-D001",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK3-0419 (order ORD-WEEK3-0173), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK3-0419"
+          },
+          {
+            "sale_id": "WEEK3-D002",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK3-0430 (order ORD-WEEK3-0208), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK3-0430"
+          },
+          {
+            "sale_id": "WEEK3-D003",
+            "week": "week3",
+            "field": "(whole row)",
+            "raw_value": "same sale as WEEK3-0607 (order ORD-WEEK3-0233), different casing/spacing",
+            "action": "removed \u2014 first occurrence kept",
+            "original_sale_id": "WEEK3-0607"
+          }
+        ],
+        "product_variant": [
+          {
+            "sale_id": "WEEK3-0589",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "microwave oven",
+            "canonical_value": "Microwave Oven"
+          },
+          {
+            "sale_id": "WEEK3-0469",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "AIR COOLER",
+            "canonical_value": "Air Cooler"
+          },
+          {
+            "sale_id": "WEEK3-0088",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "ATTA 10KG",
+            "canonical_value": "Atta 10kg"
+          },
+          {
+            "sale_id": "WEEK3-0379",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "Sugar  5kg",
+            "canonical_value": "Sugar 5kg"
+          },
+          {
+            "sale_id": "WEEK3-0240",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "MEN KURTA",
+            "canonical_value": "Men Kurta"
+          },
+          {
+            "sale_id": "WEEK3-0108",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "KIDS SUIT",
+            "canonical_value": "Kids Suit"
+          },
+          {
+            "sale_id": "WEEK3-0449",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "CURTAIN SET",
+            "canonical_value": "Curtain Set"
+          },
+          {
+            "sale_id": "WEEK3-0012",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "curtain set",
+            "canonical_value": "Curtain Set"
+          },
+          {
+            "sale_id": "WEEK3-0318",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "Air  Cooler",
+            "canonical_value": "Air Cooler"
+          },
+          {
+            "sale_id": "WEEK3-0534",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "ceiling fan",
+            "canonical_value": "Ceiling Fan"
+          },
+          {
+            "sale_id": "WEEK3-0276",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "Perfume  100ml",
+            "canonical_value": "Perfume 100ml"
+          },
+          {
+            "sale_id": "WEEK3-0034",
+            "week": "week3",
+            "field": "product",
+            "raw_value": "dinner set 32pc",
+            "canonical_value": "Dinner Set 32pc"
+          }
+        ],
+        "category_variant": [
+          {
+            "sale_id": "WEEK3-0500",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "Beauty and Care",
+            "canonical_value": "Beauty & Care"
+          },
+          {
+            "sale_id": "WEEK3-0005",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "electronics",
+            "canonical_value": "Electronics"
+          },
+          {
+            "sale_id": "WEEK3-0028",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "Groceries ",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK3-0114",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "CLOTHING",
+            "canonical_value": "Clothing"
+          },
+          {
+            "sale_id": "WEEK3-0313",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "Home and Kitchen",
+            "canonical_value": "Home & Kitchen"
+          },
+          {
+            "sale_id": "WEEK3-0456",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "ELECTRONICS",
+            "canonical_value": "Electronics"
+          },
+          {
+            "sale_id": "WEEK3-0221",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "GROCERIES",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK3-0298",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "Electronics ",
+            "canonical_value": "Electronics"
+          },
+          {
+            "sale_id": "WEEK3-0271",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "groceries",
+            "canonical_value": "Groceries"
+          },
+          {
+            "sale_id": "WEEK3-0115",
+            "week": "week3",
+            "field": "category",
+            "raw_value": "Clothing ",
+            "canonical_value": "Clothing"
+          }
+        ],
+        "city_variant": [
+          {
+            "sale_id": "WEEK3-0268",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "KARACHI",
+            "canonical_value": "Karachi"
+          },
+          {
+            "sale_id": "WEEK3-0207",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "lahore",
+            "canonical_value": "Lahore"
+          },
+          {
+            "sale_id": "WEEK3-0099",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "peshawar",
+            "canonical_value": "Peshawar"
+          },
+          {
+            "sale_id": "WEEK3-0139",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "ISLAMABAD",
+            "canonical_value": "Islamabad"
+          },
+          {
+            "sale_id": "WEEK3-0556",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "RAWALPINDI",
+            "canonical_value": "Rawalpindi"
+          },
+          {
+            "sale_id": "WEEK3-0078",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "Lahore ",
+            "canonical_value": "Lahore"
+          },
+          {
+            "sale_id": "WEEK3-0557",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "PESHAWAR",
+            "canonical_value": "Peshawar"
+          },
+          {
+            "sale_id": "WEEK3-0116",
+            "week": "week3",
+            "field": "city",
+            "raw_value": "lahore",
+            "canonical_value": "Lahore"
+          }
+        ],
+        "date_format": [
+          {
+            "sale_id": "WEEK3-0311",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "19/11/2026",
+            "canonical_value": "2026-11-19",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0533",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "21 Nov 2026",
+            "canonical_value": "2026-11-21",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0244",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "18/11/2026",
+            "canonical_value": "2026-11-18",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0293",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "19 Nov 2026",
+            "canonical_value": "2026-11-19",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0164",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "17/11/2026",
+            "canonical_value": "2026-11-17",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0502",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "21 Nov 2026",
+            "canonical_value": "2026-11-21",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0333",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "19/11/2026",
+            "canonical_value": "2026-11-19",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0132",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "17 Nov 2026",
+            "canonical_value": "2026-11-17",
+            "format": "D Mon YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0405",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "20/11/2026",
+            "canonical_value": "2026-11-20",
+            "format": "DD/MM/YYYY"
+          },
+          {
+            "sale_id": "WEEK3-0294",
+            "week": "week3",
+            "field": "sale_date",
+            "raw_value": "19 Nov 2026",
+            "canonical_value": "2026-11-19",
+            "format": "D Mon YYYY"
+          }
+        ],
+        "amount_as_text": [
+          {
+            "sale_id": "WEEK3-0520",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "7,692",
+            "canonical_value": 7692
+          },
+          {
+            "sale_id": "WEEK3-0059",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "6,936",
+            "canonical_value": 6936
+          },
+          {
+            "sale_id": "WEEK3-0594",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 9,610",
+            "canonical_value": 9610
+          },
+          {
+            "sale_id": "WEEK3-0224",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 3,394",
+            "canonical_value": 3394
+          },
+          {
+            "sale_id": "WEEK3-0310",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 3,659",
+            "canonical_value": 3659
+          },
+          {
+            "sale_id": "WEEK3-0280",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "3,442",
+            "canonical_value": 3442
+          },
+          {
+            "sale_id": "WEEK3-0576",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "1,816",
+            "canonical_value": 1816
+          },
+          {
+            "sale_id": "WEEK3-0344",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 6,864",
+            "canonical_value": 6864
+          },
+          {
+            "sale_id": "WEEK3-0202",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 48,849",
+            "canonical_value": 48849
+          },
+          {
+            "sale_id": "WEEK3-0604",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "3,284",
+            "canonical_value": 3284
+          },
+          {
+            "sale_id": "WEEK3-0561",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "Rs. 47,940",
+            "canonical_value": 47940
+          },
+          {
+            "sale_id": "WEEK3-0395",
+            "week": "week3",
+            "field": "line_amount_pkr",
+            "raw_value": "5,896",
+            "canonical_value": 5896
+          }
+        ],
+        "qty_as_text": [
+          {
+            "sale_id": "WEEK3-0628",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK3-0522",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK3-0161",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK3-0084",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK3-0040",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK3-0452",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "3 pcs",
+            "canonical_value": 3
+          },
+          {
+            "sale_id": "WEEK3-0580",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          },
+          {
+            "sale_id": "WEEK3-0076",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK3-0327",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "1 pcs",
+            "canonical_value": 1
+          },
+          {
+            "sale_id": "WEEK3-0637",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "2 pcs",
+            "canonical_value": 2
+          }
+        ],
+        "phone_format": [
+          {
+            "sale_id": "WEEK3-0073",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "03565480546",
+            "canonical_value": "0356-5480546"
+          },
+          {
+            "sale_id": "WEEK3-0107",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0374 1945026",
+            "canonical_value": "0374-1945026"
+          },
+          {
+            "sale_id": "WEEK3-0214",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0336.1606660",
+            "canonical_value": "0336-1606660"
+          },
+          {
+            "sale_id": "WEEK3-0046",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0366.4537328",
+            "canonical_value": "0366-4537328"
+          },
+          {
+            "sale_id": "WEEK3-0291",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0338.5453301",
+            "canonical_value": "0338-5453301"
+          },
+          {
+            "sale_id": "WEEK3-0006",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0362.4838055",
+            "canonical_value": "0362-4838055"
+          },
+          {
+            "sale_id": "WEEK3-0103",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0350 9922143",
+            "canonical_value": "0350-9922143"
+          },
+          {
+            "sale_id": "WEEK3-0570",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0310 2291970",
+            "canonical_value": "0310-2291970"
+          },
+          {
+            "sale_id": "WEEK3-0306",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "+92 312 2928916",
+            "canonical_value": "0312-2928916"
+          },
+          {
+            "sale_id": "WEEK3-0320",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "+92 318 7835019",
+            "canonical_value": "0318-7835019"
+          },
+          {
+            "sale_id": "WEEK3-0133",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "03763127016",
+            "canonical_value": "0376-3127016"
+          },
+          {
+            "sale_id": "WEEK3-0260",
+            "week": "week3",
+            "field": "phone",
+            "raw_value": "0329 6214183",
+            "canonical_value": "0329-6214183"
+          }
+        ],
+        "email_invalid": [
+          {
+            "sale_id": "WEEK3-0512",
+            "week": "week3",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK3-0030",
+            "week": "week3",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK3-0015",
+            "week": "week3",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK3-0143",
+            "week": "week3",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          },
+          {
+            "sale_id": "WEEK3-0176",
+            "week": "week3",
+            "field": "email",
+            "raw_value": "(blank)",
+            "action": "blank in the clean file \u2014 an email is never invented"
+          }
+        ],
+        "whitespace": [
+          {
+            "sale_id": "WEEK3-0383",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "' Saad Ansari '",
+            "canonical_value": "Saad Ansari"
+          },
+          {
+            "sale_id": "WEEK3-0458",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "'Waqas Ahmed '",
+            "canonical_value": "Waqas Ahmed"
+          },
+          {
+            "sale_id": "WEEK3-0038",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "' Fatima Khan'",
+            "canonical_value": "Fatima Khan"
+          },
+          {
+            "sale_id": "WEEK3-0045",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "' Hira Chaudhry'",
+            "canonical_value": "Hira Chaudhry"
+          },
+          {
+            "sale_id": "WEEK3-0162",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "'Zainab Awan '",
+            "canonical_value": "Zainab Awan"
+          },
+          {
+            "sale_id": "WEEK3-0024",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "' Shahid Ahmed'",
+            "canonical_value": "Shahid Ahmed"
+          },
+          {
+            "sale_id": "WEEK3-0538",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "'Rizwan Ali '",
+            "canonical_value": "Rizwan Ali"
+          },
+          {
+            "sale_id": "WEEK3-0596",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "' Ali Ali '",
+            "canonical_value": "Ali Ali"
+          },
+          {
+            "sale_id": "WEEK3-0241",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "' Nadia Malik '",
+            "canonical_value": "Nadia Malik"
+          },
+          {
+            "sale_id": "WEEK3-0455",
+            "week": "week3",
+            "field": "customer_name",
+            "raw_value": "'Zainab Butt '",
+            "canonical_value": "Zainab Butt"
+          }
+        ],
+        "missing_qty_price": [
+          {
+            "sale_id": "WEEK3-0346",
+            "week": "week3",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK3-0281",
+            "week": "week3",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          },
+          {
+            "sale_id": "WEEK3-0258",
+            "week": "week3",
+            "field": "qty / line_amount_pkr",
+            "raw_value": "qty blank; line_amount_pkr blank",
+            "action": "quarantined \u2014 never invented"
+          }
+        ],
+        "negative_qty_return": [
+          {
+            "sale_id": "WEEK3-0120",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "qty -1",
+            "action": "kept as a return, flagged return_flag=1"
+          },
+          {
+            "sale_id": "WEEK3-0211",
+            "week": "week3",
+            "field": "qty",
+            "raw_value": "qty -1",
+            "action": "kept as a return, flagged return_flag=1"
+          }
+        ]
+      },
+      "counts": {
+        "rows_in_file": 651,
+        "base_sale_lines": 640,
+        "rows_quarantined": 3,
+        "rows_clean": 637,
+        "total_defects": 105,
+        "exact_duplicate": 8,
+        "fuzzy_duplicate": 3,
+        "product_variant": 12,
+        "category_variant": 10,
+        "city_variant": 8,
+        "date_format": 10,
+        "amount_as_text": 12,
+        "qty_as_text": 10,
+        "phone_format": 12,
+        "email_invalid": 5,
+        "whitespace": 10,
+        "missing_qty_price": 3,
+        "negative_qty_return": 2,
+        "duplicates_removed": 11,
+        "field_defect_rows": 94
+      },
+      "totals": {
+        "revenue_before_pkr": 6924763.0,
+        "revenue_after_pkr": 6757055.0,
+        "duplicate_revenue_pkr": 167708.0,
+        "revenue_bridge_check_pkr": 6757055.0
+      }
+    }
+  },
+  "counts": {
+    "rows_in_file": 1902,
+    "base_sale_lines": 1860,
+    "duplicates_removed": 42,
+    "total_defects": 396,
+    "rows_quarantined": 12,
+    "rows_clean": 1848,
+    "revenue_before_pkr": 19645756.0,
+    "revenue_after_pkr": 19196237.0,
+    "duplicate_revenue_pkr": 449519.0,
+    "exact_duplicate": 30,
+    "fuzzy_duplicate": 12,
+    "product_variant": 48,
+    "category_variant": 37,
+    "city_variant": 30,
+    "date_format": 37,
+    "amount_as_text": 44,
+    "qty_as_text": 37,
+    "phone_format": 44,
+    "email_invalid": 19,
+    "whitespace": 37,
+    "missing_qty_price": 12,
+    "negative_qty_return": 9
+  },
+  "totals": {
+    "revenue_before_pkr": 19645756.0,
+    "revenue_after_pkr": 19196237.0,
+    "duplicate_revenue_pkr": 449519.0,
+    "revenue_bridge_check_pkr": 19196237.0,
+    "dictionary_rows": 153
+  }
+}

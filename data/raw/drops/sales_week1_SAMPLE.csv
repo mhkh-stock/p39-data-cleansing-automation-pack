@@ -1,0 +1,618 @@
+sale_id,sale_date,order_id,customer_id,customer_name,phone,email,channel,product,category,city,qty,unit_price_pkr,line_amount_pkr
+WEEK1-0001,2026-11-02,ORD-WEEK1-0001,CUST-250,Mahnoor Khan,0370-5265457,mahnoor.khan250@gmail.com,Store,Perfume 100ml,Beauty & Care,Rawalpindi,1,3995,3995
+WEEK1-0002,2026-11-02,ORD-WEEK1-0006,CUST-073,Danish Hussain,0399-8169507,danish.hussain73@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,46256,46256
+WEEK1-0003,2026-11-02,ORD-WEEK1-0007,CUST-105,Imran Ansari,0366-4495845,imran.ansari105@gmail.com,WhatsApp,Microwave Oven,Electronics,Lahore,1,22087,22087
+WEEK1-0004,2026-11-02,ORD-WEEK1-0012,CUST-383,Bilal Sheikh,0393-2617266,bilal.sheikh383@gmail.com,WhatsApp,Atta 10kg,Groceries,Islamabad,3,1150,3450
+WEEK1-0005,2026-11-02,ORD-WEEK1-0012,CUST-383,Bilal Sheikh,0393-2617266,bilal.sheikh383@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,9051,9051
+WEEK1-0006,2026-11-02,ORD-WEEK1-0013,CUST-013,Arslan Abbasi,0375-2479018,arslan.abbasi13@gmail.com,Online,Winter Shawl,Clothing,Islamabad,,2823,
+WEEK1-0007,2026-11-02,ORD-WEEK1-0017,CUST-186,Faisal Abbasi,0371-1884191,faisal.abbasi186@gmail.com,Store,Kurti 2pc,Clothing,Islamabad,1,3872,3872
+WEEK1-0008,2026-11-02,ORD-WEEK1-0018,CUST-327,Mehwish Chaudhry,0354-4826180,mehwish.chaudhry327@gmail.com,WhatsApp,Kids Suit,Clothing,Peshawar,2,1938,"3,876"
+WEEK1-0009,2026-11-02,ORD-WEEK1-0019,CUST-235,Zainab Malik,0332-9445098,zainab.malik235@gmail.com,Store,Sugar 5kg,Groceries,Rawalpindi,3,594,1782
+WEEK1-0010,2026-11-02,ORD-WEEK1-0022,CUST-083,Waqas Ali,0346-6563124,waqas.ali83@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,1,658,658
+WEEK1-0011,2026-11-02,ORD-WEEK1-0023,CUST-342,Arslan Hussain,0330-4743039,arslan.hussain342@gmail.com,WhatsApp,Ceiling Fan,Electronics,Lahore,1,10108,10108
+WEEK1-0012,2026-11-02,ORD-WEEK1-0030,CUST-235,Zainab Malik,0332-9445098,zainab.malik235@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,2,3041,6082
+WEEK1-0013,2026-11-02,ORD-WEEK1-0034,CUST-399,Rabia Hussain,0356-5234482,rabia.hussain399@gmail.com,Store,Shampoo 1L,Beauty & Care,Islamabad,3,1194,3582
+WEEK1-0014,2026-11-02,ORD-WEEK1-0040,CUST-066,Waqas Khan,0330-6038811,waqas.khan66@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Karachi,2,11523,23046
+WEEK1-0015,2026-11-02,ORD-WEEK1-0055,CUST-062,Waqas Abbasi,0339-3510885,waqas.abbasi62@gmail.com,Store,Shampoo 1L,Beauty & Care,Karachi,1,1238,1238
+WEEK1-0016,2026-11-02,ORD-WEEK1-0060,CUST-377,Omar Gill,0317-9987596,omar.gill377@gmail.com,WhatsApp,Microwave Oven,Electronics,Karachi,1,25219,25219
+WEEK1-0017,2026-11-02,ORD-WEEK1-0064,CUST-033,Bilal Abbasi,0388-2002166,bilal.abbasi33@gmail.com,WhatsApp,LED TV 43in,Electronics,Karachi,1,49155,49155
+WEEK1-0018,2026-11-02,ORD-WEEK1-0071,CUST-139,Sana Malik,0394-8748824,sana.malik139@gmail.com,Online,Ghee 5kg,Groceries,Islamabad,1,3426,3426
+WEEK1-0019,2026-11-02,ORD-WEEK1-0078,CUST-305,Amna Hussain,0377-4921843,amna.hussain305@gmail.com,Store,Face Cream,Beauty & Care,Rawalpindi,,1703,
+WEEK1-0020,2026-11-02,ORD-WEEK1-0080,CUST-336,Usman Chaudhry,0384-2317308,usman.chaudhry336@gmail.com,Store,Kurti 2pc,Clothing,Lahore,1,3722,3722
+WEEK1-0021,2026-11-02,ORD-WEEK1-0085,CUST-391,Hamza Butt,0321-6320132,hamza.butt391@gmail.com,Online,Perfume 100ml,Beauty & Care,Islamabad,1,4302,4302
+WEEK1-0022,2026-11-02,ORD-WEEK1-0088,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Rawalpindi,2,1232,2464
+WEEK1-0023,2026-11-02,ORD-WEEK1-0089,CUST-237,Nadia Awan,0343-2691308,nadia.awan237@gmail.com,Online,Kids Suit,Clothing,Islamabad,2,2195,4390
+WEEK1-0024,2026-11-02,ORD-WEEK1-0093,CUST-213,Faisal Awan,0365-1305548,faisal.awan213@gmail.com,WhatsApp,Ghee 5kg,Groceries,Islamabad,-1,3543,-3543
+WEEK1-0025,2026-11-02,ORD-WEEK1-0096,CUST-022,Fatima Ali,0368-8611653,fatima.ali22@gmail.com,Online,Atta 10kg,Groceries,Peshawar,1,1136,1136
+WEEK1-0026,2026-11-02,ORD-WEEK1-0098,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,3,1253,3759
+WEEK1-0027,2026-11-02,ORD-WEEK1-0102,CUST-012,Saad Qureshi,0340-2663644,saad.qureshi12@gmail.com,Online,Pressure Cooker,Home & Kitchen,Islamabad,2,6720,13440
+WEEK1-0028,2026-11-02,ORD-WEEK1-0104,CUST-293,Hamza Chaudhry,0316-4361351,hamza.chaudhry293@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Peshawar,1,12828,12828
+WEEK1-0029,2026-11-02,ORD-WEEK1-0107,CUST-266,Omar Abbasi,0344-6002363,omar.abbasi266@gmail.com,Online,Non-stick Cookware Set,home & kitchen,Islamabad,1,8664,8664
+WEEK1-0030,2026-11-02,ORD-WEEK1-0110,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,CURTAIN SET,Home & Kitchen,Rawalpindi,1,5095,5095
+WEEK1-0031,2026-11-02,ORD-WEEK1-0112,CUST-220,Amna Ali,0360-8006563,amna.ali220@gmail.com,Online,Curtain Set,Home & Kitchen,Peshawar,1,5057,5057
+WEEK1-0032,2026-11-02,ORD-WEEK1-0121,CUST-215,Amna Awan,0395-2123856,amna.awan215@gmail.com,Online,LED TV 43in,Electronics,Lahore,1,43137,43137
+WEEK1-0033,2026-11-02,ORD-WEEK1-0122,CUST-099,Mehwish Ali,0350-8191948,mehwish.ali99@gmail.com,WhatsApp,Microwave Oven,Electronics,Lahore,1,26352,26352
+WEEK1-0034,2026-11-02,ORD-WEEK1-0123,CUST-351,Fatima Hussain,0378-8994887,fatima.hussain351@gmail.com,Store,Tea 500g,Groceries,Peshawar,1,641,641
+WEEK1-0035,2026-11-02,ORD-WEEK1-0130,CUST-274,Mehwish Ansari,0361-8311202,mehwish.ansari274@gmail.com,Online,LED TV 43in,Electronics,Lahore,1,47539,47539
+WEEK1-0036,02 Nov 2026,ORD-WEEK1-0131,CUST-018,Arslan Sheikh,0374-4177801,arslan.sheikh18@gmail.com,Online,Atta 10kg,Groceries,Peshawar,2,1128,2256
+WEEK1-0037,2026-11-02,ORD-WEEK1-0131,CUST-018,Arslan Sheikh,0374-4177801,arslan.sheikh18@gmail.com,Online,Air Cooler,Electronics,Peshawar,1,19843,19843
+WEEK1-0038,2026-11-02,ORD-WEEK1-0141,CUST-201,Bilal Chaudhry,0378-9941812,bilal.chaudhry201@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,13528,13528
+WEEK1-0039,2026-11-02,ORD-WEEK1-0143,CUST-155,Bilal Chaudhry,0382-2889235,bilal.chaudhry155@gmail.com,Store,Air Cooler,Electronics,Peshawar,1,17650,17650
+WEEK1-0040,02/11/2026,ORD-WEEK1-0149,CUST-376,Rizwan Ali,0310-3115095,rizwan.ali376@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Islamabad,1,12503,12503
+WEEK1-0041,2026-11-02,ORD-WEEK1-0153,CUST-070,Ahmed Butt,0390-6939139,ahmed.butt70@gmail.com,Store,Perfume 100ml,Beauty & Care,Lahore,2,4362,8724
+WEEK1-0042,2026-11-02,ORD-WEEK1-0155,CUST-076,Arslan Chaudhry,0385-5670867,arslan.chaudhry76@gmail.com,Online,Atta 10kg,Groceries,Karachi,3,1264,3792
+WEEK1-0043,2026-11-02,ORD-WEEK1-0156,CUST-059,Hassan Chaudhry,0315-6698496,hassan.chaudhry59@gmail.com,Online,Air Cooler,Electronics,Rawalpindi,1,20068,20068
+WEEK1-0044,2026-11-02,ORD-WEEK1-0159,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,12178,24356
+WEEK1-0045,2026-11-02,ORD-WEEK1-0163,CUST-316,Ahmed Abbasi,0324-3906870,ahmed.abbasi316@gmail.com,Store,LED TV 43in,Electronics,Islamabad,1,44672,44672
+WEEK1-0046,2026-11-02,ORD-WEEK1-0170,CUST-026,Saad Abbasi,0326-6717218,saad.abbasi26@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Peshawar,2,8616,17232
+WEEK1-0047,2026-11-02,ORD-WEEK1-0181,CUST-008,Waqas Malik,0393-4154540,waqas.malik8@gmail.com,Store,Sugar 5kg,groceries,Karachi,3,638,1914
+WEEK1-0048,2026-11-02,ORD-WEEK1-0184,CUST-346,Faisal Hussain,0376-7380407,faisal.hussain346@gmail.com,Store,Basmati Rice 5kg,Groceries,Rawalpindi,1,1386,1386
+WEEK1-0049,2026-11-02,ORD-WEEK1-0185,CUST-122,Rabia Ahmed,0337-4368257,rabia.ahmed122@gmail.com,Store,Ceiling Fan,Electronics,Karachi,2,9154,18308
+WEEK1-0050,2026-11-02,ORD-WEEK1-0188,CUST-188,Khadija Butt,0386-2717103,khadija.butt188@gmail.com,WhatsApp,PERFUME 100ML,Beauty & Care,Islamabad,2,4143,8286
+WEEK1-0051,2026-11-02,ORD-WEEK1-0198,CUST-340,Usman Gill,0386-6935173,usman.gill340@gmail.com,Store,Atta 10kg,Groceries,Islamabad,3,1119,3357
+WEEK1-0052,2026-11-02,ORD-WEEK1-0209,CUST-091,Hassan Ali,0322-8965876,hassan.ali91@gmail.com,Store,Atta 10kg,Groceries,Lahore,3,1067,3201
+WEEK1-0053,02/11/2026,ORD-WEEK1-0209,CUST-091,Hassan Ali,0322-8965876,hassan.ali91@gmail.com,Store,Air Cooler,Electronics,Lahore,1,18299,18299
+WEEK1-0054,2026-11-02,ORD-WEEK1-0218,CUST-283,Danish Ahmed,0366-3537367,danish.ahmed283@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Lahore,2,4284,8568
+WEEK1-0055,2026-11-02,ORD-WEEK1-0221,CUST-069,Hira Qureshi,0344-2797548,hira.qureshi69@gmail.com,Store,Kurti 2pc,Clothing,Islamabad,1,3701,3701
+WEEK1-0056,2026-11-02,ORD-WEEK1-0223,CUST-315,Maryam Malik,0365-9791081,maryam.malik315@gmail.com,Online,Face Cream,Beauty & Care,Islamabad,2,1661,3322
+WEEK1-0057,2026-11-02,ORD-WEEK1-0240,CUST-040,Talha Chaudhry,0391-3842497,talha.chaudhry40@gmail.com,Online,Air Cooler,Electronics,Islamabad,1,19317,"Rs. 19,317"
+WEEK1-0058,2026-11-02,ORD-WEEK1-0241,CUST-260,Sara Chaudhry,0328-5437659,sara.chaudhry260@gmail.com,Online,Tea 500g,Groceries,Peshawar,3,668,2004
+WEEK1-0059,2026-11-02,ORD-WEEK1-0248,CUST-126,Fatima Malik,0315-2028079,fatima.malik126@gmail.com,Online,Smartphone 5G,Electronics,Islamabad,1,54318,54318
+WEEK1-0060,2026-11-02,ORD-WEEK1-0251,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,1,3485,3485
+WEEK1-0061,2026-11-02,ORD-WEEK1-0255,CUST-305,Amna Hussain,0377-4921843,amna.hussain305@gmail.com,WhatsApp,Kids Suit,Clothing,Rawalpindi,2,2054,"4,108"
+WEEK1-0062,2026-11-02,ORD-WEEK1-0259,CUST-245,Sara Ansari,0387-7456753,sara.ansari245@gmail.com,Online,Formal Shirt,Clothing,Islamabad,1,3022,3022
+WEEK1-0063,2026-11-02,ORD-WEEK1-0264,CUST-053,Bilal Abbasi,0334-7039252,bilal.abbasi53@gmail.com,Store,Curtain Set,Home & Kitchen,Rawalpindi,1,5152,5152
+WEEK1-0064,2026-11-02,ORD-WEEK1-0268,CUST-133,Maryam Hussain,0398-8522631,maryam.hussain133@gmail.com,WhatsApp,Men Kurta,Clothing,Islamabad,2,3176,6352
+WEEK1-0065,2026-11-02,ORD-WEEK1-0269,CUST-240,Ahmed Hussain,0378-7860314,ahmed.hussain240@gmail.com,Store,Curtain Set,Home & Kitchen,Peshawar,2,5385,10770
+WEEK1-0066,2026-11-02,ORD-WEEK1-0284,CUST-395,Hassan Qureshi,0331-8136113,hassan.qureshi395@gmail.com,Store,Ghee 5kg,Groceries,Karachi,2,3713,7426
+WEEK1-0067,2026-11-02,ORD-WEEK1-0316,CUST-213,Faisal Awan,0365-1305548,faisal.awan213@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Islamabad,1,11927,11927
+WEEK1-0068,2026-11-02,ORD-WEEK1-0320,CUST-307,Amna Abbasi,0364-8281424,amna.abbasi307@gmail.com,Online,Ghee 5kg,Groceries,Islamabad,2,3693,7386
+WEEK1-0069,2026-11-02,ORD-WEEK1-0342,CUST-277,Omar Awan,0325-6483348,omar.awan277@gmail.com,Store,LED TV 43in,Electronics,peshawar,1,50324,50324
+WEEK1-0070,2026-11-02,ORD-WEEK1-0359,CUST-006,Omar Butt,0318-8720419,omar.butt6@gmail.com,Online,Kids Suit,Clothing,Islamabad,1,2112,2112
+WEEK1-0071,2026-11-02,ORD-WEEK1-0363,CUST-210,Shahid Ansari,0397-6005342,shahid.ansari210@gmail.com,Online,dinner set 32pc,Home & Kitchen,Rawalpindi,1,12931,12931
+WEEK1-0072,2026-11-02,ORD-WEEK1-0364,CUST-396,Sana Chaudhry,0370-3244918,sana.chaudhry396@gmail.com,Store,Winter Shawl,Clothing,Rawalpindi,2,2418,4836
+WEEK1-0073,2026-11-02,ORD-WEEK1-0365,CUST-060,Imran Qureshi,0387-1981339,imran.qureshi60@gmail.com,WhatsApp,Sugar 5kg,Groceries,Karachi,3,615,1845
+WEEK1-0074,2026-11-03,ORD-WEEK1-0007,CUST-105,Imran Ansari,0366-4495845,imran.ansari105@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Lahore ,2,3937,7874
+WEEK1-0075,2026-11-03,ORD-WEEK1-0011,CUST-090,Omar Chaudhry,0338-5813235,omar.chaudhry90@gmail.com,Online,Cooking Oil 5L,Groceries,Islamabad,1,3030,3030
+WEEK1-0076,2026-11-03,ORD-WEEK1-0019,CUST-235,Zainab Malik,0332-9445098,zainab.malik235@gmail.com,Store,Perfume 100ml,Beauty & Care,Rawalpindi,1 pcs,4006,4006
+WEEK1-0077,2026-11-03,ORD-WEEK1-0021,CUST-202,Amna Malik,0357-9154656,amna.malik202@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,46982,46982
+WEEK1-0078,2026-11-03,ORD-WEEK1-0028,CUST-023,Zainab Sheikh,0326-6312783,zainab.sheikh23@gmail.com,Store,Formal Shirt,Clothing,Islamabad,1,2846,2846
+WEEK1-0079,2026-11-03,ORD-WEEK1-0035,CUST-327,Mehwish Chaudhry,0354-4826180,mehwish.chaudhry327@gmail.com,Online,Atta 10kg,Groceries,Peshawar,1,1089,1089
+WEEK1-0080,2026-11-03,ORD-WEEK1-0040,CUST-066,Waqas Khan,03306038811,waqas.khan66@gmail.com,Store,Atta 10kg,Groceries,Karachi,1,1219,1219
+WEEK1-0081,2026-11-03,ORD-WEEK1-0048,CUST-175,Sara Malik,0376-3127016,sara.malik175@gmail.com,Online,Ceiling Fan,Electronics,Islamabad,1,8465,8465
+WEEK1-0082,2026-11-03,ORD-WEEK1-0052,CUST-064,Waqas Gill,0347-8800118,waqas.gill64@gmail.com,Store,Tea 500g,Groceries,Islamabad,3,627,1881
+WEEK1-0083,2026-11-03,ORD-WEEK1-0058,CUST-030,Noor Ahmed,0345-4642832,noor.ahmed30@gmail.com,Store,Cooking Oil 5L,Groceries,Karachi,2,2889,5778
+WEEK1-0084,2026-11-03,ORD-WEEK1-0064,CUST-033,Bilal Abbasi,0388-2002166,bilal.abbasi33@gmail.com,WhatsApp,Curtain Set,Home & Kitchen,Karachi,2,5644,11288
+WEEK1-0085,2026-11-03,ORD-WEEK1-0065,CUST-388,Mehwish Siddiqui,0343-6715319,mehwish.siddiqui388@gmail.com,Online,Men Kurta,Clothing,Lahore,1,3173,3173
+WEEK1-0086,2026-11-03,ORD-WEEK1-0079,CUST-358,Mahnoor Raza,0389.8627674,mahnoor.raza358@gmail.com,Online,Formal Shirt,Clothing,Rawalpindi,1,2864,2864
+WEEK1-0087,2026-11-03,ORD-WEEK1-0081,CUST-376,Rizwan Ali,0310-3115095,rizwan.ali376@gmail.com,Store,Shampoo 1L,Beauty & Care,Islamabad,3,1234,3702
+WEEK1-0088,2026-11-03,ORD-WEEK1-0083,CUST-369,Noor Siddiqui,0315-1672713,noor.siddiqui369@gmail.com,Online,Curtain Set,Home & Kitchen,Rawalpindi,2,4902,9804
+WEEK1-0089,2026-11-03,ORD-WEEK1-0083,CUST-369,Noor Siddiqui,0315-1672713,noor.siddiqui369@gmail.com,Online,Tea 500g,Groceries,Rawalpindi,3,664,1992
+WEEK1-0090,2026-11-03,ORD-WEEK1-0084,CUST-229,Arslan Butt,0326-5511973,arslan.butt229@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Islamabad,1,7038,7038
+WEEK1-0091,2026-11-03,ORD-WEEK1-0091,CUST-058,Usman Qureshi,0319-3904261,usman.qureshi58@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Islamabad,3,1586,4758
+WEEK1-0092,2026-11-03,ORD-WEEK1-0092,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Online,Formal Shirt,Clothing,Islamabad,1,2930,2930
+WEEK1-0093,2026-11-03,ORD-WEEK1-0094,CUST-060,Imran Qureshi,0387-1981339,imran.qureshi60@gmail.com,Store,Tea 500g,Groceries,Karachi,2,634,1268
+WEEK1-0094,2026-11-03,ORD-WEEK1-0100,CUST-024,Imran Ahmed,0321-8760609,imran.ahmed24@gmail.com,Store,Basmati Rice 5kg,groceries,Islamabad,2,1394,2788
+WEEK1-0095,2026-11-03,ORD-WEEK1-0101,CUST-309,Shahid Ansari,0322-4286461,shahid.ansari309@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,1,960,960
+WEEK1-0096,2026-11-03,ORD-WEEK1-0102,CUST-012,Saad Qureshi,0340-2663644,saad.qureshi12@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,49972,49972
+WEEK1-0097,2026-11-03,ORD-WEEK1-0106,CUST-163,Usman Hussain,0357-6898228,usman.hussain163@gmail.com,Store,Basmati Rice 5kg,Groceries,Islamabad,1,1629,"Rs. 1,629"
+WEEK1-0098,2026-11-03,ORD-WEEK1-0107,CUST-266,Omar Abbasi,0344-6002363,omar.abbasi266@gmail.com,Online,Formal Shirt,Clothing ,Islamabad,2,2618,5236
+WEEK1-0099,2026-11-03,ORD-WEEK1-0109,CUST-150,Maryam Gill,0329-2382301,maryam.gill150@gmail.com,Store,Basmati Rice 5kg,Groceries,Peshawar,3 pcs,1602,4806
+WEEK1-0100,03/11/2026,ORD-WEEK1-0113,CUST-021,Bilal Chaudhry,0316-2736017,bilal.chaudhry21@gmail.com,WhatsApp,Air Cooler,Electronics,Lahore,1,19532,19532
+WEEK1-0101,2026-11-03,ORD-WEEK1-0114,CUST-395,Hassan Qureshi,0331-8136113,hassan.qureshi395@gmail.com,Online,Hair Oil,Beauty & Care,Karachi,1,1004,1004
+WEEK1-0102,2026-11-03,ORD-WEEK1-0115,CUST-119,Zainab Ansari,0393-1030095,zainab.ansari119@gmail.com,Online,Smartphone 5G,Electronics,Peshawar,1,52747,52747
+WEEK1-0103,2026-11-03,ORD-WEEK1-0118,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,Tea 500g,Groceries,Rawalpindi,2,736,1472
+WEEK1-0104,2026-11-03,ORD-WEEK1-0125,CUST-293,Hamza Chaudhry,0316-4361351,hamza.chaudhry293@gmail.com,Store,Formal Shirt,Clothing,Peshawar,2,3056,6112
+WEEK1-0105,2026-11-03,ORD-WEEK1-0127,CUST-269,Mehwish Ali,0380-2939807,mehwish.ali269@gmail.com,WhatsApp,Formal Shirt,Clothing,Lahore,2,2862,5724
+WEEK1-0106,2026-11-03,ORD-WEEK1-0129,CUST-331,Amna Khan,0327-4391839,amna.khan331@gmail.com,Store,Pressure Cooker,Home & Kitchen,Islamabad,2,6900,13800
+WEEK1-0107,2026-11-03,ORD-WEEK1-0132,CUST-210,Shahid Ansari,0397 6005342,shahid.ansari210@gmail.com,Store,Curtain Set,Home & Kitchen,Rawalpindi,2,5045,10090
+WEEK1-0108,2026-11-03,ORD-WEEK1-0134,CUST-208,Saad Ansari,0339-3939711,saad.ansari208@gmail.com,WhatsApp,Face Cream,Beauty & Care,Karachi,2,1700,3400
+WEEK1-0109,2026-11-03,ORD-WEEK1-0136,CUST-098,Bilal Siddiqui,0364-2557058,bilal.siddiqui98@gmail.com,WhatsApp,LED TV 43in,Electronics,Islamabad,1,45780,45780
+WEEK1-0110,2026-11-03,ORD-WEEK1-0136,CUST-098,Bilal Siddiqui,0364-2557058,bilal.siddiqui98@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Islamabad,1,2992,2992
+WEEK1-0111,2026-11-03,ORD-WEEK1-0144,CUST-376,Rizwan Ali,0310-3115095,rizwan.ali376@gmail.com,Store,LED TV 43in,Electronics,Islamabad,1,47182,47182
+WEEK1-0112,2026-11-03,ORD-WEEK1-0145,CUST-006,Omar Butt,0318-8720419,ali.gmail.com,Store,Basmati Rice 5kg,Groceries,Islamabad,2,1486,2972
+WEEK1-0113,2026-11-03,ORD-WEEK1-0150,CUST-121,Usman Siddiqui,0367-3976024,usman.siddiqui121@gmail.com,WhatsApp,Tea 500g,Groceries,Islamabad,3,634,1902
+WEEK1-0114,2026-11-03,ORD-WEEK1-0152,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,WhatsApp,Kids Suit,Clothing,Rawalpindi,1,1975,1975
+WEEK1-0115,2026-11-03,ORD-WEEK1-0154,CUST-382,Ali Ahmed,0370-9069013,ali.ahmed382@gmail.com,Store,Tea 500g,Groceries,Islamabad,2,742,1484
+WEEK1-0116,2026-11-03,ORD-WEEK1-0158,CUST-259,Usman Ansari,0334-2152138,usman.ansari259@gmail.com,Online,Kids Suit,Clothing,Lahore,1,2247,2247
+WEEK1-0117,2026-11-03,ORD-WEEK1-0162,CUST-100,Imran Ahmed,0390-9080312,imran.ahmed100@gmail.com,Store,Tea 500g,Groceries,Rawalpindi,2,718,1436
+WEEK1-0118,2026-11-03,ORD-WEEK1-0171,CUST-292,Imran Butt,0384-2848194,imran.butt292@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Peshawar,2,13125,26250
+WEEK1-0119,2026-11-03,ORD-WEEK1-0175,CUST-342,Arslan Hussain,0330-4743039,arslan.hussain342@gmail.com,Store,Ceiling Fan,Electronics,Lahore,1,8477,8477
+WEEK1-0120,2026-11-03,ORD-WEEK1-0176,CUST-354,Sara Khan,0326-1614678,sara.khan354@gmail.com,Store,Smartphone 5G,Electronics,Lahore,1,53418,53418
+WEEK1-0121,2026-11-03,ORD-WEEK1-0176,CUST-354,Sara Khan,0326-1614678,sara.khan354@gmail.com,Store,Sugar 5kg,Groceries,Lahore,3,673,2019
+WEEK1-0122,2026-11-03,ORD-WEEK1-0182,CUST-109,Danish Ansari,0313-6157174,danish.ansari109@gmail.com,Online,Cooking Oil 5L,Groceries,islamabad,2,2967,5934
+WEEK1-0123,2026-11-03,ORD-WEEK1-0183,CUST-114,Sana Qureshi,0348-3383364,sana.qureshi114@gmail.com,Store,LED TV 43in,Electronics,Islamabad,1,47938,47938
+WEEK1-0124,2026-11-03,ORD-WEEK1-0191,CUST-232,Imran Ahmed,0331-3879173,imran.ahmed232@gmail.com,Store,Tea 500g,Groceries,Islamabad,2,639,1278
+WEEK1-0125,2026-11-03,ORD-WEEK1-0193,CUST-393,Nadia Siddiqui,0340-1146822,nadia.siddiqui393@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Islamabad,2,8800,17600
+WEEK1-0126,2026-11-03,ORD-WEEK1-0194,CUST-103,Hamza Hussain,0332-9714757,hamza.hussain103@gmail.com,Online,Cooking Oil 5L,Groceries,Karachi,2,3084,6168
+WEEK1-0127,2026-11-03,ORD-WEEK1-0195,CUST-007,Khadija Siddiqui,0382-1008836,khadija.siddiqui7@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,2,9675,19350
+WEEK1-0128,2026-11-03,ORD-WEEK1-0198,CUST-340,Usman Gill,0386-6935173,usman.gill340@gmail.com,Store,Microwave Oven,Electronics,Islamabad,1,23610,23610
+WEEK1-0129,2026-11-03,ORD-WEEK1-0199,CUST-262,Usman Raza,0337-9557500,usman.raza262@gmail.com,WhatsApp,winter shawl,Clothing,Islamabad,1,2758,2758
+WEEK1-0130,2026-11-03,ORD-WEEK1-0200,CUST-155,Bilal Chaudhry,0382-2889235,bilal.chaudhry155@gmail.com,Store,Cooking Oil 5L,Groceries,Peshawar,2,3211,6422
+WEEK1-0131,2026-11-03,ORD-WEEK1-0201,CUST-248,Imran Siddiqui,0343-8497976,imran.siddiqui248@gmail.com,Store,Atta 10kg,Groceries,Lahore,2,1107,2214
+WEEK1-0132,2026-11-03,ORD-WEEK1-0203,CUST-199, Noor Malik,0376-1502904,noor.malik199@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Islamabad,1,4191,4191
+WEEK1-0133,2026-11-03,ORD-WEEK1-0204,CUST-374,Hamza Siddiqui,0320-1874993,hamza.siddiqui374@gmail.com,Online,Hair Oil,Beauty & Care,Lahore,3,1035,3105
+WEEK1-0134,2026-11-03,ORD-WEEK1-0206,CUST-041,Ahmed Khan,0312-5908903,ahmed.khan41@gmail.com,Online,Tea 500g,Groceries,Lahore,3,695,2085
+WEEK1-0135,2026-11-03,ORD-WEEK1-0224,CUST-137,Noor Khan,0316-8273849,noor.khan137@gmail.com,WhatsApp,Ceiling Fan,Electronics,Islamabad,1,8819,8819
+WEEK1-0136,2026-11-03,ORD-WEEK1-0226,CUST-345,Ali Awan,0389-9639537,ali.awan345@gmail.com,Online,Microwave Oven,Electronics,Islamabad,1,22761,22761
+WEEK1-0137,2026-11-03,ORD-WEEK1-0233,CUST-116,Zainab Raza,0358-4957067,zainab.raza116@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,46190,46190
+WEEK1-0138,2026-11-03,ORD-WEEK1-0234,CUST-097,Zainab Awan,0394-3308535,zainab.awan97@gmail.com,Online,Shampoo 1L,Beauty & Care,Lahore,1,1072,1072
+WEEK1-0139,2026-11-03,ORD-WEEK1-0235,CUST-194,Bilal Gill,0395-3700054,bilal.gill194@gmail.com,Online,Basmati Rice 5kg,Groceries,Rawalpindi,3,1541,4623
+WEEK1-0140,2026-11-03,ORD-WEEK1-0238,CUST-394,Rabia Ansari,0320-3816917,rabia.ansari394@gmail.com,Store,Air Cooler,Electronics,Lahore,1,18368,18368
+WEEK1-0141,2026-11-03,ORD-WEEK1-0238,CUST-394,Rabia Ansari,0320-3816917,rabia.ansari394@gmail.com,Store,Sugar 5kg,Groceries,Lahore,4,606,2424
+WEEK1-0142,2026-11-03,ORD-WEEK1-0261,CUST-249,Khadija Awan,0381-3362819,khadija.awan249@gmail.com,WhatsApp,Kurti 2pc,CLOTHING,Islamabad,2,3680,7360
+WEEK1-0143,2026-11-03,ORD-WEEK1-0264,CUST-053,Bilal Abbasi,0334-7039252,bilal.abbasi53@gmail.com,Store,Air Cooler,Electronics,Rawalpindi,1,19824,19824
+WEEK1-0144,2026-11-03,ORD-WEEK1-0273,CUST-157,Nadia Abbasi,0344-5223154,nadia.abbasi157@gmail.com,Online,Tea 500g,Groceries,Lahore,3,691,2073
+WEEK1-0145,2026-11-03,ORD-WEEK1-0274,CUST-074,Imran Butt,0355-8083133,imran.butt74@gmail.com,Store,Perfume 100ml,Beauty & Care,Islamabad,2,4307,8614
+WEEK1-0146,2026-11-03,ORD-WEEK1-0275,CUST-003, Rabia Raza,0313-5932580,rabia.raza3@gmail.com,Store,Atta 10kg,Groceries,Lahore,3,1125,3375
+WEEK1-0147,2026-11-03,ORD-WEEK1-0287,CUST-100, Imran Ahmed,0390-9080312,imran.ahmed100@gmail.com,Online,Shampoo 1L,Beauty & Care,Rawalpindi,1,1127,1127
+WEEK1-0148,2026-11-03,ORD-WEEK1-0290,CUST-087,Rizwan Butt,0314-8481662,rizwan.butt87@gmail.com,Online,Kids Suit,Clothing,Lahore,1,2036,2036
+WEEK1-0149,2026-11-03,ORD-WEEK1-0303,CUST-023,Zainab Sheikh,0326-6312783,zainab.sheikh23@gmail.com,Store,Shampoo 1L,Beauty & Care,Islamabad,2,1175,2350
+WEEK1-0150,2026-11-03,ORD-WEEK1-0307,CUST-083,Waqas Ali,0346-6563124,waqas.ali83@gmail.com,Online,Basmati Rice 5kg,Groceries,Islamabad,3,1648,4944
+WEEK1-0151,2026-11-03,ORD-WEEK1-0310,CUST-213,Faisal Awan,0365-1305548,faisal.awan213@gmail.com,Store,Microwave Oven,Electronics,Islamabad,1,23660,23660
+WEEK1-0152,2026-11-03,ORD-WEEK1-0315,CUST-026,Saad Abbasi,0326-6717218,saad.abbasi26@gmail.com,Online,LED TV 43in,Electronics,Peshawar,1,49724,49724
+WEEK1-0153,03 Nov 2026,ORD-WEEK1-0323,CUST-346,Faisal Hussain,0376-7380407,faisal.hussain346@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Rawalpindi,1,6992,6992
+WEEK1-0154,2026-11-03,ORD-WEEK1-0324,CUST-009,Amna Abbasi,0389-7391348,amna.abbasi9@gmail.com,Online,Formal Shirt,Clothing,Peshawar,1,2857,2857
+WEEK1-0155,2026-11-03,ORD-WEEK1-0326,CUST-021,Bilal Chaudhry,0316-2736017,bilal.chaudhry21@gmail.com,Store,Perfume 100ml,Beauty & Care,Lahore,1,4550,4550
+WEEK1-0156,2026-11-03,ORD-WEEK1-0330,CUST-255,Hassan Chaudhry,0391-1605925,hassan.chaudhry255@gmail.com,Store,Microwave Oven,Electronics,Peshawar,1,22951,22951
+WEEK1-0157,2026-11-03,ORD-WEEK1-0336,CUST-222,Hassan Ansari,0348-9047036,hassan.ansari222@gmail.com,Store,Cooking Oil 5L,Groceries,Peshawar,1,2981,2981
+WEEK1-0158,2026-11-03,ORD-WEEK1-0350,CUST-056,Shahid Chaudhry,0361-5875760,shahid.chaudhry56@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Peshawar,2,13689,27378
+WEEK1-0159,2026-11-03,ORD-WEEK1-0351,CUST-322,Fatima Raza,0359-7455499,fatima.raza322@gmail.com,Online,Basmati Rice 5kg,Groceries,Islamabad,1,1593,1593
+WEEK1-0160,2026-11-03,ORD-WEEK1-0357,CUST-113,Noor Malik,+92 389 2177379,noor.malik113@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,42711,42711
+WEEK1-0161,2026-11-03,ORD-WEEK1-0365,CUST-060,Imran Qureshi,0387-1981339,imran.qureshi60@gmail.com,WhatsApp,Men Kurta,Clothing,Karachi,1,3427,3427
+WEEK1-0162,2026-11-04,ORD-WEEK1-0002,CUST-038,Amna Qureshi,0375-9083918,amna.qureshi38@gmail.com,Store,Ceiling Fan,Electronics,Islamabad,-1,9693,-9693
+WEEK1-0163,2026-11-04,ORD-WEEK1-0003,CUST-148,Danish Raza,0363-2889425,danish.raza148@gmail.com,WhatsApp,Sofa Cover Set,Home & Kitchen,Peshawar,2,5046,10092
+WEEK1-0164,2026-11-04,ORD-WEEK1-0009,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,1,609,609
+WEEK1-0165,2026-11-04,ORD-WEEK1-0014,CUST-168, Arslan Chaudhry,0350-9922143,arslan.chaudhry168@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Peshawar,1,4317,4317
+WEEK1-0166,2026-11-04,ORD-WEEK1-0024,CUST-238,Danish Sheikh,0350-9058653,danish.sheikh238@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Rawalpindi,2,2866,5732
+WEEK1-0167,2026-11-04,ORD-WEEK1-0026,CUST-284,Nadia Malik,0392-7559146,nadia.malik284@gmail.com,Online,Kurti 2pc,Clothing,Islamabad,1,4087,4087
+WEEK1-0168,2026-11-04,ORD-WEEK1-0031,CUST-230,Ahmed Siddiqui,0322-4684359,ahmed.siddiqui230@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,13482,"13,482"
+WEEK1-0169,2026-11-04,ORD-WEEK1-0032,CUST-116,Zainab Raza,0358-4957067,zainab.raza116@gmail.com,Store,Kurti 2pc,Clothing,Islamabad,1,4005,4005
+WEEK1-0170,2026-11-04,ORD-WEEK1-0042,CUST-228,Talha Ahmed,0363-9039925,talha.ahmed228@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,11561,11561
+WEEK1-0171,2026-11-04,ORD-WEEK1-0043,CUST-060,Imran Qureshi,0387-1981339,imran.qureshi60@gmail.com,Store,LED TV 43in,Electronics,Karachi,1,49544,49544
+WEEK1-0172,04/11/2026,ORD-WEEK1-0045,CUST-169,Ahmed Khan,0368-7965528,ahmed.khan169@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Islamabad,2,2760,5520
+WEEK1-0173,2026-11-04,ORD-WEEK1-0046,CUST-065,Fatima Warraich ,0349-1900132,fatima.warraich65@gmail.com,Store,Atta 10kg,Groceries,Islamabad,1,1082,1082
+WEEK1-0174,2026-11-04,ORD-WEEK1-0049,CUST-382,Ali Ahmed,0370-9069013,ali.ahmed382@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,8898,8898
+WEEK1-0175,2026-11-04,ORD-WEEK1-0049,CUST-382,Ali Ahmed,0370-9069013,ali.ahmed382@gmail.com,Online,Tea 500g,Groceries,Islamabad,1,673,673
+WEEK1-0176,2026-11-04,ORD-WEEK1-0050,CUST-379,Usman Ali,0353-1929656,usman.ali379@gmail.com,Online,Formal Shirt,Clothing,Rawalpindi,2,2839,5678
+WEEK1-0177,2026-11-04,ORD-WEEK1-0051,CUST-306,Rabia Butt,0346-7578828,rabia.butt306@gmail.com,Online,Winter Shawl,Clothing,Islamabad,1,2456,2456
+WEEK1-0178,2026-11-04,ORD-WEEK1-0053,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Hair Oil,Beauty & Care,Islamabad,1,990,990
+WEEK1-0179,2026-11-04,ORD-WEEK1-0056,CUST-353,Shahid Ahmed,0369-2086742,shahid.ahmed353@gmail.com,Online,Kurti 2pc,Clothing,Islamabad,1,3689,3689
+WEEK1-0180,2026-11-04,ORD-WEEK1-0057,CUST-014,Ahmed Warraich,0310-7351077,ahmed.warraich14@gmail.com,Store,Formal Shirt,Clothing,Lahore,1,2991,2991
+WEEK1-0181,2026-11-04,ORD-WEEK1-0064,CUST-033,Bilal Abbasi,0388-2002166,bilal.abbasi33@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Karachi,2,1080,2160
+WEEK1-0182,2026-11-04,ORD-WEEK1-0068,CUST-183,Shahid Ansari,0362-4838055,shahid.ansari183@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,2,3752,7504
+WEEK1-0183,2026-11-04,ORD-WEEK1-0069,CUST-199,Noor Malik,0376-1502904,noor.malik199@gmail.com,Store,Basmati Rice 5kg,Groceries,Islamabad,1,1554,1554
+WEEK1-0184,2026-11-04,ORD-WEEK1-0071,CUST-139,Sana Malik,0394-8748824,sana.malik139@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Islamabad,2,8535,17070
+WEEK1-0185,2026-11-04,ORD-WEEK1-0072,CUST-286,Ali Siddiqui,0392-6000958,ali.siddiqui286@gmail.com,WhatsApp,Kids Suit,Clothing,Rawalpindi,2,2181,4362
+WEEK1-0186,2026-11-04,ORD-WEEK1-0073,CUST-146,Usman Butt,0388-4612278,usman.butt146@gmail.com,Store,Microwave Oven,Electronics,rawalpindi,1,24516,24516
+WEEK1-0187,2026-11-04,ORD-WEEK1-0075,CUST-105,Imran Ansari,0366-4495845,imran.ansari105@gmail.com,Online,Curtain Set,Home & Kitchen,Lahore,1,4846,4846
+WEEK1-0188,2026-11-04,ORD-WEEK1-0077,CUST-134,Maryam Awan,0388-1814767,maryam.awan134@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,rawalpindi,1,9731,9731
+WEEK1-0189,2026-11-04,ORD-WEEK1-0077,CUST-134,Maryam Awan,0388-1814767,maryam.awan134@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,2,3572,7144
+WEEK1-0190,2026-11-04,ORD-WEEK1-0082,CUST-210,Shahid Ansari,0397-6005342,shahid.ansari210@gmail.com,Store,Smartphone 5G,Electronics,Rawalpindi,,49845,
+WEEK1-0191,2026-11-04,ORD-WEEK1-0087,CUST-339,Nadia Sheikh,0394-4730446,nadia.sheikh339@gmail.com,Store,Atta 10kg,Groceries,Islamabad,2,1257,2514
+WEEK1-0192,2026-11-04,ORD-WEEK1-0090,CUST-160,Danish Hussain,0377-5628040,danish.hussain160@gmail.com,Store,LED TV 43in,Electronics,Islamabad,1,44734,44734
+WEEK1-0193,2026-11-04,ORD-WEEK1-0099,CUST-157,Nadia Abbasi,0344-5223154,nadia.abbasi157@gmail.com,Store,Curtain Set,Home & Kitchen,Lahore,1,5584,"Rs. 5,584"
+WEEK1-0194,2026-11-04,ORD-WEEK1-0100,CUST-024,Imran Ahmed,0321-8760609,imran.ahmed24@gmail.com,Store,Ceiling Fan,Electronics,Islamabad,2,9131,18262
+WEEK1-0195,2026-11-04,ORD-WEEK1-0101,CUST-309,Shahid Ansari,0322-4286461,shahid.ansari309@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,12923,25846
+WEEK1-0196,2026-11-04,ORD-WEEK1-0115,CUST-119,Zainab Ansari,0393-1030095,zainab.ansari119@gmail.com,Online,LED TV 43in,Electronics,Peshawar,1,47080,47080
+WEEK1-0197,2026-11-04,ORD-WEEK1-0120,CUST-010,Shahid Qureshi,0359-6889699,shahid.qureshi10@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,1,2765,2765
+WEEK1-0198,2026-11-04,ORD-WEEK1-0126,CUST-081,Sana Siddiqui,0335-7718289,sana.siddiqui81@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Rawalpindi,1,4310,4310
+WEEK1-0199,2026-11-04,ORD-WEEK1-0128,CUST-372,Ahmed Ansari,0375.8646534,ahmed.ansari372@gmail.com,WhatsApp,Smartphone 5G,Electronics,Peshawar,1,52252,52252
+WEEK1-0200,2026-11-04,ORD-WEEK1-0137,CUST-005,Hamza Warraich,0322-7570324,hamza.warraich5@gmail.com,Store,Sugar 5kg,Groceries,Rawalpindi,2,616,1232
+WEEK1-0201,2026-11-04,ORD-WEEK1-0139,CUST-252,Waqas Sheikh,0326-1645791,waqas.sheikh252@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,48624,"Rs. 48,624"
+WEEK1-0202,2026-11-04,ORD-WEEK1-0144,CUST-376,Rizwan Ali,0310-3115095,rizwan.ali376@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Islamabad,2 pcs,9568,19136
+WEEK1-0203,2026-11-04,ORD-WEEK1-0152,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Rawalpindi,2,1496,2992
+WEEK1-0204,2026-11-04,ORD-WEEK1-0160,CUST-229,Arslan Butt,0326-5511973,arslan.butt229@gmail.com,Store,Shampoo 1L,Beauty & Care,Islamabad,2,1153,2306
+WEEK1-0205,2026-11-04,ORD-WEEK1-0162,CUST-100,Imran Ahmed,0390-9080312,imran.ahmed100@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,1,2936,2936
+WEEK1-0206,2026-11-04,ORD-WEEK1-0169,CUST-029,Faisal Chaudhry,0369-6707518,faisal.chaudhry29@gmail.com,WhatsApp,Winter Shawl,Clothing,Islamabad,1,2559,2559
+WEEK1-0207,2026-11-04,ORD-WEEK1-0171,CUST-292,Imran Butt,0384-2848194,imran.butt292@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Peshawar,2,1516,"Rs. 3,032"
+WEEK1-0208,2026-11-04,ORD-WEEK1-0172,CUST-350,Hassan Sheikh,0387-3125764,hassan.sheikh350@gmail.com,Online,Pressure Cooker,Home & Kitchen,Islamabad,1,7160,7160
+WEEK1-0209,2026-11-04,ORD-WEEK1-0173,CUST-372,Ahmed Ansari,0375-8646534,ahmed.ansari372@gmail.com,Store,Cooking Oil 5L,Groceries,Peshawar,2,2845,5690
+WEEK1-0210,2026-11-04,ORD-WEEK1-0174,CUST-239,Sana Ahmed,0353-7013586,sana.ahmed239@gmail.com,Store,Air Cooler,Electronics,Islamabad,1,18268,18268
+WEEK1-0211,2026-11-04,ORD-WEEK1-0175,CUST-342,Arslan Hussain,0330-4743039,arslan.hussain342@gmail.com,Store,Hair Oil,Beauty & Care,Lahore,3,928,2784
+WEEK1-0212,2026-11-04,ORD-WEEK1-0186,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Online,Tea 500g,Groceries,Islamabad,3 pcs,687,2061
+WEEK1-0213,2026-11-04,ORD-WEEK1-0189,CUST-135,Ayesha Malik,0365-8484675,ayesha.malik135@gmail.com,Store,Men Kurta,Clothing,Islamabad,2,3486,6972
+WEEK1-0214,2026-11-04,ORD-WEEK1-0198,CUST-340,Usman Gill,0386-6935173,usman.gill340@gmail.com,Store,Smartphone 5G,Electronics,Islamabad,1,53622,53622
+WEEK1-0215,2026-11-04,ORD-WEEK1-0207,CUST-213,Faisal Awan,0365-1305548,faisal.awan213@gmail.com,Store,Formal Shirt,Clothing,Islamabad,2,2957,5914
+WEEK1-0216,2026-11-04,ORD-WEEK1-0207,CUST-213,Faisal Awan,0365-1305548,faisal.awan213@gmail.com,Store,Shampoo 1L,Beauty & Care,Islamabad,1,1197,1197
+WEEK1-0217,2026-11-04,ORD-WEEK1-0221,CUST-069,Hira Qureshi,0344-2797548,hira.qureshi69@gmail.com,Store,Curtain Set,Home & Kitchen,Islamabad,2,4894,9788
+WEEK1-0218,2026-11-04,ORD-WEEK1-0232,CUST-359,Fatima Khan,0344-6688125,fatima.khan359@gmail.com,Store,Microwave Oven,Electronics,Islamabad,1,25671,25671
+WEEK1-0219,2026-11-04,ORD-WEEK1-0242,CUST-327,Mehwish Chaudhry,0354-4826180,mehwish.chaudhry327@gmail.com,Online,Perfume 100ml,Beauty & Care,Peshawar,2,4354,8708
+WEEK1-0220,2026-11-04,ORD-WEEK1-0244,CUST-273,Sara Ahmed,0380-4316419,sara.ahmed273@gmail.com,Store,Curtain Set,Home & Kitchen,Peshawar,2,5669,11338
+WEEK1-0221,2026-11-04,ORD-WEEK1-0253,CUST-282,Imran Hussain,0394-5319238,,Store,Shampoo 1L,Beauty & Care,Peshawar,3,1192,3576
+WEEK1-0222,2026-11-04,ORD-WEEK1-0254,CUST-226,Hassan Ahmed,0329-3260464,hassan.ahmed226@gmail.com,Store,Men Kurta,Clothing,Islamabad,1,3665,3665
+WEEK1-0223,2026-11-04,ORD-WEEK1-0259,CUST-245,Sara Ansari,0387-7456753,sara.ansari245@gmail.com,Online,Sugar 5kg,Groceries,Islamabad,4,676,2704
+WEEK1-0224,2026-11-04,ORD-WEEK1-0262,CUST-303,Hamza Khan,0351-6007688,hamza.khan303@gmail.com,Store,Winter Shawl,Clothing,Karachi,1,2410,2410
+WEEK1-0225,2026-11-04,ORD-WEEK1-0263,CUST-045,Ahmed Khan,0397-8282440,ahmed.khan45@gmail.com,Online,Smartphone 5G,Electronics,Rawalpindi,1,55863,55863
+WEEK1-0226,2026-11-04,ORD-WEEK1-0267,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,3,625,1875
+WEEK1-0227,2026-11-04,ORD-WEEK1-0268,CUST-133,Maryam Hussain,0398-8522631,maryam.hussain133@gmail.com,WhatsApp,Shampoo 1 L,Beauty & Care,Islamabad,1,1201,1201
+WEEK1-0228,2026-11-04,ORD-WEEK1-0269,CUST-240,Ahmed Hussain,0378-7860314,ahmed.hussain240@gmail.com,Store,Basmati Rice 5kg,Groceries,Peshawar,1,1557,1557
+WEEK1-0229,2026-11-04,ORD-WEEK1-0275,CUST-003,Rabia Raza,0313-5932580,rabia.raza3@gmail.com,Store,Kids Suit,Clothing,Lahore,2,1960,3920
+WEEK1-0230,2026-11-04,ORD-WEEK1-0277,CUST-182,Maryam Malik,0333-7135160,maryam.malik182@gmail.com,Store,Winter Shawl,Clothing,Lahore,2,2437,"4,874"
+WEEK1-0231,2026-11-04,ORD-WEEK1-0278,CUST-073,Danish Hussain,0399-8169507,danish.hussain73@gmail.com,Store,Air Cooler,Electronics,Islamabad,1,18144,18144
+WEEK1-0232,2026-11-04,ORD-WEEK1-0280,CUST-154,Rabia Chaudhry,0383-6110966,rabia.chaudhry154@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,9089,9089
+WEEK1-0233,2026-11-04,ORD-WEEK1-0281,CUST-324,Saad Qureshi,0365-9702099,saad.qureshi324@gmail.com,Store,Basmati Rice 5kg,Groceries,Peshawar,2,1645,3290
+WEEK1-0234,2026-11-04,ORD-WEEK1-0291,CUST-379,Usman Ali,0353-1929656,usman.ali379@gmail.com,WhatsApp,Kurti 2pc,Clothing,Rawalpindi,2,4103,8206
+WEEK1-0235,2026-11-04,ORD-WEEK1-0294,CUST-276,Nadia Raza,0353-9322427,nadia.raza276@gmail.com,Store,Microwave Oven,Electronics,Rawalpindi,1 pcs,23612,23612
+WEEK1-0236,2026-11-04,ORD-WEEK1-0296,CUST-125,Ahmed Abbasi,0330-5104272,ahmed.abbasi125@gmail.com,Store,Curtain Set,Home & Kitchen,Peshawar,2,5210,10420
+WEEK1-0237,2026-11-04,ORD-WEEK1-0296,CUST-125,Ahmed Abbasi,0330-5104272,ahmed.abbasi125@gmail.com,Store,Smartphone 5G,Electronics,Peshawar,1,55573,55573
+WEEK1-0238,2026-11-04,ORD-WEEK1-0300,CUST-014,Ahmed Warraich,0310-7351077,ahmed.warraich14@gmail.com,Store,Perfume 100ml,Beauty & Care,Lahore,2,3867,7734
+WEEK1-0239,2026-11-04,ORD-WEEK1-0300,CUST-014,Ahmed Warraich,0310-7351077,ahmed.warraich14@gmail.com,Store,Air Cooler,ELECTRONICS,Lahore,1,17261,17261
+WEEK1-0240,2026-11-04,ORD-WEEK1-0306,CUST-062,Waqas Abbasi,0339-3510885,waqas.abbasi62@gmail.com,Online,Smartphone 5G,Electronics,Karachi ,1,52913,52913
+WEEK1-0241,2026-11-04,ORD-WEEK1-0317,CUST-169,Ahmed Khan,0368-7965528,ahmed.khan169@gmail.com,WhatsApp,Tea 500g,Groceries,Islamabad,1,648,648
+WEEK1-0242,2026-11-04,ORD-WEEK1-0317,CUST-169,Ahmed Khan,0368-7965528,ahmed.khan169@gmail.com,WhatsApp,Kids Suit,Clothing,Islamabad,1,2294,2294
+WEEK1-0243,2026-11-04,ORD-WEEK1-0319,CUST-137,Noor Khan,0316-8273849,noor.khan137@gmail.com,Online,Shampoo 1L,Beauty & Care,Islamabad,3,1076,3228
+WEEK1-0244,2026-11-04,ORD-WEEK1-0323,CUST-346,Faisal Hussain,0376-7380407,faisal.hussain346@gmail.com,WhatsApp,Kurti 2pc,Clothing,Rawalpindi,1,3837,3837
+WEEK1-0245,2026-11-04,ORD-WEEK1-0324,CUST-009,Amna Abbasi,0389-7391348,amna.abbasi9@gmail.com,Online,MEN KURTA,Clothing,Peshawar,2,3588,7176
+WEEK1-0246,2026-11-04,ORD-WEEK1-0339,CUST-254,Danish Qureshi,0343-6152142,danish.qureshi254@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Islamabad,2,13504,27008
+WEEK1-0247,2026-11-04,ORD-WEEK1-0343,CUST-104,Waqas Malik,0368-4351473,waqas.malik104@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,8878,8878
+WEEK1-0248,2026-11-04,ORD-WEEK1-0344,CUST-152,Nadia Chaudhry,0325-1216963,nadia.chaudhry152@gmail.com,Store,Sugar 5kg,Groceries,Rawalpindi,2,656,1312
+WEEK1-0249,2026-11-04,ORD-WEEK1-0346,CUST-192,Hassan Raza,0355-5940615,hassan.raza192@gmail.com,WhatsApp,Men Kurta,Clothing,Islamabad,2,3220,6440
+WEEK1-0250,2026-11-04,ORD-WEEK1-0347,CUST-369,Noor Siddiqui,0315-1672713,noor.siddiqui369@gmail.com,Store,Winter Shawl,Clothing,Rawalpindi,1,2598,2598
+WEEK1-0251,2026-11-04,ORD-WEEK1-0348,CUST-377,Omar Gill,0317-9987596,omar.gill377@gmail.com,Online,LED TV 43in,Electronics,Karachi,1,45463,45463
+WEEK1-0252,2026-11-04,ORD-WEEK1-0352,CUST-020,Omar Raza,0315-3034135,omar.raza20@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Islamabad,1,12422,12422
+WEEK1-0253,2026-11-04,ORD-WEEK1-0354,CUST-278,Hamza Gill,0390-6917114,hamza.gill278@gmail.com,WhatsApp,LED TV 43in,Electronics,Peshawar,1,48866,48866
+WEEK1-0254,2026-11-04,ORD-WEEK1-0357,CUST-113,Noor Malik,0389-2177379,noor.malik113@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,2,961,1922
+WEEK1-0255,2026-11-04,ORD-WEEK1-0358,CUST-109,Danish Ansari,0313-6157174,danish.ansari109@gmail.com,Store,Tea 500g,Groceries,Islamabad,1,635,635
+WEEK1-0256,2026-11-04,ORD-WEEK1-0360,CUST-247,Zainab Warraich,0360-1369301,zainab.warraich247@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,45432,45432
+WEEK1-0257,2026-11-04,ORD-WEEK1-0361,CUST-067,Talha Ansari,0371-9312007,talha.ansari67@gmail.com,Online,Basmati Rice 5kg,Groceries,Islamabad,3,1581,4743
+WEEK1-0258,2026-11-04,ORD-WEEK1-0366,CUST-103,Hamza Hussain,0332-9714757,hamza.hussain103@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Karachi,1,1090,1090
+WEEK1-0259,2026-11-05,ORD-WEEK1-0004,CUST-231,Hamza Siddiqui,0384-7145486,hamza.siddiqui231@gmail.com,Online,Microwave Oven,Electronics,Islamabad,1,22151,22151
+WEEK1-0260,2026-11-05,ORD-WEEK1-0007,CUST-105,Imran Ansari,0366-4495845,imran.ansari105@gmail.com,WhatsApp,LED TV 43in,Electronics,Lahore,1,47329,47329
+WEEK1-0261,2026-11-05,ORD-WEEK1-0008,CUST-002,Noor Khan,0392-5272922,noor.khan2@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Lahore,1,4277,4277
+WEEK1-0262,2026-11-05,ORD-WEEK1-0010,CUST-142,Sana Ansari,0326-8048066,sana.ansari142@gmail.com,Store,Atta 10kg,Groceries,Islamabad,2,1167,2334
+WEEK1-0263,2026-11-05,ORD-WEEK1-0012,CUST-383,Bilal Sheikh,0393-2617266,bilal.sheikh383@gmail.com,WhatsApp,Microwave Oven,Electronics,Islamabad,1,23237,23237
+WEEK1-0264,2026-11-05,ORD-WEEK1-0014,CUST-168,Arslan Chaudhry,0350-9922143,arslan.chaudhry168@gmail.com,Store,Ghee 5kg,Groceries,Peshawar,1,3388,3388
+WEEK1-0265,2026-11-05,ORD-WEEK1-0015,CUST-233,Maryam Siddiqui,0398-4409107,maryam.siddiqui233@gmail.com,Store,Men Kurta,Clothing,Lahore,2,3598,7196
+WEEK1-0266,2026-11-05,ORD-WEEK1-0016,CUST-273,Sara Ahmed,0380-4316419,sara.ahmed273@gmail.com,Store,Atta 10kg,groceries,Peshawar,3,1254,3762
+WEEK1-0267,2026-11-05,ORD-WEEK1-0020,CUST-364,Fatima Qureshi,0390-4517661,fatima.qureshi364@gmail.com,Store,Face Cream,Beauty & Care,Islamabad,2,1659,3318
+WEEK1-0268,2026-11-05,ORD-WEEK1-0028,CUST-023,Zainab Sheikh,0326.6312783,zainab.sheikh23@gmail.com,Store,Smartphone 5G,Electronics,Islamabad,1,53875,53875
+WEEK1-0269,2026-11-05,ORD-WEEK1-0031,CUST-230,Ahmed Siddiqui,03224684359,ahmed.siddiqui230@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,8248,8248
+WEEK1-0270,2026-11-05,ORD-WEEK1-0034,CUST-399,Rabia Hussain,0356-5234482,rabia.hussain399@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Islamabad,2,8276,16552
+WEEK1-0271,2026-11-05,ORD-WEEK1-0038,CUST-390,Rizwan Ali,0397-6131139,rizwan.ali390@gmail.com,WhatsApp,Winter Shawl,Clothing,Peshawar,2,2686,5372
+WEEK1-0272,2026-11-05,ORD-WEEK1-0039,CUST-050,Mahnoor Ali,0321-3854960,mahnoor.ali50@gmail.com,WhatsApp,Face Cream,Beauty & Care,Rawalpindi,3,1928,5784
+WEEK1-0273,2026-11-05,ORD-WEEK1-0041,CUST-395,Hassan Qureshi,0331.8136113,hassan.qureshi395@gmail.com,Online,LED TV 43in,Electronics,Karachi,1,48340,48340
+WEEK1-0274,2026-11-05,ORD-WEEK1-0050,CUST-379,Usman Ali,0353-1929656,usman.ali379@gmail.com,Online,Cooking Oil 5L,Groceries,Rawalpindi ,2,2743,5486
+WEEK1-0275,2026-11-05,ORD-WEEK1-0066,CUST-234,Rabia Ali,0349-7967258,rabia.ali234@gmail.com,Store,Pressure Cooker,Home & Kitchen,Lahore,1,7420,7420
+WEEK1-0276,2026-11-05,ORD-WEEK1-0070,CUST-217,Hira Awan,0356-2355251,hira.awan217@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,1,1018,1018
+WEEK1-0277,2026-11-05,ORD-WEEK1-0073,CUST-146,Usman Butt,0388-4612278,usman.butt146@gmail.com,Store,Smartphone 5G,Electronics,Rawalpindi,1,56903,"56,903"
+WEEK1-0278,2026-11-05,ORD-WEEK1-0074,CUST-350,Hassan Sheikh,0387-3125764,hassan.sheikh350@gmail.com,Store,Cooking Oil 5L,Groceries,Islamabad,2,2757,"Rs. 5,514"
+WEEK1-0279,2026-11-05,ORD-WEEK1-0082,CUST-210,Shahid Ansari,0397-6005342,shahid.ansari210@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,11873,11873
+WEEK1-0280,2026-11-05,ORD-WEEK1-0089,CUST-237,Nadia Awan,0343-2691308,nadia.awan237@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,45025,45025
+WEEK1-0281,2026-11-05,ORD-WEEK1-0090,CUST-160,Danish Hussain,0377-5628040,danish.hussain160@gmail.com,Store,Tea 500g,Groceries,Islamabad,3,646,1938
+WEEK1-0282,2026-11-05,ORD-WEEK1-0091,CUST-058,Usman Qureshi,0319-3904261,usman.qureshi58@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Islamabad,2,13425,26850
+WEEK1-0283,2026-11-05,ORD-WEEK1-0108,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Online,Shampoo 1L,Beauty & Care,Islamabad,2,1214,2428
+WEEK1-0284,05/11/2026,ORD-WEEK1-0109,CUST-150,Maryam Gill,0329-2382301,maryam.gill150@gmail.com,Store,Perfume 100ml,Beauty & Care,Peshawar,2,3971,7942
+WEEK1-0285,2026-11-05,ORD-WEEK1-0113,CUST-021,Bilal Chaudhry,0316-2736017,bilal.chaudhry21@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Lahore,3,1514,4542
+WEEK1-0286,2026-11-05,ORD-WEEK1-0117,CUST-008,Waqas Malik,0393-4154540,waqas.malik8@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Karachi,1,3050,"3,050"
+WEEK1-0287,2026-11-05,ORD-WEEK1-0118,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,1,3989,3989
+WEEK1-0288,2026-11-05,ORD-WEEK1-0121,CUST-215,Amna Awan,0395-2123856,amna.awan215@gmail.com,Online,Basmati Rice 5kg,Groceries,Lahore,2,1567,3134
+WEEK1-0289,2026-11-05,ORD-WEEK1-0122,CUST-099,Mehwish Ali,0350-8191948,mehwish.ali99@gmail.com,WhatsApp,Kids Suit,Clothing,Lahore,1,2042,2042
+WEEK1-0290,2026-11-05,ORD-WEEK1-0142,CUST-086,Shahid Malik,0356-6863429,shahid.malik86@gmail.com,WhatsApp,Face Cream,Beauty & Care,Rawalpindi,1,1834,1834
+WEEK1-0291,2026-11-05,ORD-WEEK1-0145,CUST-006, Omar Butt,0318-8720419,omar.butt6@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Islamabad,2,13541,27082
+WEEK1-0292,2026-11-05,ORD-WEEK1-0146,CUST-389,Shahid Gill,0311-5287685,shahid.gill389@gmail.com,Online,Curtain Set,Home & Kitchen,Islamabad,2,5157,10314
+WEEK1-0293,2026-11-05,ORD-WEEK1-0149,CUST-376,Rizwan Ali,0310.3115095,rizwan.ali376@gmail.com,Online,Formal Shirt,Clothing,Islamabad,2,2668,5336
+WEEK1-0294,2026-11-05,ORD-WEEK1-0151,CUST-077,Arslan Siddiqui,0322-5505591,arslan.siddiqui77@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Rawalpindi,2,4932,9864
+WEEK1-0295,2026-11-05,ORD-WEEK1-0167,CUST-197,Hira Sheikh,0310-3777615,hira.sheikh197@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,4,686,2744
+WEEK1-0296,2026-11-05,ORD-WEEK1-0171,CUST-292,Imran Butt,0384-2848194,imran.butt292@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Peshawar,2,1258,2516
+WEEK1-0297,2026-11-05,ORD-WEEK1-0177,CUST-337,Omar Abbasi,0343-7037242,omar.abbasi337@gmail.com,Store,Kids Suit,Clothing,Karachi,1,2089,2089
+WEEK1-0298,2026-11-05,ORD-WEEK1-0186,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Online,Sugar 5kg,Groceries,Islamabad,3,668,2004
+WEEK1-0299,2026-11-05,ORD-WEEK1-0189,CUST-135,Ayesha Malik,0365-8484675,ayesha.malik135@gmail.com,Store,Face Cream,Beauty & Care,Islamabad,1,1777,1777
+WEEK1-0300,2026-11-05,ORD-WEEK1-0189,CUST-135,Ayesha Malik,0365-8484675,ayesha.malik135@gmail.com,Store,Pressure Cooker,Home & Kitchen,Islamabad,1,7039,7039
+WEEK1-0301,2026-11-05,ORD-WEEK1-0192,CUST-342,Arslan Hussain,0330-4743039,arslan.hussain342@gmail.com,Store,Formal Shirt,Clothing,Lahore,1 pcs,2586,2586
+WEEK1-0302,2026-11-05,ORD-WEEK1-0202,CUST-056,Shahid Chaudhry,0361-5875760,shahid.chaudhry56@gmail.com,Store,Kids Suit,Clothing,Peshawar,2,2170,4340
+WEEK1-0303,05 Nov 2026,ORD-WEEK1-0210,CUST-202,Amna Malik,0357-9154656,amna.malik202@gmail.com,WhatsApp,LED TV 43in,Electronics,Rawalpindi,1,44900,44900
+WEEK1-0304,2026-11-05,ORD-WEEK1-0213,CUST-112,Zainab Warraich,0394-8064473,zainab.warraich112@gmail.com,Online,Kids Suit,Clothing,Islamabad,2,2299,4598
+WEEK1-0305,2026-11-05,ORD-WEEK1-0217,CUST-168,Arslan Chaudhry,0350-9922143,arslan.chaudhry168@gmail.com,Online,Ceiling Fan,Electronics,Peshawar,2,9076,18152
+WEEK1-0306,2026-11-05,ORD-WEEK1-0218,CUST-283,Danish Ahmed,0366-3537367,danish.ahmed283@gmail.com,Online,Ceiling Fan,Electronics,Lahore,2,9419,18838
+WEEK1-0307,2026-11-05,ORD-WEEK1-0219,CUST-100,Imran Ahmed,0390-9080312,imran.ahmed100@gmail.com,WhatsApp,Kurti 2pc,Clothing,RAWALPINDI,2,3965,7930
+WEEK1-0308,2026-11-05,ORD-WEEK1-0225,CUST-201,Bilal Chaudhry,0378-9941812,bilal.chaudhry201@gmail.com,Online,Pressure Cooker,Home & Kitchen,Rawalpindi,2,7406,14812
+WEEK1-0309,2026-11-05,ORD-WEEK1-0227,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,Store,Perfume 100ml,Beauty & Care,Rawalpindi,1,4028,4028
+WEEK1-0310,2026-11-05,ORD-WEEK1-0231,CUST-158,Rizwan Ahmed,0369-7958733,rizwan.ahmed158@gmail.com,Store,Kurti 2pc,Clothing,Karachi,2,3652,7304
+WEEK1-0311,2026-11-05,ORD-WEEK1-0250,CUST-311, Hira Chaudhry ,0317-1773584,hira.chaudhry311@gmail.com,Store,Basmati Rice 5kg,Groceries,Islamabad,2,1647,3294
+WEEK1-0312,2026-11-05,ORD-WEEK1-0251,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,Ceiling Fan,Electronics,Rawalpindi,1,9730,9730
+WEEK1-0313,2026-11-05,ORD-WEEK1-0252,CUST-157,Nadia Abbasi,0344-5223154,nadia.abbasi157@gmail.com,Store,Face Cream,Beauty & Care,Lahore,3,1925,5775
+WEEK1-0314,2026-11-05,ORD-WEEK1-0256,CUST-305,Amna Hussain,0377-4921843,amna.hussain305@gmail.com,WhatsApp,Kids Suit,Clothing,Rawalpindi,1,2178,2178
+WEEK1-0315,2026-11-05,ORD-WEEK1-0260,CUST-125,Ahmed Abbasi,0330-5104272,ahmed.abbasi125@gmail.com,Store,Atta 10kg,Groceries,Peshawar,2,1207,2414
+WEEK1-0316,2026-11-05,ORD-WEEK1-0264,CUST-053,Bilal Abbasi,0334-7039252,bilal.abbasi53@gmail.com,Store,Tea 500g,Groceries,Rawalpindi,2,732,1464
+WEEK1-0317,2026-11-05,ORD-WEEK1-0265,CUST-036,Saad Ali,0326-6382022,saad.ali36@gmail.com,Store,Curtain Set,Home & Kitchen,Lahore,2,5689,11378
+WEEK1-0318,2026-11-05,ORD-WEEK1-0270,CUST-035,Khadija Ahmed,0366-2000973,khadija.ahmed35@gmail.com,WhatsApp,Sugar 5kg,Groceries,Peshawar,2,618,1236
+WEEK1-0319,2026-11-05,ORD-WEEK1-0271,CUST-036,Saad Ali,0326-6382022,saad.ali36@gmail.com,Store,Winter Shawl,Clothing,Lahore,,2557,
+WEEK1-0320,2026-11-05,ORD-WEEK1-0271,CUST-036,Saad Ali,0326-6382022,saad.ali36@gmail.com,Store,Basmati Rice 5kg,Groceries,Lahore,3,1540,4620
+WEEK1-0321,2026-11-05,ORD-WEEK1-0272,CUST-087,Rizwan Butt,0314-8481662,rizwan.butt87@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Lahore,2,4467,8934
+WEEK1-0322,2026-11-05,ORD-WEEK1-0272,CUST-087,Rizwan Butt,0314-8481662,rizwan.butt87@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,3,1185,3555
+WEEK1-0323,2026-11-05,ORD-WEEK1-0282,CUST-057,Saad Ansari,0387-6309053,saad.ansari57@gmail.com,Online,Microwave Oven,Electronics,Rawalpindi,1,26308,26308
+WEEK1-0324,2026-11-05,ORD-WEEK1-0288,CUST-046,Waqas Warraich,0313-9077521,waqas.warraich46@gmail.com,Online,Hair Oil,Beauty & Care,Karachi,1,990,990
+WEEK1-0325,2026-11-05,ORD-WEEK1-0293,CUST-178,Rabia Siddiqui,0352-3273347,rabia.siddiqui178@gmail.com,WhatsApp,Kurti 2pc,Clothing,Lahore,1,3661,3661
+WEEK1-0326,2026-11-05,ORD-WEEK1-0295,CUST-390,Rizwan Ali,0397-6131139,rizwan.ali390@gmail.com,Store,Atta 10kg,Groceries,Peshawar,2,1105,2210
+WEEK1-0327,2026-11-05,ORD-WEEK1-0298,CUST-030,Noor Ahmed,0345-4642832,noor.ahmed30@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Karachi,2,2863,5726
+WEEK1-0328,2026-11-05,ORD-WEEK1-0299,CUST-037,Sara Qureshi,0351-2780053,sara.qureshi37@gmail.com,Store,Ceiling Fan,Electronics,Peshawar,1,9948,9948
+WEEK1-0329,2026-11-05,ORD-WEEK1-0301,CUST-327,Mehwish Chaudhry,0354-4826180,mehwish.chaudhry327@gmail.com,WhatsApp,non-stick cookware set,Home & Kitchen,Peshawar,1,9313,9313
+WEEK1-0330,2026-11-05,ORD-WEEK1-0302,CUST-302,Faisal Ali,0339-2277337,faisal.ali302@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Peshawar,2,5025,10050
+WEEK1-0331,2026-11-05,ORD-WEEK1-0303,CUST-023,Zainab Sheikh,0326-6312783,zainab.sheikh23@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,1,612,612
+WEEK1-0332,2026-11-05,ORD-WEEK1-0305,CUST-366,Ali Chaudhry,0375-1502158,ali.chaudhry366@gmail.com,Store,Basmati Rice 5kg,Groceries,Karachi,1,1584,1584
+WEEK1-0333,2026-11-05,ORD-WEEK1-0308,CUST-082,Rabia Ali,0345-3789695,rabia.ali82@gmail.com,Store,Curtain Set,Home & Kitchen,Karachi,2,4986,9972
+WEEK1-0334,2026-11-05,ORD-WEEK1-0311,CUST-134,Maryam Awan,0388-1814767,maryam.awan134@gmail.com,Store,Sugar 5kg,Groceries,Rawalpindi,1,626,626
+WEEK1-0335,2026-11-05,ORD-WEEK1-0313,CUST-197,Hira Sheikh,0310-3777615,hira.sheikh197@gmail.com,Online,LED TV 43in,Electronics,Islamabad ,1,44401,44401
+WEEK1-0336,2026-11-05,ORD-WEEK1-0318,CUST-189,Mahnoor Ansari,0344-6033850,mahnoor.ansari189@gmail.com,Store,Perfume 100ml,Beauty and Care,Lahore,1,4478,4478
+WEEK1-0337,2026-11-05,ORD-WEEK1-0321,CUST-233,Maryam Siddiqui,0398-4409107,maryam.siddiqui233@gmail.com,Store,Winter Shawl,Clothing,Lahore,2 pcs,2800,5600
+WEEK1-0338,2026-11-05,ORD-WEEK1-0329,CUST-242,Zainab Awan,0339-9125596,zainab.awan242@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Lahore,1,12351,12351
+WEEK1-0339,2026-11-05,ORD-WEEK1-0333,CUST-257,Hira Butt,0358-5651817,hira.butt257@gmail.com,Online,Hair Oil,Beauty & Care,Lahore,1,920,920
+WEEK1-0340,2026-11-05,ORD-WEEK1-0334,CUST-136,Khadija Ali,0374-1945026,khadija.ali136@gmail.com,Store,Microwave Oven,Electronics,Islamabad,1,22485,22485
+WEEK1-0341,2026-11-05,ORD-WEEK1-0335,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Pressure Cooker,Home & Kitchen,Islamabad,2,7020,14040
+WEEK1-0342,2026-11-05,ORD-WEEK1-0335,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Curtain Set,Home & Kitchen,Islamabad,1,5394,5394
+WEEK1-0343,2026-11-05,ORD-WEEK1-0336,CUST-222,Hassan Ansari,0348-9047036,no-email,Store,Kurti 2pc,Clothing,Peshawar,2,3639,7278
+WEEK1-0344,2026-11-05,ORD-WEEK1-0338,CUST-195,Ayesha Warraich,0364-6308044,ayesha.warraich195@gmail.com,Online,Curtain Set,Home & Kitchen,Islamabad,1,5203,5203
+WEEK1-0345,2026-11-05,ORD-WEEK1-0340,CUST-340,Usman Gill,0386-6935173,usman.gill340@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,9387,9387
+WEEK1-0346,2026-11-05,ORD-WEEK1-0340,CUST-340,Usman Gill,0386-6935173,usman.gill340@gmail.com,Online,Perfume 100ml,Beauty & Care,Islamabad,2,4601,9202
+WEEK1-0347,2026-11-05,ORD-WEEK1-0342,CUST-277,Omar Awan,0325-6483348,omar.awan277@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Peshawar,1,13525,13525
+WEEK1-0348,2026-11-05,ORD-WEEK1-0346,CUST-192,Hassan Raza,0355-5940615,hassan.raza192@gmail.com,WhatsApp,Kids Suit,Clothing,Islamabad,1,2058,2058
+WEEK1-0349,2026-11-05,ORD-WEEK1-0349,CUST-376,Rizwan Ali,0310-3115095,rizwan.ali376@gmail.com,Store,Tea 500g,Groceries ,Islamabad,1,668,668
+WEEK1-0350,2026-11-05,ORD-WEEK1-0353,CUST-381,Bilal Malik,0350-1118077,bilal.malik381@gmail.com,Store,Smartphone 5G,Electronics,Karachi,1,48142,48142
+WEEK1-0351,2026-11-05,ORD-WEEK1-0356,CUST-395,Hassan Qureshi,0331-8136113,hassan.qureshi395@gmail.com,Store,Air Cooler,Electronics,Karachi,1,19095,19095
+WEEK1-0352,2026-11-05,ORD-WEEK1-0358,CUST-109,Danish Ansari,0313.6157174,danish.ansari109@gmail.com,Store,LED TV 43in,Electronics,Islamabad,1,43872,43872
+WEEK1-0353,2026-11-05,ORD-WEEK1-0362,CUST-379,Usman Ali,0353-1929656,usman.ali379@gmail.com,Store,Winter Shawl,Clothing,Rawalpindi,1,2497,2497
+WEEK1-0354,2026-11-05,ORD-WEEK1-0366,CUST-103,Hamza Hussain,0332-9714757,hamza.hussain103@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Karachi,1,9569,9569
+WEEK1-0355,2026-11-06,ORD-WEEK1-0001,CUST-250,Mahnoor Khan,0370-5265457,mahnoor.khan250@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,3,904,2712
+WEEK1-0356,2026-11-06,ORD-WEEK1-0002,CUST-038,Amna Qureshi,0375-9083918,amna.qureshi38@gmail.com,Store,Hair Oil,Beauty & Care,Islamabad,1,983,983
+WEEK1-0357,2026-11-06,ORD-WEEK1-0008,CUST-002,Noor Khan,0392-5272922,noor.khan2@gmail.com,Online,Atta 10kg,Groceries,Lahore,1,1181,"Rs. 1,181"
+WEEK1-0358,2026-11-06,ORD-WEEK1-0009,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Store,Air Cooler,Electronics,Islamabad,1,20121,20121
+WEEK1-0359,2026-11-06,ORD-WEEK1-0011,CUST-090,Omar Chaudhry,0338-5813235,,Online,Face Cream,Beauty & Care,Islamabad,3,1777,5331
+WEEK1-0360,2026-11-06,ORD-WEEK1-0025,CUST-110,Nadia Gill,0332-4261794,nadia.gill110@gmail.com,Store,Atta 10kg,Groceries,Islamabad,3,1190,3570
+WEEK1-0361,2026-11-06,ORD-WEEK1-0026,CUST-284,Nadia Malik,0392-7559146,nadia.malik284@gmail.com,Online,Sugar 5kg,GROCERIES,Islamabad,3,625,1875
+WEEK1-0362,2026-11-06,ORD-WEEK1-0036,CUST-319,Ayesha Khan,0310-9035901,ayesha.khan319@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,3,1149,3447
+WEEK1-0363,2026-11-06,ORD-WEEK1-0042,CUST-228,Talha Ahmed,0363-9039925,talha.ahmed228@gmail.com,Store,Atta 10kg,Groceries,Rawalpindi,3,1247,3741
+WEEK1-0364,2026-11-06,ORD-WEEK1-0045,CUST-169,Ahmed Khan,0368-7965528,ahmed.khan169@gmail.com,WhatsApp,Sugar 5kg,Groceries,Islamabad,2,674,1348
+WEEK1-0365,2026-11-06,ORD-WEEK1-0046,CUST-065,Fatima Warraich ,0349-1900132,fatima.warraich65@gmail.com,Store,Formal Shirt,Clothing,Islamabad,1,2602,2602
+WEEK1-0366,2026-11-06,ORD-WEEK1-0059,CUST-102,Ahmed Siddiqui,0328-2514948,ahmed.siddiqui102@gmail.com,WhatsApp,Microwave Oven,Electronics,Karachi,1,26003,26003
+WEEK1-0367,2026-11-06,ORD-WEEK1-0073,CUST-146,Usman Butt,0388-4612278,usman.butt146@gmail.com,Store,Ceiling Fan,Electronics,Rawalpindi,1,8944,8944
+WEEK1-0368,2026-11-06,ORD-WEEK1-0074,CUST-350,Hassan Sheikh,0387-3125764,hassan.sheikh350@gmail.com,Store,Ceiling Fan,Electronics,Islamabad,1,8817,8817
+WEEK1-0369,2026-11-06,ORD-WEEK1-0075,CUST-105,Imran Ansari,+92 366 4495845,imran.ansari105@gmail.com,Online,Kids Suit,Clothing,Lahore,1,2127,2127
+WEEK1-0370,2026-11-06,ORD-WEEK1-0075,CUST-105,Imran Ansari,0366-4495845,imran.ansari105@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9078,9078
+WEEK1-0371,2026-11-06,ORD-WEEK1-0079,CUST-358,Mahnoor Raza,0389-8627674,mahnoor.raza358@gmail.com,Online,Pressure  Cooker,Home & Kitchen,Rawalpindi,1,6946,6946
+WEEK1-0372,2026-11-06,ORD-WEEK1-0100,CUST-024,Imran Ahmed,0321-8760609,imran.ahmed24@gmail.com,Store,Tea 500g,Groceries,Islamabad,2,741,1482
+WEEK1-0373,2026-11-06,ORD-WEEK1-0105,CUST-051,Usman Abbasi,0340-8860896,usman.abbasi51@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,9207,9207
+WEEK1-0374,2026-11-06,ORD-WEEK1-0110,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,Kids Suit,Clothing,Rawalpindi,2,2228,4456
+WEEK1-0375,2026-11-06,ORD-WEEK1-0116,CUST-359,Fatima Khan,0344-6688125,fatima.khan359@gmail.com,Store,Tea 500g,Groceries,Islamabad,1,680,680
+WEEK1-0376,2026-11-06,ORD-WEEK1-0120,CUST-010,Shahid Qureshi,0359-6889699,shahid.qureshi10@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,2,8608,17216
+WEEK1-0377,2026-11-06,ORD-WEEK1-0125,CUST-293,Hamza Chaudhry,0316-4361351,hamza.chaudhry293@gmail.com,Store,Tea 500g,Groceries,Peshawar,1,690,690
+WEEK1-0378,2026-11-06,ORD-WEEK1-0127,CUST-269,Mehwish Ali,0380-2939807,mehwish.ali269@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Lahore,2,4344,8688
+WEEK1-0379,2026-11-06,ORD-WEEK1-0128,CUST-372,Ahmed Ansari,03758646534,ahmed.ansari372@gmail.com,WhatsApp,Air Cooler,Electronics,Peshawar,1,18968,18968
+WEEK1-0380,2026-11-06,ORD-WEEK1-0133,CUST-191,Amna Sheikh,0376-1518714,amna.sheikh191@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,2,976,1952
+WEEK1-0381,2026-11-06,ORD-WEEK1-0133,CUST-191,Amna Sheikh,0376-1518714,amna.sheikh191@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,1,3314,3314
+WEEK1-0382,2026-11-06,ORD-WEEK1-0134,CUST-208,Saad Ansari,0339-3939711,saad.ansari208@gmail.com,WhatsApp,Men Kurta,Clothing,Karachi,1,3228,3228
+WEEK1-0383,2026-11-06,ORD-WEEK1-0138,CUST-361,Omar Ali,0348-5439827,omar.ali361@gmail.com,Online,Basmati Rice 5kg,Groceries,Rawalpindi,2,1602,3204
+WEEK1-0384,2026-11-06,ORD-WEEK1-0140,CUST-172,Usman Butt,0371-5968829,usman.butt172@gmail.com,Online,Kurti 2pc,CLOTHING,Islamabad,2,3946,7892
+WEEK1-0385,2026-11-06,ORD-WEEK1-0140,CUST-172,Usman Butt,0371-5968829,usman.butt172@gmail.com,Online,Perfume 100ml,Beauty & Care,Islamabad,1,4341,4341
+WEEK1-0386,2026-11-06,ORD-WEEK1-0148,CUST-346,Faisal Hussain,0376-7380407,faisal.hussain346@gmail.com,Online,Winter Shawl,Clothing,Rawalpindi,1,2739,2739
+WEEK1-0387,2026-11-06,ORD-WEEK1-0152,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,WhatsApp,Winter Shawl,Clothing,Rawalpindi,2,2709,5418
+WEEK1-0388,2026-11-06,ORD-WEEK1-0153,CUST-070,Ahmed Butt,0390-6939139,ahmed.butt70@gmail.com,Store,Kurti 2pc,Clothing,Lahore,1,4002,4002
+WEEK1-0389,2026-11-06,ORD-WEEK1-0154,CUST-382,Ali Ahmed,0370-9069013,ali.ahmed382@gmail.com,Store,Air Cooler,Electronics,Islamabad,1,18364,18364
+WEEK1-0390,2026-11-06,ORD-WEEK1-0159,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,Online,Ghee 5kg,Groceries,Rawalpindi,1,3698,3698
+WEEK1-0391,2026-11-06,ORD-WEEK1-0176,CUST-354,Sara Khan,0326-1614678,sara.khan354@gmail.com,Store,Basmati Rice 5kg,Groceries,Lahore,2,1394,2788
+WEEK1-0392,2026-11-06,ORD-WEEK1-0178,CUST-033,Bilal Abbasi,0388-2002166,bilal.abbasi33@gmail.com,Online,Hair Oil,Beauty & Care,Karachi,1,1006,"1,006"
+WEEK1-0393,2026-11-06,ORD-WEEK1-0181,CUST-008,Waqas Malik,0393-4154540,waqas.malik8@gmail.com,Store,Ghee 5kg,Groceries,Karachi,2,3231,6462
+WEEK1-0394,2026-11-06,ORD-WEEK1-0182,CUST-109,Danish Ansari,0313-6157174,danish.ansari109@gmail.com,Online,Pressure Cooker,Home & Kitchen,Islamabad,2,6658,13316
+WEEK1-0395,2026-11-06,ORD-WEEK1-0185,CUST-122, Rabia Ahmed,0337-4368257,rabia.ahmed122@gmail.com,Store,Air Cooler,Electronics,Karachi,1,19581,19581
+WEEK1-0396,2026-11-06,ORD-WEEK1-0185,CUST-122,Rabia Ahmed,0337-4368257,rabia.ahmed122@gmail.com,Store,Pressure Cooker,Home & Kitchen,Karachi,2 pcs,6681,13362
+WEEK1-0397,2026-11-06,ORD-WEEK1-0190,CUST-086,Shahid Malik,0356-6863429,shahid.malik86@gmail.com,Online,Hair Oil,Beauty & Care,Rawalpindi,2,887,1774
+WEEK1-0398,2026-11-06,ORD-WEEK1-0199,CUST-262,Usman Raza,0337-9557500,usman.raza262@gmail.com,WhatsApp,SOFA COVER SET,Home & Kitchen,Islamabad,1,4503,4503
+WEEK1-0399,2026-11-06,ORD-WEEK1-0205,CUST-400,Mehwish Chaudhry,0355-8669451,mehwish.chaudhry400@gmail.com,Online,Kurti 2pc,Clothing,Islamabad,1,3706,3706
+WEEK1-0400,2026-11-06,ORD-WEEK1-0216,CUST-102,Ahmed Siddiqui,0328-2514948,ahmed.siddiqui102@gmail.com,Online,Smartphone 5G,Electronics,Karachi,1,53930,53930
+WEEK1-0401,2026-11-06,ORD-WEEK1-0223,CUST-315,Maryam Malik,0365-9791081,maryam.malik315@gmail.com,Online,Basmati Rice 5kg,Groceries,Islamabad,1,1429,1429
+WEEK1-0402,2026-11-06,ORD-WEEK1-0225,CUST-201,Bilal Chaudhry,0378-9941812,bilal.chaudhry201@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Rawalpindi,-2,4601,-9202
+WEEK1-0403,2026-11-06,ORD-WEEK1-0226,CUST-345,Ali Awan ,0389-9639537,ali.awan345@gmail.com,Online,Cooking Oil 5L,Groceries,Islamabad,2,3048,6096
+WEEK1-0404,2026-11-06,ORD-WEEK1-0228,CUST-140,Saad Khan,0310-2902685,saad.khan140@gmail.com,Online,KIDS SUIT,Clothing,Rawalpindi,1,2131,2131
+WEEK1-0405,2026-11-06,ORD-WEEK1-0237,CUST-306,Rabia Butt,0346-7578828,rabia.butt306@gmail.com,Store,Ghee 5kg,Groceries,Islamabad,2,3236,6472
+WEEK1-0406,2026-11-06,ORD-WEEK1-0239,CUST-052,Bilal Hussain,0389-7306842,bilal.hussain52@gmail.com,WhatsApp,Basmati Rice 5kg,groceries,Islamabad,1,1592,1592
+WEEK1-0407,2026-11-06,ORD-WEEK1-0239,CUST-052,Bilal Hussain,0389-7306842,bilal.hussain52@gmail.com,WhatsApp,Microwave Oven,Electronics,Islamabad,1,22121,22121
+WEEK1-0408,2026-11-06,ORD-WEEK1-0242,CUST-327,Mehwish Chaudhry,0354-4826180,mehwish.chaudhry327@gmail.com,Online,Ceiling Fan,Electronics,Peshawar,2,9959,19918
+WEEK1-0409,2026-11-06,ORD-WEEK1-0244,CUST-273,Sara Ahmed,0380-4316419,sara.ahmed273@gmail.com,Store,Sugar 5kg,Groceries,Peshawar,3,643,1929
+WEEK1-0410,2026-11-06,ORD-WEEK1-0245,CUST-027,Mahnoor Sheikh,0366-4390543,mahnoor.sheikh27@gmail.com,Online,Shampoo 1L,Beauty & Care,Islamabad,3,1120,3360
+WEEK1-0411,2026-11-06,ORD-WEEK1-0247,CUST-300,Mehwish Ali,0390-5065585,mehwish.ali300@gmail.com,Online,Microwave Oven,Electronics,Islamabad,1,24268,24268
+WEEK1-0412,2026-11-06,ORD-WEEK1-0254,CUST-226,Hassan Ahmed,0329-3260464,hassan.ahmed226@gmail.com,Store,Cooking Oil 5L,Groceries,Islamabad,2 pcs,2985,5970
+WEEK1-0413,2026-11-06,ORD-WEEK1-0256,CUST-305,Amna Hussain,0377-4921843,amna.hussain305@gmail.com,WhatsApp,Smartphone 5G,Electronics,Rawalpindi,1,55197,55197
+WEEK1-0414,2026-11-06,ORD-WEEK1-0279,CUST-146,Usman Butt,+92 388 4612278,usman.butt146@gmail.com,Store,Kids Suit,Clothing,Rawalpindi,1,2254,2254
+WEEK1-0415,06/11/2026,ORD-WEEK1-0283,CUST-048,Saad Ansari,0374-2524654,saad.ansari48@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,43360,43360
+WEEK1-0416,2026-11-06,ORD-WEEK1-0290,CUST-087,Rizwan Butt,0314-8481662,rizwan.butt87@gmail.com,Online,Men Kurta,Clothing,Lahore,2,3392,6784
+WEEK1-0417,2026-11-06,ORD-WEEK1-0292,CUST-148,Danish Raza,0363-2889425,,Online,Ceiling Fan,Electronics,Peshawar,1,9244,9244
+WEEK1-0418,2026-11-06,ORD-WEEK1-0293,CUST-178,Rabia Siddiqui,0352-3273347,rabia.siddiqui178@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Lahore,1,4195,4195
+WEEK1-0419,2026-11-06,ORD-WEEK1-0298,CUST-030,Noor Ahmed,0345-4642832,noor.ahmed30@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Karachi,2,8558,17116
+WEEK1-0420,2026-11-06,ORD-WEEK1-0309,CUST-373,Fatima Awan,0320-4780333,fatima.awan373@gmail.com,Online,Ghee 5kg,Groceries,Karachi,2,3396,6792
+WEEK1-0421,2026-11-06,ORD-WEEK1-0309,CUST-373,Fatima Awan,0320-4780333,fatima.awan373@gmail.com,Online,Sugar 5kg,Groceries,Karachi,3,674,2022
+WEEK1-0422,2026-11-06,ORD-WEEK1-0314,CUST-383,Bilal Sheikh,0393-2617266,bilal.sheikh383@gmail.com,Online,Winter  Shawl,Clothing,Islamabad,1,2667,2667
+WEEK1-0423,2026-11-06,ORD-WEEK1-0320,CUST-307,Amna Abbasi,0364-8281424,amna.abbasi307@gmail.com,Online,Ceiling Fan,Electronics,Islamabad,2,9016,18032
+WEEK1-0424,2026-11-06,ORD-WEEK1-0322,CUST-106,Fatima Gill,0379-2266284,fatima.gill106@gmail.com,Store,Men Kurta,Clothing,islamabad,1,3297,3297
+WEEK1-0425,2026-11-06,ORD-WEEK1-0325,CUST-231,Hamza Siddiqui,0384-7145486,hamza.siddiqui231@gmail.com,Store,Curtain Set,Home and Kitchen,Islamabad,1,5394,5394
+WEEK1-0426,2026-11-06,ORD-WEEK1-0327,CUST-044,Hamza Ansari,0319-9276500,hamza.ansari44@gmail.com,Online,Perfume 100ml,Beauty & Care,Rawalpindi,1,4018,4018
+WEEK1-0427,2026-11-06,ORD-WEEK1-0331,CUST-368,Amna Siddiqui,0340-7742321,amna.siddiqui368@gmail.com,Store,Men Kurta,Clothing,Peshawar,2 pcs,3133,6266
+WEEK1-0428,2026-11-06,ORD-WEEK1-0332,CUST-258,Fatima Qureshi,0319-8381227,fatima.qureshi258@gmail.com,Online,Pressure Cooker,Home & Kitchen,Islamabad,1,7373,7373
+WEEK1-0429,2026-11-06,ORD-WEEK1-0335,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Islamabad,2,4617,9234
+WEEK1-0430,2026-11-06,ORD-WEEK1-0340,CUST-340, Usman Gill,0386-6935173,usman.gill340@gmail.com,Online,Ceiling Fan,Electronics,Islamabad,1,8759,8759
+WEEK1-0431,2026-11-06,ORD-WEEK1-0341,CUST-149,Bilal Sheikh,0381-9246754,bilal.sheikh149@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,48702,48702
+WEEK1-0432,2026-11-06,ORD-WEEK1-0345,CUST-167,Bilal Chaudhry,0343-6778760,bilal.chaudhry167@gmail.com,Store,Ghee 5kg,Groceries,Islamabad,1,3637,3637
+WEEK1-0433,2026-11-06,ORD-WEEK1-0356,CUST-395,Hassan Qureshi,0331-8136113,hassan.qureshi395@gmail.com,Store,Formal Shirt,Clothing ,Karachi,2,2725,5450
+WEEK1-0434,06/11/2026,ORD-WEEK1-0358,CUST-109,Danish Ansari,0313-6157174,danish.ansari109@gmail.com,Store,Pressure Cooker,Home & Kitchen,Islamabad,2,6615,13230
+WEEK1-0435,2026-11-06,ORD-WEEK1-0363,CUST-210,Shahid Ansari,0397-6005342,shahid.ansari210@gmail.com,Online,Winter Shawl,Clothing,Rawalpindi,1,2465,2465
+WEEK1-0436,2026-11-07,ORD-WEEK1-0001,CUST-250,Mahnoor Khan,0370-5265457,mahnoor.khan250@gmail.com,Store,Curtain Set,Home & Kitchen,Rawalpindi,1,5102,5102
+WEEK1-0437,2026-11-07,ORD-WEEK1-0016,CUST-273,Sara Ahmed,0380-4316419,sara.ahmed273@gmail.com,Store,Perfume 100ml,Beauty & Care,Peshawar,2,3871,"7,742"
+WEEK1-0438,2026-11-07,ORD-WEEK1-0022,CUST-083,Waqas Ali,0346-6563124,waqas.ali83@gmail.com,Store,Cooking  Oil  5L,Groceries,Islamabad,2,2802,5604
+WEEK1-0439,2026-11-07,ORD-WEEK1-0022,CUST-083,Waqas Ali,0346-6563124,waqas.ali83@gmail.com,Store,Kids Suit,Clothing,Islamabad,2,1934,3868
+WEEK1-0440,2026-11-07,ORD-WEEK1-0025,CUST-110,Nadia Gill,0332-4261794,nadia.gill110@gmail.com,Store,Kurti 2pc,Clothing,Islamabad,1,3510,3510
+WEEK1-0441,2026-11-07,ORD-WEEK1-0025,CUST-110,Nadia Gill,0332-4261794,nadia.gill110@gmail.com,Store,Face Cream,Beauty & Care,Islamabad,1,1669,1669
+WEEK1-0442,2026-11-07,ORD-WEEK1-0029,CUST-323,Maryam Siddiqui,0398-7777705,maryam.siddiqui323@gmail.com,Online,Microwave Oven,Electronics,Islamabad,1 pcs,23663,23663
+WEEK1-0443,2026-11-07,ORD-WEEK1-0044,CUST-067,Talha Ansari,0371-9312007,talha.ansari67@gmail.com,Store,Cooking Oil 5L,Groceries,Islamabad,2,3012,6024
+WEEK1-0444,2026-11-07,ORD-WEEK1-0046,CUST-065,Fatima Warraich,0349-1900132,fatima.warraich65@gmail.com,Store,Hair Oil,Beauty & Care,Islamabad,2,961,1922
+WEEK1-0445,2026-11-07,ORD-WEEK1-0047,CUST-393,Nadia Siddiqui,0340-1146822,nadia.siddiqui393@gmail.com,WhatsApp,basmati rice 5kg,Groceries,Islamabad,1,1618,1618
+WEEK1-0446,2026-11-07,ORD-WEEK1-0051,CUST-306,Rabia Butt,0346-7578828,rabia.butt306@gmail.com,Online,Air Cooler,Electronics,Islamabad,1,19563,19563
+WEEK1-0447,2026-11-07,ORD-WEEK1-0053,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,9487,9487
+WEEK1-0448,2026-11-07,ORD-WEEK1-0054,CUST-220,Amna Ali,0360-8006563,amna.ali220@gmail.com,Store,LED TV 43in,Electronics,Peshawar,1,45060,45060
+WEEK1-0449,2026-11-07,ORD-WEEK1-0057,CUST-014,Ahmed Warraich,+92 310 7351077,ahmed.warraich14@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,2,9496,18992
+WEEK1-0450,2026-11-07,ORD-WEEK1-0065,CUST-388,Mehwish Siddiqui,0343-6715319,mehwish.siddiqui388@gmail.com,Online,Atta 10kg,Groceries,Lahore,2,1158,2316
+WEEK1-0451,2026-11-07,ORD-WEEK1-0066,CUST-234,Rabia Ali,0349-7967258,rabia.ali234@gmail.com,Store,Winter Shawl,Clothing,Lahore,2,2813,5626
+WEEK1-0452,2026-11-07,ORD-WEEK1-0071,CUST-139,Sana Malik,0394-8748824,sana.malik139@gmail.com,Online,Perfume 100ml,Beauty & Care,Islamabad,1,4212,4212
+WEEK1-0453,2026-11-07,ORD-WEEK1-0074,CUST-350,Hassan Sheikh,0387-3125764,hassan.sheikh350@gmail.com,Store,Smartphone 5G,Electronics,Islamabad,1,48742,48742
+WEEK1-0454,2026-11-07,ORD-WEEK1-0080,CUST-336,Usman Chaudhry,0384-2317308,usman.chaudhry336@gmail.com,Store,Ghee 5kg,Groceries,Lahore,2,3219,6438
+WEEK1-0455,2026-11-07,ORD-WEEK1-0084,CUST-229,Arslan Butt,0326-5511973,arslan.butt229@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Islamabad,1,3955,3955
+WEEK1-0456,2026-11-07,ORD-WEEK1-0086,CUST-331,Amna Khan,0327-4391839,amna.khan331@gmail.com,Store,Curtain Set,Home & Kitchen,Islamabad,2,5412,10824
+WEEK1-0457,2026-11-07,ORD-WEEK1-0097,CUST-260,Sara Chaudhry,0328-5437659,sara.chaudhry260@gmail.com,Store,Sugar 5kg,GROCERIES,Peshawar,4,634,2536
+WEEK1-0458,2026-11-07,ORD-WEEK1-0103,CUST-053,Bilal Abbasi,0334-7039252,bilal.abbasi53@gmail.com,Store,Microwave Oven,Electronics,Rawalpindi,1,24745,24745
+WEEK1-0459,2026-11-07,ORD-WEEK1-0111,CUST-156,Zainab Abbasi,0315-7071256,zainab.abbasi156@gmail.com,Online,Smartphone 5G,Electronics,Karachi,1,54595,54595
+WEEK1-0460,2026-11-07,ORD-WEEK1-0111,CUST-156,Zainab Abbasi,0315-7071256,zainab.abbasi156@gmail.com,Online,Tea 500g,Groceries,Karachi,3,694,2082
+WEEK1-0461,2026-11-07,ORD-WEEK1-0114,CUST-395,Hassan Qureshi,0331-8136113,hassan.qureshi395@gmail.com,Online,Air Cooler,Electronics,Karachi,1 pcs,17456,17456
+WEEK1-0462,2026-11-07,ORD-WEEK1-0114,CUST-395,Hassan Qureshi,0331-8136113,hassan.qureshi395@gmail.com,Online,Kids Suit,Clothing,Karachi,1,1965,1965
+WEEK1-0463,2026-11-07,ORD-WEEK1-0115,CUST-119,Zainab Ansari,0393-1030095,zainab.ansari119@gmail.com,Online,Kids Suit,Clothing,Peshawar,1,2197,2197
+WEEK1-0464,2026-11-07,ORD-WEEK1-0124,CUST-282, Imran Hussain ,0394-5319238,imran.hussain282@gmail.com,Store,Kids Suit,Clothing,Peshawar,2,2021,4042
+WEEK1-0465,2026-11-07,ORD-WEEK1-0135,CUST-031,Amna Khan,0376-9467415,amna.khan31@gmail.com,Online,Hair Oil,Beauty & Care,Islamabad,2,957,1914
+WEEK1-0466,2026-11-07,ORD-WEEK1-0141,CUST-201,Bilal Chaudhry,0378-9941812,bilal.chaudhry201@gmail.com,Online,Hair Oil,Beauty & Care,Rawalpindi,1,874,874
+WEEK1-0467,2026-11-07,ORD-WEEK1-0143,CUST-155,Bilal Chaudhry,0382-2889235,bilal.chaudhry155@gmail.com,Store,Atta 10kg,Groceries,Peshawar,3,1109,3327
+WEEK1-0468,2026-11-07,ORD-WEEK1-0147,CUST-138,Imran Ali,0346-7614436,imran.ali138@gmail.com,Store,Atta 10kg,Groceries,Rawalpindi,1,1265,1265
+WEEK1-0469,2026-11-07,ORD-WEEK1-0163,CUST-316,Ahmed Abbasi,0324-3906870,ahmed.abbasi316@gmail.com,Store,Hair Oil,Beauty & Care,Islamabad,3,907,2721
+WEEK1-0470,2026-11-07,ORD-WEEK1-0164,CUST-382,Ali Ahmed,0370-9069013,ali.ahmed382@gmail.com,Store,Atta  10kg,Groceries,Islamabad,2,1152,2304
+WEEK1-0471,2026-11-07,ORD-WEEK1-0165,CUST-121,Usman Siddiqui,0367-3976024,usman.siddiqui121@gmail.com,Store,Winter Shawl,Clothing,Islamabad,2,2598,5196
+WEEK1-0472,2026-11-07,ORD-WEEK1-0166,CUST-371,Omar Gill,0385-3707665,omar.gill371@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,12064,24128
+WEEK1-0473,2026-11-07,ORD-WEEK1-0168,CUST-331,Amna Khan,0327-4391839,amna.khan331@gmail.com,Online,Ghee 5kg,Groceries,Islamabad,2,3480,6960
+WEEK1-0474,2026-11-07,ORD-WEEK1-0179,CUST-371,Omar Gill,0385-3707665,omar.gill371@gmail.com,Online,Cooking Oil 5L,Groceries,Rawalpindi,1,2740,2740
+WEEK1-0475,2026-11-07,ORD-WEEK1-0183,CUST-114,Sana Qureshi,0348.3383364,sana.qureshi114@gmail.com,Store,Kurti 2pc,Clothing,Islamabad,1,4010,4010
+WEEK1-0476,2026-11-07,ORD-WEEK1-0193,CUST-393,Nadia Siddiqui,0340-1146822,nadia.siddiqui393@gmail.com,Store,Ceiling Fan,Electronics,Islamabad,2,9730,19460
+WEEK1-0477,2026-11-07,ORD-WEEK1-0196,CUST-293,Hamza Chaudhry,0316-4361351,ahmed@,Store,Cooking Oil 5L,Groceries,Peshawar,1,2958,2958
+WEEK1-0478,2026-11-07,ORD-WEEK1-0197,CUST-037,Sara Qureshi,0351-2780053,sara.qureshi37@gmail.com,Store,Formal Shirt,Clothing,Peshawar,1,2842,2842
+WEEK1-0479,2026-11-07,ORD-WEEK1-0206,CUST-041,Ahmed Khan,0312-5908903,ahmed.khan41@gmail.com,Online,Kids Suit,Clothing,Lahore,1,2306,2306
+WEEK1-0480,2026-11-07,ORD-WEEK1-0206,CUST-041,Ahmed Khan,0312-5908903,ahmed.khan41@gmail.com,Online,LED  TV  43in,Electronics,Lahore,1,50046,50046
+WEEK1-0481,2026-11-07,ORD-WEEK1-0208,CUST-270,Shahid Siddiqui,0357-8784583,shahid.siddiqui270@gmail.com,Online,Formal Shirt,Clothing,Islamabad,2,2805,5610
+WEEK1-0482,2026-11-07,ORD-WEEK1-0211,CUST-047,Amna Sheikh,0372-8103714,amna.sheikh47@gmail.com,Online,DINNER SET 32PC,Home & Kitchen,Islamabad,1,12205,12205
+WEEK1-0483,2026-11-07,ORD-WEEK1-0212,CUST-328,Hira Abbasi,0322-1253747,hira.abbasi328@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,ISLAMABAD,1,8233,8233
+WEEK1-0484,2026-11-07,ORD-WEEK1-0214,CUST-310,Mahnoor Khan,0321-5058315,mahnoor.khan310@gmail.com,Store,Kids Suit,Clothing,Islamabad,2,1967,3934
+WEEK1-0485,2026-11-07,ORD-WEEK1-0219,CUST-100,Imran Ahmed,0390-9080312,imran.ahmed100@gmail.com,WhatsApp,Tea 500g,Groceries,Rawalpindi,3,644,1932
+WEEK1-0486,2026-11-07,ORD-WEEK1-0220,CUST-364,Fatima Qureshi,0390-4517661,fatima.qureshi364@gmail.com,Store,Tea 500g,Groceries,Islamabad,2,661,1322
+WEEK1-0487,2026-11-07,ORD-WEEK1-0222,CUST-029,Faisal Chaudhry,0369-6707518,faisal.chaudhry29@gmail.com,Online,Kurti 2pc,Clothing,Islamabad,,3618,
+WEEK1-0488,2026-11-07,ORD-WEEK1-0229,CUST-099,Mehwish Ali,0350-8191948,mehwish.ali99@gmail.com,WhatsApp,LED TV 43in,Electronics,Lahore,1,45777,45777
+WEEK1-0489,2026-11-07,ORD-WEEK1-0230,CUST-015,Nadia Chaudhry,03258399273,nadia.chaudhry15@gmail.com,Online,Atta 10kg,Groceries,Rawalpindi,2,1169,2338
+WEEK1-0490,2026-11-07,ORD-WEEK1-0230,CUST-015,Nadia Chaudhry,0325-8399273,nadia.chaudhry15@gmail.com,Online,Men Kurta,Clothing,Rawalpindi,1,3212,3212
+WEEK1-0491,2026-11-07,ORD-WEEK1-0233,CUST-116,Zainab Raza,0358-4957067,zainab.raza116@gmail.com,Online,Ghee 5kg,Groceries,Islamabad,2,3415,6830
+WEEK1-0492,2026-11-07,ORD-WEEK1-0236,CUST-204,Hamza Warraich,0356-5480546,hamza.warraich204@gmail.com,Online,Kurti 2pc,Clothing,Islamabad,1,4033,4033
+WEEK1-0493,2026-11-07,ORD-WEEK1-0244,CUST-273,Sara Ahmed,0380-4316419,sara.ahmed273@gmail.com,Store,Basmati Rice 5kg,Groceries,Peshawar,3,1572,4716
+WEEK1-0494,07 Nov 2026,ORD-WEEK1-0245,CUST-027,Mahnoor Sheikh,0366-4390543,mahnoor.sheikh27@gmail.com,Online,Men Kurta,Clothing,Islamabad,1,3384,3384
+WEEK1-0495,07/11/2026,ORD-WEEK1-0246,CUST-271,Waqas Awan,0315-8335760,waqas.awan271@gmail.com,Online,Pressure Cooker,Home & Kitchen,Karachi,2,6931,13862
+WEEK1-0496,2026-11-07,ORD-WEEK1-0248,CUST-126,Fatima Malik,0315-2028079,fatima.malik126@gmail.com,Online,Hair Oil,Beauty & Care,Islamabad,3,994,2982
+WEEK1-0497,2026-11-07,ORD-WEEK1-0249,CUST-314,Ayesha Malik,0391-1031723,ayesha.malik314@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Islamabad,2,8384,16768
+WEEK1-0498,2026-11-07,ORD-WEEK1-0251,CUST-141,Mahnoor Ansari,0379-1007923,mahnoor.ansari141@gmail.com,Store,Men Kurta,Clothing,Rawalpindi,2,3161,6322
+WEEK1-0499,2026-11-07,ORD-WEEK1-0255,CUST-305,Amna Hussain,0377-4921843,amna.hussain305@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,9546,9546
+WEEK1-0500,2026-11-07,ORD-WEEK1-0256,CUST-305,Amna Hussain,0377-4921843,amna.hussain305@gmail.com,WhatsApp,Ceiling Fan,Electronics,Rawalpindi,1,8761,8761
+WEEK1-0501,2026-11-07,ORD-WEEK1-0257,CUST-028,Khadija Awan,0357-1935461,khadija.awan28@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Peshawar,2,9629,19258
+WEEK1-0502,2026-11-07,ORD-WEEK1-0258,CUST-002, Noor Khan ,0392-5272922,noor.khan2@gmail.com,Store,Hair Oil,Beauty & Care,Lahore,3,942,2826
+WEEK1-0503,2026-11-07,ORD-WEEK1-0265,CUST-036,Saad Ali,0326-6382022,saad.ali36@gmail.com,Store,Kids Suit,Clothing,Lahore,2,2190,4380
+WEEK1-0504,07 Nov 2026,ORD-WEEK1-0267,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Store,Smartphone 5G,Electronics,Islamabad,1,53232,53232
+WEEK1-0505,2026-11-07,ORD-WEEK1-0271,CUST-036,Saad Ali,0326-6382022,saad.ali36@gmail.com,Store,Kurti 2pc,Clothing,lahore,2,3827,7654
+WEEK1-0506,2026-11-07,ORD-WEEK1-0277,CUST-182,Maryam Malik,0333-7135160,maryam.malik182@gmail.com,Store,Kids Suit,Clothing,Lahore,1,1992,1992
+WEEK1-0507,2026-11-07,ORD-WEEK1-0279,CUST-146,Usman Butt,0388-4612278,,Store,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,8287,8287
+WEEK1-0508,2026-11-07,ORD-WEEK1-0282,CUST-057,Saad Ansari,0387-6309053,saad.ansari57@gmail.com,Online,Shampoo 1L,Beauty & Care,Rawalpindi,1,1080,1080
+WEEK1-0509,07 Nov 2026,ORD-WEEK1-0283,CUST-048,Saad Ansari,0374-2524654,saad.ansari48@gmail.com,Store,Curtain Set,Home & Kitchen,Rawalpindi,2,5204,10408
+WEEK1-0510,2026-11-07,ORD-WEEK1-0286,CUST-332,Zainab Raza,0392-8767975,zainab.raza332@gmail.com,Store,Perfume 100ml,Beauty & Care,Islamabad,1 pcs,4031,4031
+WEEK1-0511,2026-11-07,ORD-WEEK1-0297,CUST-303,Hamza Khan,0351-6007688,hamza.khan303@gmail.com,WhatsApp,LED TV 43in,Electronics,Karachi,1,46776,46776
+WEEK1-0512,2026-11-07,ORD-WEEK1-0305,CUST-366,Ali Chaudhry,0375-1502158,ali.chaudhry366@gmail.com,Store,Ceiling Fan,Electronics,Karachi,-2,9668,-19336
+WEEK1-0513,2026-11-07,ORD-WEEK1-0305,CUST-366,Ali Chaudhry,0375-1502158,ali.chaudhry366@gmail.com,Store,Cooking Oil 5L,Groceries,Karachi,1,2917,2917
+WEEK1-0514,2026-11-07,ORD-WEEK1-0308,CUST-082,Rabia Ali,0345-3789695,rabia.ali82@gmail.com,Store,Hair Oil,Beauty & Care,Karachi,1,1016,1016
+WEEK1-0515,2026-11-07,ORD-WEEK1-0309,CUST-373,Fatima Awan,0320-4780333,fatima.awan373@gmail.com,Online,Shampoo 1L,Beauty & Care,Karachi,1,1230,1230
+WEEK1-0516,2026-11-07,ORD-WEEK1-0314,CUST-383,Bilal Sheikh,0393-2617266,bilal.sheikh383@gmail.com,Online,Perfume 100ml,Beauty & Care,Islamabad,1,4154,4154
+WEEK1-0517,2026-11-07,ORD-WEEK1-0314,CUST-383,Bilal Sheikh,0393-2617266,bilal.sheikh383@gmail.com,Online,Men Kurta,Clothing,Islamabad,2,3408,6816
+WEEK1-0518,2026-11-07,ORD-WEEK1-0315,CUST-026,Saad Abbasi,0326.6717218,saad.abbasi26@gmail.com,Online,Perfume 100ml,Beauty & Care,Peshawar,2,4206,8412
+WEEK1-0519,2026-11-07,ORD-WEEK1-0325,CUST-231,Hamza Siddiqui,0384-7145486,hamza.siddiqui231@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Islamabad,2,4582,9164
+WEEK1-0520,2026-11-07,ORD-WEEK1-0326,CUST-021,Bilal Chaudhry,0316-2736017,bilal.chaudhry21@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,2,9428,18856
+WEEK1-0521,2026-11-07,ORD-WEEK1-0328,CUST-173,Hira Abbasi,0346-4356742,hira.abbasi173@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,1,691,691
+WEEK1-0522,2026-11-07,ORD-WEEK1-0337,CUST-060,Imran Qureshi,0387-1981339,imran.qureshi60@gmail.com,Store,Face Cream,Beauty & Care,Karachi,1,1823,1823
+WEEK1-0523,2026-11-07,ORD-WEEK1-0350,CUST-056,Shahid Chaudhry,0361-5875760,shahid.chaudhry56@gmail.com,Store,Smartphone 5G,Electronics,Peshawar,1,52923,52923
+WEEK1-0524,2026-11-07,ORD-WEEK1-0351,CUST-322, Fatima Raza ,0359-7455499,fatima.raza322@gmail.com,Online,Atta 10kg,Groceries,Islamabad,3,1265,3795
+WEEK1-0525,2026-11-07,ORD-WEEK1-0352,CUST-020,Omar Raza,0315-3034135,omar.raza20@gmail.com,WhatsApp,Sofa Cover Set,Home & Kitchen,Islamabad,1,4578,4578
+WEEK1-0526,2026-11-07,ORD-WEEK1-0360,CUST-247,Zainab Warraich,0360-1369301,zainab.warraich247@gmail.com,Store,Winter Shawl,Clothing,Rawalpindi,1,2673,2673
+WEEK1-0527,2026-11-07,ORD-WEEK1-0361,CUST-067,Talha Ansari,0371-9312007,talha.ansari67@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1 pcs,47760,47760
+WEEK1-0528,2026-11-07,ORD-WEEK1-0367,CUST-125,Ahmed Abbasi,0330-5104272,ahmed.abbasi125@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Peshawar,3,932,2796
+WEEK1-0529,2026-11-08,ORD-WEEK1-0003,CUST-148,Danish Raza,0363-2889425,danish.raza148@gmail.com,WhatsApp,Tea 500g,Groceries,Peshawar,2,665,1330
+WEEK1-0530,2026-11-08,ORD-WEEK1-0005,CUST-349,Talha Chaudhry,0349-4913697,talha.chaudhry349@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Karachi,3,1421,4263
+WEEK1-0531,2026-11-08,ORD-WEEK1-0023,CUST-342,Arslan Hussain,0330-4743039,arslan.hussain342@gmail.com,WhatsApp,Face Cream,Beauty & Care,Lahore,3,1774,5322
+WEEK1-0532,2026-11-08,ORD-WEEK1-0027,CUST-360,Omar Raza,0359-2457883,omar.raza360@gmail.com,WhatsApp,Formal Shirt,Clothing,Islamabad,1,2783,2783
+WEEK1-0533,2026-11-08,ORD-WEEK1-0033,CUST-368,Amna Siddiqui,0340-7742321,amna.siddiqui368@gmail.com,Store,Kids Suit,Clothing,Peshawar,1,2124,2124
+WEEK1-0534,2026-11-08,ORD-WEEK1-0037,CUST-252,Waqas Sheikh,0326-1645791,waqas.sheikh252@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,13296,13296
+WEEK1-0535,2026-11-08,ORD-WEEK1-0044,CUST-067,Talha Ansari,0371-9312007,talha.ansari67@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,4,635,2540
+WEEK1-0536,2026-11-08,ORD-WEEK1-0048,CUST-175,Sara Malik,0376-3127016,sara.malik175@gmail.com,Online,Hair Oil,Beauty & Care,Islamabad,2,1011,2022
+WEEK1-0537,2026-11-08,ORD-WEEK1-0053,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Perfume 100ml,Beauty & Care,Islamabad,1,3898,3898
+WEEK1-0538,2026-11-08,ORD-WEEK1-0057,CUST-014,Ahmed Warraich,0310-7351077,ahmed.warraich14@gmail.com,Store,Perfume  100ml,Beauty & Care,Lahore,1,4095,4095
+WEEK1-0539,2026-11-08,ORD-WEEK1-0061,CUST-084,Bilal Awan,0380-1932934,bilal.awan84@gmail.com,Store,Pressure Cooker,Home & Kitchen,Lahore,2,6500,13000
+WEEK1-0540,2026-11-08,ORD-WEEK1-0062,CUST-258,Fatima Qureshi,0319-8381227,fatima.qureshi258@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,45430,"45,430"
+WEEK1-0541,2026-11-08,ORD-WEEK1-0062,CUST-258,Fatima Qureshi,0319-8381227,fatima.qureshi258@gmail.com,Online,Tea 500g,Groceries,Islamabad,1,723,723
+WEEK1-0542,2026-11-08,ORD-WEEK1-0063,CUST-192,Hassan Raza,0355-5940615,hassan.raza192@gmail.com,Store,Kurti 2pc,Clothing,Islamabad,1,3726,3726
+WEEK1-0543,2026-11-08,ORD-WEEK1-0067,CUST-257,Hira Butt,0358-5651817,hira.butt257@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Lahore,1,2904,2904
+WEEK1-0544,2026-11-08,ORD-WEEK1-0067,CUST-257,Hira Butt,0358-5651817,hira.butt257@gmail.com,WhatsApp,Winter Shawl,Clothing,Lahore,2,2437,"4,874"
+WEEK1-0545,2026-11-08,ORD-WEEK1-0069,CUST-199,Noor Malik,0376-1502904,noor.malik199@gmail.com,Store,Atta 10kg,Groceries,Islamabad,1,1114,1114
+WEEK1-0546,2026-11-08,ORD-WEEK1-0076,CUST-146,Usman Butt,0388-4612278,usman.butt146@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,11811,11811
+WEEK1-0547,2026-11-08,ORD-WEEK1-0087,CUST-339,Nadia Sheikh,0394-4730446,nadia.sheikh339@gmail.com,Store,Kids Suit,Clothing,Islamabad,1,2041,2041
+WEEK1-0548,2026-11-08,ORD-WEEK1-0093,CUST-213,Faisal Awan,0365-1305548,faisal.awan213@gmail.com,WhatsApp,Winter Shawl,Clothing,Islamabad,1,2742,2742
+WEEK1-0549,2026-11-08,ORD-WEEK1-0095,CUST-301,Ahmed Raza,0374-5189615,ahmed.raza301@gmail.com,Store,Ghee 5kg,Groceries,Islamabad,2,3220,6440
+WEEK1-0550,2026-11-08,ORD-WEEK1-0106,CUST-163,Usman Hussain,0357-6898228,usman.hussain163@gmail.com,Store,Face Cream,Beauty & Care,Islamabad,2,1700,3400
+WEEK1-0551,2026-11-08,ORD-WEEK1-0108,CUST-124,Hamza Khan ,0341-5783505,hamza.khan124@gmail.com,Online,Pressure Cooker,Home & Kitchen,Islamabad,2,7280,14560
+WEEK1-0552,2026-11-08,ORD-WEEK1-0119,CUST-350,Hassan Sheikh,0387-3125764,hassan.sheikh350@gmail.com,Store,Men Kurta,Clothing,Islamabad,2,3342,6684
+WEEK1-0553,2026-11-08,ORD-WEEK1-0124,CUST-282,Imran Hussain,0394-5319238,imran.hussain282@gmail.com,Store,Kurti 2pc,Clothing,Peshawar,1,3806,3806
+WEEK1-0554,2026-11-08,ORD-WEEK1-0137,CUST-005,Hamza Warraich,0322-7570324,hamza.warraich5@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,1,3835,3835
+WEEK1-0555,2026-11-08,ORD-WEEK1-0150,CUST-121,Usman Siddiqui,0367-3976024,usman.siddiqui121@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Islamabad,1,905,905
+WEEK1-0556,2026-11-08,ORD-WEEK1-0157,CUST-115,Sara Gill,0364-1462465,sara.gill115@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Islamabad,1,8258,8258
+WEEK1-0557,2026-11-08,ORD-WEEK1-0157,CUST-115,Sara Gill,0364-1462465,sara.gill115@gmail.com,Store,Tea  500g,Groceries,Islamabad,2,706,1412
+WEEK1-0558,2026-11-08,ORD-WEEK1-0160,CUST-229,Arslan Butt,0326-5511973,arslan.butt229@gmail.com,Store,Sugar 5kg,Groceries,Islamabad,2,599,1198
+WEEK1-0559,2026-11-08,ORD-WEEK1-0161,CUST-065,Fatima Warraich,0349-1900132,fatima.warraich65@gmail.com,Store,Shampoo 1L,Beauty & Care,Islamabad,3,1161,3483
+WEEK1-0560,2026-11-08,ORD-WEEK1-0161,CUST-065,Fatima Warraich,0349-1900132,fatima.warraich65@gmail.com,Store,Face Cream,Beauty & Care,Islamabad,3,1863,5589
+WEEK1-0561,2026-11-08,ORD-WEEK1-0165,CUST-121,Usman Siddiqui,0367-3976024,usman.siddiqui121@gmail.com,Store,Cooking Oil 5L,Groceries,Islamabad,2,2946,5892
+WEEK1-0562,2026-11-08,ORD-WEEK1-0172,CUST-350,Hassan Sheikh,0387-3125764,hassan.sheikh350@gmail.com,Online,Tea 500g,Groceries,Islamabad,1,634,634
+WEEK1-0563,2026-11-08,ORD-WEEK1-0173,CUST-372,Ahmed Ansari,0375-8646534,ahmed.ansari372@gmail.com,Store,Shampoo 1L,Beauty & Care,Peshawar,3,1194,3582
+WEEK1-0564,2026-11-08,ORD-WEEK1-0180,CUST-006,Omar Butt,0318-8720419,omar.butt6@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Islamabad,1 pcs,9688,9688
+WEEK1-0565,2026-11-08,ORD-WEEK1-0184,CUST-346,Faisal Hussain,0376-7380407,faisal.hussain346@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,1,2995,2995
+WEEK1-0566,08 Nov 2026,ORD-WEEK1-0187,CUST-379,Usman Ali,0353-1929656,usman.ali379@gmail.com,Online,Curtain Set,Home & Kitchen,Rawalpindi,2,5278,10556
+WEEK1-0567,2026-11-08,ORD-WEEK1-0202,CUST-056,Shahid Chaudhry,0361-5875760,,Store,Cooking Oil 5L,Groceries,Peshawar,1,2863,2863
+WEEK1-0568,2026-11-08,ORD-WEEK1-0215,CUST-347,Zainab Butt,0372-1703159,zainab.butt347@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,13739,13739
+WEEK1-0569,2026-11-08,ORD-WEEK1-0234,CUST-097,Zainab Awan,0394-3308535,zainab.awan97@gmail.com,Online,Perfume 100ml,Beauty & Care,Lahore,2,4552,9104
+WEEK1-0570,2026-11-08,ORD-WEEK1-0236,CUST-204,Hamza Warraich,0356-5480546,hamza.warraich204@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Islamabad,2,11882,23764
+WEEK1-0571,2026-11-08,ORD-WEEK1-0237,CUST-306,Rabia Butt,0346-7578828,rabia.butt306@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Islamabad,2,13257,26514
+WEEK1-0572,2026-11-08,ORD-WEEK1-0238,CUST-394,Rabia Ansari,0320-3816917,rabia.ansari394@gmail.com,Store,Basmati Rice 5kg,Groceries,Lahore,3,1466,4398
+WEEK1-0573,2026-11-08,ORD-WEEK1-0243,CUST-304,Imran Raza,0330-3429693,imran.raza304@gmail.com,Online,Shampoo 1L,Beauty & Care,Rawalpindi,1,1117,1117
+WEEK1-0574,2026-11-08,ORD-WEEK1-0250,CUST-311,Hira Chaudhry,0317-1773584,hira.chaudhry311@gmail.com,Store,Hair Oil,Beauty & Care,Islamabad,1,949,949
+WEEK1-0575,2026-11-08,ORD-WEEK1-0260,CUST-125,Ahmed Abbasi,0330-5104272,ahmed.abbasi125@gmail.com,Store,Smartphone 5G,Electronics,Peshawar,1,56638,56638
+WEEK1-0576,2026-11-08,ORD-WEEK1-0263,CUST-045,Ahmed Khan,0397-8282440,ahmed.khan45@gmail.com,Online,Atta 10kg,Groceries,Rawalpindi,2,1115,2230
+WEEK1-0577,2026-11-08,ORD-WEEK1-0266,CUST-393,Nadia Siddiqui,0340.1146822,nadia.siddiqui393@gmail.com,Store,Kids Suit,Clothing,Islamabad,2,2225,4450
+WEEK1-0578,2026-11-08,ORD-WEEK1-0267,CUST-124,Hamza Khan,0341-5783505,hamza.khan124@gmail.com,Store,Hair  Oil,Beauty & Care,Islamabad,2,913,1826
+WEEK1-0579,2026-11-08,ORD-WEEK1-0276,CUST-014,Ahmed Warraich,0310-7351077,ahmed.warraich14@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,3,1101,3303
+WEEK1-0580,2026-11-08,ORD-WEEK1-0280,CUST-154,Rabia Chaudhry,0383-6110966,rabia.chaudhry154@gmail.com,Online,Kurti 2pc,Clothing,Islamabad,2,4171,8342
+WEEK1-0581,2026-11-08,ORD-WEEK1-0285,CUST-188,Khadija Butt,0386-2717103,khadija.butt188@gmail.com,WhatsApp,Air Cooler,Electronics,Islamabad,1,18769,18769
+WEEK1-0582,2026-11-08,ORD-WEEK1-0289,CUST-107,Danish Abbasi,0319-7207275,danish.abbasi107@gmail.com,Store,Kurti 2pc,Clothing,Lahore,2,3659,7318
+WEEK1-0583,2026-11-08,ORD-WEEK1-0292,CUST-148,Danish Raza,0363-2889425,danish.raza148@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Peshawar,2,12930,25860
+WEEK1-0584,2026-11-08,ORD-WEEK1-0302,CUST-302,Faisal Ali,0339-2277337,faisal.ali302@gmail.com,Online,Winter Shawl,Clothing,Peshawar,2,2598,5196
+WEEK1-0585,2026-11-08,ORD-WEEK1-0304,CUST-302,Faisal Ali,0339-2277337,faisal.ali302@gmail.com,Store,PRESSURE COOKER,Home & Kitchen,Peshawar,1,6942,6942
+WEEK1-0586,2026-11-08,ORD-WEEK1-0307,CUST-083,Waqas Ali,0346-6563124,waqas.ali83@gmail.com,Online,Ghee 5kg,Groceries,Islamabad,1,3477,3477
+WEEK1-0587,2026-11-08,ORD-WEEK1-0312,CUST-362,Hira Ali,0331-1312621,hira.ali362@gmail.com,WhatsApp,Sofa Cover Set,Home & Kitchen,Peshawar,1,4933,4933
+WEEK1-0588,2026-11-08,ORD-WEEK1-0319,CUST-137,Noor Khan,0316-8273849,noor.khan137@gmail.com,Online,Formal Shirt,Clothing,Islamabad,2,2601,5202
+WEEK1-0589,2026-11-08,ORD-WEEK1-0320,CUST-307,Amna Abbasi,0364-8281424,amna.abbasi307@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Islamabad,2,4380,8760
+WEEK1-0590,2026-11-08,ORD-WEEK1-0321,CUST-233,Maryam Siddiqui,0398-4409107,maryam.siddiqui233@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,8340,8340
+WEEK1-0591,2026-11-08,ORD-WEEK1-0324,CUST-009,Amna Abbasi,0389-7391348,amna.abbasi9@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Peshawar,2,9381,18762
+WEEK1-0592,2026-11-08,ORD-WEEK1-0330,CUST-255,Hassan Chaudhry,0391-1605925,hassan.chaudhry255@gmail.com,Store,Formal Shirt,Clothing,Peshawar,1,2759,2759
+WEEK1-0593,2026-11-08,ORD-WEEK1-0338,CUST-195,Ayesha Warraich,0364-6308044,ayesha.warraich195@gmail.com,Online,Kids Suit,Clothing,Islamabad,1,1992,1992
+WEEK1-0594,2026-11-08,ORD-WEEK1-0341,CUST-149,Bilal Sheikh,0381-9246754,bilal.sheikh149@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Islamabad,1,4336,4336
+WEEK1-0595,2026-11-08,ORD-WEEK1-0344,CUST-152,Nadia Chaudhry,0325-1216963,nadia.chaudhry152@gmail.com,Store,Men Kurta,Clothing,Rawalpindi,2,3698,7396
+WEEK1-0596,2026-11-08,ORD-WEEK1-0354,CUST-278,Hamza Gill,0390-6917114,hamza.gill278@gmail.com,WhatsApp,Sugar 5kg,Groceries,Peshawar,1,667,667
+WEEK1-0597,2026-11-08,ORD-WEEK1-0355,CUST-330,Sana Siddiqui,0350-5338617,sana.siddiqui330@gmail.com,WhatsApp,Face Cream,Beauty & Care,Karachi,3,1954,5862
+WEEK1-0598,2026-11-08,ORD-WEEK1-0355,CUST-330,Sana Siddiqui,0350-5338617,sana.siddiqui330@gmail.com,WhatsApp,Ghee 5kg,Groceries,Karachi,2,3353,6706
+WEEK1-0599,2026-11-08,ORD-WEEK1-0359,CUST-006,Omar Butt,0318-8720419,omar.butt6@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Islamabad,2,4543,9086
+WEEK1-0600,2026-11-08,ORD-WEEK1-0364,CUST-396,Sana Chaudhry,0370-3244918,sana.chaudhry396@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,2,3989,"Rs. 7,978"
+WEEK1-0096,2026-11-03,ORD-WEEK1-0102,CUST-012,Saad Qureshi,0340-2663644,saad.qureshi12@gmail.com,Online,LED TV 43in,Electronics,Islamabad,1,49972,49972
+WEEK1-0082,2026-11-03,ORD-WEEK1-0052,CUST-064,Waqas Gill,0347-8800118,waqas.gill64@gmail.com,Store,Tea 500g,Groceries,Islamabad,3,627,1881
+WEEK1-0130,2026-11-03,ORD-WEEK1-0200,CUST-155,Bilal Chaudhry,0382-2889235,bilal.chaudhry155@gmail.com,Store,Cooking Oil 5L,Groceries,Peshawar,2,3211,6422
+WEEK1-0315,2026-11-05,ORD-WEEK1-0260,CUST-125,Ahmed Abbasi,0330-5104272,ahmed.abbasi125@gmail.com,Store,Atta 10kg,Groceries,Peshawar,2,1207,2414
+WEEK1-0138,2026-11-03,ORD-WEEK1-0234,CUST-097,Zainab Awan,0394-3308535,zainab.awan97@gmail.com,Online,Shampoo 1L,Beauty & Care,Lahore,1,1072,1072
+WEEK1-0209,2026-11-04,ORD-WEEK1-0173,CUST-372,Ahmed Ansari,0375-8646534,ahmed.ansari372@gmail.com,Store,Cooking Oil 5L,Groceries,Peshawar,2,2845,5690
+WEEK1-0022,2026-11-02,ORD-WEEK1-0088,CUST-236,Zainab Gill,0351-6587185,zainab.gill236@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Rawalpindi,2,1232,2464
+WEEK1-0383,2026-11-06,ORD-WEEK1-0138,CUST-361,Omar Ali,0348-5439827,omar.ali361@gmail.com,Online,Basmati Rice 5kg,Groceries,Rawalpindi,2,1602,3204
+WEEK1-0400,2026-11-06,ORD-WEEK1-0216,CUST-102,Ahmed Siddiqui,0328-2514948,ahmed.siddiqui102@gmail.com,Online,Smartphone 5G,Electronics,Karachi,1,53930,53930
+WEEK1-0372,2026-11-06,ORD-WEEK1-0100,CUST-024,Imran Ahmed,0321-8760609,imran.ahmed24@gmail.com,Store,Tea 500g,Groceries,Islamabad,2,741,1482
+WEEK1-0183,2026-11-04,ORD-WEEK1-0069,CUST-199,Noor Malik,0376-1502904,noor.malik199@gmail.com,Store,Basmati Rice 5kg,Groceries,Islamabad,1,1554,1554
+WEEK1-0342,2026-11-05,ORD-WEEK1-0335,CUST-166,Amna Sheikh,0396-8059134,amna.sheikh166@gmail.com,Store,Curtain Set,Home & Kitchen,Islamabad,1,5394,5394
+WEEK1-D001,07/11/2026,ORD-WEEK1-0147,CUST-138,imran ali,0346-7614436,imran.ali138@gmail.com,Store,atta 10kg,Groceries,Rawalpindi,1,1265,"Rs. 1,265"
+WEEK1-D002,02/11/2026,ORD-WEEK1-0040,CUST-066,waqas khan,0330-6038811,waqas.khan66@gmail.com,Store,dinner set 32pc,Home & Kitchen,Karachi,2,11523,"Rs. 23,046"
+WEEK1-D003,05/11/2026,ORD-WEEK1-0070,CUST-217,hira awan,0356-2355251,hira.awan217@gmail.com,Store,HAIR OIL,Beauty & Care,Rawalpindi,1,1018,"Rs. 1,018"
+WEEK1-D004,04/11/2026,ORD-WEEK1-0357,CUST-113,noor malik,0389-2177379,noor.malik113@gmail.com,Store,Hair  Oil,Beauty & Care,Rawalpindi,2,961,"Rs. 1,922"
+WEEK1-D005,03/11/2026,ORD-WEEK1-0194,CUST-103,hamza hussain,0332-9714757,hamza.hussain103@gmail.com,Online,Cooking  Oil  5L,Groceries,Karachi,2,3084,"Rs. 6,168"

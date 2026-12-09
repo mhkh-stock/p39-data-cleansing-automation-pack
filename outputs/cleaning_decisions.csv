@@ -1,0 +1,397 @@
+run_id,decision_id,sale_id,month,defect_type,field_name,raw_value,clean_value,action,revenue_impact_pkr
+week1,1,WEEK1-0008,2026-11,amount_as_text,line_amount_pkr,"3,876",3876.0,parsed to a plain number (value unchanged),0.0
+week1,2,WEEK1-0057,2026-11,amount_as_text,line_amount_pkr,"Rs. 19,317",19317.0,parsed to a plain number (value unchanged),0.0
+week1,3,WEEK1-0061,2026-11,amount_as_text,line_amount_pkr,"4,108",4108.0,parsed to a plain number (value unchanged),0.0
+week1,4,WEEK1-0097,2026-11,amount_as_text,line_amount_pkr,"Rs. 1,629",1629.0,parsed to a plain number (value unchanged),0.0
+week1,5,WEEK1-0168,2026-11,amount_as_text,line_amount_pkr,"13,482",13482.0,parsed to a plain number (value unchanged),0.0
+week1,6,WEEK1-0193,2026-11,amount_as_text,line_amount_pkr,"Rs. 5,584",5584.0,parsed to a plain number (value unchanged),0.0
+week1,7,WEEK1-0201,2026-11,amount_as_text,line_amount_pkr,"Rs. 48,624",48624.0,parsed to a plain number (value unchanged),0.0
+week1,8,WEEK1-0207,2026-11,amount_as_text,line_amount_pkr,"Rs. 3,032",3032.0,parsed to a plain number (value unchanged),0.0
+week1,9,WEEK1-0230,2026-11,amount_as_text,line_amount_pkr,"4,874",4874.0,parsed to a plain number (value unchanged),0.0
+week1,10,WEEK1-0277,2026-11,amount_as_text,line_amount_pkr,"56,903",56903.0,parsed to a plain number (value unchanged),0.0
+week1,11,WEEK1-0278,2026-11,amount_as_text,line_amount_pkr,"Rs. 5,514",5514.0,parsed to a plain number (value unchanged),0.0
+week1,12,WEEK1-0286,2026-11,amount_as_text,line_amount_pkr,"3,050",3050.0,parsed to a plain number (value unchanged),0.0
+week1,13,WEEK1-0357,2026-11,amount_as_text,line_amount_pkr,"Rs. 1,181",1181.0,parsed to a plain number (value unchanged),0.0
+week1,14,WEEK1-0392,2026-11,amount_as_text,line_amount_pkr,"1,006",1006.0,parsed to a plain number (value unchanged),0.0
+week1,15,WEEK1-0437,2026-11,amount_as_text,line_amount_pkr,"7,742",7742.0,parsed to a plain number (value unchanged),0.0
+week1,16,WEEK1-0540,2026-11,amount_as_text,line_amount_pkr,"45,430",45430.0,parsed to a plain number (value unchanged),0.0
+week1,17,WEEK1-0544,2026-11,amount_as_text,line_amount_pkr,"4,874",4874.0,parsed to a plain number (value unchanged),0.0
+week1,18,WEEK1-0600,2026-11,amount_as_text,line_amount_pkr,"Rs. 7,978",7978.0,parsed to a plain number (value unchanged),0.0
+week1,19,WEEK1-0029,2026-11,category_variant,category,home & kitchen,Home & Kitchen,rewritten to the canonical category,0.0
+week1,20,WEEK1-0047,2026-11,category_variant,category,groceries,Groceries,rewritten to the canonical category,0.0
+week1,21,WEEK1-0094,2026-11,category_variant,category,groceries,Groceries,rewritten to the canonical category,0.0
+week1,22,WEEK1-0098,2026-11,category_variant,category,Clothing ,Clothing,rewritten to the canonical category,0.0
+week1,23,WEEK1-0142,2026-11,category_variant,category,CLOTHING,Clothing,rewritten to the canonical category,0.0
+week1,24,WEEK1-0239,2026-11,category_variant,category,ELECTRONICS,Electronics,rewritten to the canonical category,0.0
+week1,25,WEEK1-0266,2026-11,category_variant,category,groceries,Groceries,rewritten to the canonical category,0.0
+week1,26,WEEK1-0336,2026-11,category_variant,category,Beauty and Care,Beauty & Care,rewritten to the canonical category,0.0
+week1,27,WEEK1-0349,2026-11,category_variant,category,Groceries ,Groceries,rewritten to the canonical category,0.0
+week1,28,WEEK1-0361,2026-11,category_variant,category,GROCERIES,Groceries,rewritten to the canonical category,0.0
+week1,29,WEEK1-0384,2026-11,category_variant,category,CLOTHING,Clothing,rewritten to the canonical category,0.0
+week1,30,WEEK1-0406,2026-11,category_variant,category,groceries,Groceries,rewritten to the canonical category,0.0
+week1,31,WEEK1-0425,2026-11,category_variant,category,Home and Kitchen,Home & Kitchen,rewritten to the canonical category,0.0
+week1,32,WEEK1-0433,2026-11,category_variant,category,Clothing ,Clothing,rewritten to the canonical category,0.0
+week1,33,WEEK1-0457,2026-11,category_variant,category,GROCERIES,Groceries,rewritten to the canonical category,0.0
+week1,34,WEEK1-0069,2026-11,city_variant,city,peshawar,Peshawar,rewritten to the canonical city,0.0
+week1,35,WEEK1-0074,2026-11,city_variant,city,Lahore ,Lahore,rewritten to the canonical city,0.0
+week1,36,WEEK1-0122,2026-11,city_variant,city,islamabad,Islamabad,rewritten to the canonical city,0.0
+week1,37,WEEK1-0186,2026-11,city_variant,city,rawalpindi,Rawalpindi,rewritten to the canonical city,0.0
+week1,38,WEEK1-0188,2026-11,city_variant,city,rawalpindi,Rawalpindi,rewritten to the canonical city,0.0
+week1,39,WEEK1-0240,2026-11,city_variant,city,Karachi ,Karachi,rewritten to the canonical city,0.0
+week1,40,WEEK1-0274,2026-11,city_variant,city,Rawalpindi ,Rawalpindi,rewritten to the canonical city,0.0
+week1,41,WEEK1-0307,2026-11,city_variant,city,RAWALPINDI,Rawalpindi,rewritten to the canonical city,0.0
+week1,42,WEEK1-0335,2026-11,city_variant,city,Islamabad ,Islamabad,rewritten to the canonical city,0.0
+week1,43,WEEK1-0424,2026-11,city_variant,city,islamabad,Islamabad,rewritten to the canonical city,0.0
+week1,44,WEEK1-0483,2026-11,city_variant,city,ISLAMABAD,Islamabad,rewritten to the canonical city,0.0
+week1,45,WEEK1-0505,2026-11,city_variant,city,lahore,Lahore,rewritten to the canonical city,0.0
+week1,46,WEEK1-0036,2026-11,date_format,sale_date,02 Nov 2026,2026-11-02,re-stored as ISO YYYY-MM-DD,0.0
+week1,47,WEEK1-0040,2026-11,date_format,sale_date,02/11/2026,2026-11-02,re-stored as ISO YYYY-MM-DD,0.0
+week1,48,WEEK1-0053,2026-11,date_format,sale_date,02/11/2026,2026-11-02,re-stored as ISO YYYY-MM-DD,0.0
+week1,49,WEEK1-0100,2026-11,date_format,sale_date,03/11/2026,2026-11-03,re-stored as ISO YYYY-MM-DD,0.0
+week1,50,WEEK1-0153,2026-11,date_format,sale_date,03 Nov 2026,2026-11-03,re-stored as ISO YYYY-MM-DD,0.0
+week1,51,WEEK1-0172,2026-11,date_format,sale_date,04/11/2026,2026-11-04,re-stored as ISO YYYY-MM-DD,0.0
+week1,52,WEEK1-0284,2026-11,date_format,sale_date,05/11/2026,2026-11-05,re-stored as ISO YYYY-MM-DD,0.0
+week1,53,WEEK1-0303,2026-11,date_format,sale_date,05 Nov 2026,2026-11-05,re-stored as ISO YYYY-MM-DD,0.0
+week1,54,WEEK1-0415,2026-11,date_format,sale_date,06/11/2026,2026-11-06,re-stored as ISO YYYY-MM-DD,0.0
+week1,55,WEEK1-0434,2026-11,date_format,sale_date,06/11/2026,2026-11-06,re-stored as ISO YYYY-MM-DD,0.0
+week1,56,WEEK1-0494,2026-11,date_format,sale_date,07 Nov 2026,2026-11-07,re-stored as ISO YYYY-MM-DD,0.0
+week1,57,WEEK1-0495,2026-11,date_format,sale_date,07/11/2026,2026-11-07,re-stored as ISO YYYY-MM-DD,0.0
+week1,58,WEEK1-0504,2026-11,date_format,sale_date,07 Nov 2026,2026-11-07,re-stored as ISO YYYY-MM-DD,0.0
+week1,59,WEEK1-0509,2026-11,date_format,sale_date,07 Nov 2026,2026-11-07,re-stored as ISO YYYY-MM-DD,0.0
+week1,60,WEEK1-0566,2026-11,date_format,sale_date,08 Nov 2026,2026-11-08,re-stored as ISO YYYY-MM-DD,0.0
+week1,61,WEEK1-0112,2026-11,email_invalid,email,ali.gmail.com,(blank),blanked — an email is never invented,0.0
+week1,62,WEEK1-0221,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week1,63,WEEK1-0343,2026-11,email_invalid,email,no-email,(blank),blanked — an email is never invented,0.0
+week1,64,WEEK1-0359,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week1,65,WEEK1-0417,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week1,66,WEEK1-0477,2026-11,email_invalid,email,ahmed@,(blank),blanked — an email is never invented,0.0
+week1,67,WEEK1-0507,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week1,68,WEEK1-0567,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week1,69,WEEK1-0022,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,2464.0
+week1,70,WEEK1-0082,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,1881.0
+week1,71,WEEK1-0096,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,49972.0
+week1,72,WEEK1-0130,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,6422.0
+week1,73,WEEK1-0138,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,1072.0
+week1,74,WEEK1-0183,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,1554.0
+week1,75,WEEK1-0209,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,5690.0
+week1,76,WEEK1-0315,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,2414.0
+week1,77,WEEK1-0342,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,5394.0
+week1,78,WEEK1-0372,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,1482.0
+week1,79,WEEK1-0383,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,3204.0
+week1,80,WEEK1-0400,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,53930.0
+week1,81,WEEK1-D001,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0468 (order ORD-WEEK1-0147), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,1265.0
+week1,82,WEEK1-D002,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0014 (order ORD-WEEK1-0040), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,23046.0
+week1,83,WEEK1-D003,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0276 (order ORD-WEEK1-0070), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,1018.0
+week1,84,WEEK1-D004,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0254 (order ORD-WEEK1-0357), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,1922.0
+week1,85,WEEK1-D005,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0126 (order ORD-WEEK1-0194), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,6168.0
+week1,86,WEEK1-0006,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,87,WEEK1-0019,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,88,WEEK1-0190,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,89,WEEK1-0319,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,90,WEEK1-0487,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,91,WEEK1-0024,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
+week1,92,WEEK1-0162,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
+week1,93,WEEK1-0402,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
+week1,94,WEEK1-0512,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
+week1,95,WEEK1-0080,2026-11,phone_format,phone,03306038811,0330-6038811,reformatted to 03XX-XXXXXXX,0.0
+week1,96,WEEK1-0086,2026-11,phone_format,phone,0389.8627674,0389-8627674,reformatted to 03XX-XXXXXXX,0.0
+week1,97,WEEK1-0107,2026-11,phone_format,phone,0397 6005342,0397-6005342,reformatted to 03XX-XXXXXXX,0.0
+week1,98,WEEK1-0160,2026-11,phone_format,phone,+92 389 2177379,0389-2177379,reformatted to 03XX-XXXXXXX,0.0
+week1,99,WEEK1-0199,2026-11,phone_format,phone,0375.8646534,0375-8646534,reformatted to 03XX-XXXXXXX,0.0
+week1,100,WEEK1-0268,2026-11,phone_format,phone,0326.6312783,0326-6312783,reformatted to 03XX-XXXXXXX,0.0
+week1,101,WEEK1-0269,2026-11,phone_format,phone,03224684359,0322-4684359,reformatted to 03XX-XXXXXXX,0.0
+week1,102,WEEK1-0273,2026-11,phone_format,phone,0331.8136113,0331-8136113,reformatted to 03XX-XXXXXXX,0.0
+week1,103,WEEK1-0293,2026-11,phone_format,phone,0310.3115095,0310-3115095,reformatted to 03XX-XXXXXXX,0.0
+week1,104,WEEK1-0352,2026-11,phone_format,phone,0313.6157174,0313-6157174,reformatted to 03XX-XXXXXXX,0.0
+week1,105,WEEK1-0369,2026-11,phone_format,phone,+92 366 4495845,0366-4495845,reformatted to 03XX-XXXXXXX,0.0
+week1,106,WEEK1-0379,2026-11,phone_format,phone,03758646534,0375-8646534,reformatted to 03XX-XXXXXXX,0.0
+week1,107,WEEK1-0414,2026-11,phone_format,phone,+92 388 4612278,0388-4612278,reformatted to 03XX-XXXXXXX,0.0
+week1,108,WEEK1-0449,2026-11,phone_format,phone,+92 310 7351077,0310-7351077,reformatted to 03XX-XXXXXXX,0.0
+week1,109,WEEK1-0475,2026-11,phone_format,phone,0348.3383364,0348-3383364,reformatted to 03XX-XXXXXXX,0.0
+week1,110,WEEK1-0489,2026-11,phone_format,phone,03258399273,0325-8399273,reformatted to 03XX-XXXXXXX,0.0
+week1,111,WEEK1-0518,2026-11,phone_format,phone,0326.6717218,0326-6717218,reformatted to 03XX-XXXXXXX,0.0
+week1,112,WEEK1-0577,2026-11,phone_format,phone,0340.1146822,0340-1146822,reformatted to 03XX-XXXXXXX,0.0
+week1,113,WEEK1-0030,2026-11,product_variant,product,CURTAIN SET,Curtain Set,rewritten to the canonical product name,0.0
+week1,114,WEEK1-0050,2026-11,product_variant,product,PERFUME 100ML,Perfume 100ml,rewritten to the canonical product name,0.0
+week1,115,WEEK1-0071,2026-11,product_variant,product,dinner set 32pc,Dinner Set 32pc,rewritten to the canonical product name,0.0
+week1,116,WEEK1-0129,2026-11,product_variant,product,winter shawl,Winter Shawl,rewritten to the canonical product name,0.0
+week1,117,WEEK1-0227,2026-11,product_variant,product,Shampoo 1 L,Shampoo 1L,rewritten to the canonical product name,0.0
+week1,118,WEEK1-0245,2026-11,product_variant,product,MEN KURTA,Men Kurta,rewritten to the canonical product name,0.0
+week1,119,WEEK1-0329,2026-11,product_variant,product,non-stick cookware set,Non-stick Cookware Set,rewritten to the canonical product name,0.0
+week1,120,WEEK1-0371,2026-11,product_variant,product,Pressure  Cooker,Pressure Cooker,rewritten to the canonical product name,0.0
+week1,121,WEEK1-0398,2026-11,product_variant,product,SOFA COVER SET,Sofa Cover Set,rewritten to the canonical product name,0.0
+week1,122,WEEK1-0404,2026-11,product_variant,product,KIDS SUIT,Kids Suit,rewritten to the canonical product name,0.0
+week1,123,WEEK1-0422,2026-11,product_variant,product,Winter  Shawl,Winter Shawl,rewritten to the canonical product name,0.0
+week1,124,WEEK1-0438,2026-11,product_variant,product,Cooking  Oil  5L,Cooking Oil 5L,rewritten to the canonical product name,0.0
+week1,125,WEEK1-0445,2026-11,product_variant,product,basmati rice 5kg,Basmati Rice 5kg,rewritten to the canonical product name,0.0
+week1,126,WEEK1-0470,2026-11,product_variant,product,Atta  10kg,Atta 10kg,rewritten to the canonical product name,0.0
+week1,127,WEEK1-0480,2026-11,product_variant,product,LED  TV  43in,LED TV 43in,rewritten to the canonical product name,0.0
+week1,128,WEEK1-0482,2026-11,product_variant,product,DINNER SET 32PC,Dinner Set 32pc,rewritten to the canonical product name,0.0
+week1,129,WEEK1-0538,2026-11,product_variant,product,Perfume  100ml,Perfume 100ml,rewritten to the canonical product name,0.0
+week1,130,WEEK1-0557,2026-11,product_variant,product,Tea  500g,Tea 500g,rewritten to the canonical product name,0.0
+week1,131,WEEK1-0578,2026-11,product_variant,product,Hair  Oil,Hair Oil,rewritten to the canonical product name,0.0
+week1,132,WEEK1-0585,2026-11,product_variant,product,PRESSURE COOKER,Pressure Cooker,rewritten to the canonical product name,0.0
+week1,133,WEEK1-0076,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,134,WEEK1-0099,2026-11,qty_as_text,qty,3 pcs,3,parsed to a plain integer (value unchanged),0.0
+week1,135,WEEK1-0202,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week1,136,WEEK1-0212,2026-11,qty_as_text,qty,3 pcs,3,parsed to a plain integer (value unchanged),0.0
+week1,137,WEEK1-0235,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,138,WEEK1-0301,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,139,WEEK1-0337,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week1,140,WEEK1-0396,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week1,141,WEEK1-0412,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week1,142,WEEK1-0427,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week1,143,WEEK1-0442,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,144,WEEK1-0461,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,145,WEEK1-0510,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,146,WEEK1-0527,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,147,WEEK1-0564,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week1,148,WEEK1-0132,2026-11,whitespace,customer_name,' Noor Malik',Noor Malik,leading/trailing spaces stripped,0.0
+week1,149,WEEK1-0146,2026-11,whitespace,customer_name,' Rabia Raza',Rabia Raza,leading/trailing spaces stripped,0.0
+week1,150,WEEK1-0147,2026-11,whitespace,customer_name,' Imran Ahmed',Imran Ahmed,leading/trailing spaces stripped,0.0
+week1,151,WEEK1-0165,2026-11,whitespace,customer_name,' Arslan Chaudhry',Arslan Chaudhry,leading/trailing spaces stripped,0.0
+week1,152,WEEK1-0173,2026-11,whitespace,customer_name,'Fatima Warraich ',Fatima Warraich,leading/trailing spaces stripped,0.0
+week1,153,WEEK1-0291,2026-11,whitespace,customer_name,' Omar Butt',Omar Butt,leading/trailing spaces stripped,0.0
+week1,154,WEEK1-0311,2026-11,whitespace,customer_name,' Hira Chaudhry ',Hira Chaudhry,leading/trailing spaces stripped,0.0
+week1,155,WEEK1-0365,2026-11,whitespace,customer_name,'Fatima Warraich ',Fatima Warraich,leading/trailing spaces stripped,0.0
+week1,156,WEEK1-0395,2026-11,whitespace,customer_name,' Rabia Ahmed',Rabia Ahmed,leading/trailing spaces stripped,0.0
+week1,157,WEEK1-0403,2026-11,whitespace,customer_name,'Ali Awan ',Ali Awan,leading/trailing spaces stripped,0.0
+week1,158,WEEK1-0430,2026-11,whitespace,customer_name,' Usman Gill',Usman Gill,leading/trailing spaces stripped,0.0
+week1,159,WEEK1-0464,2026-11,whitespace,customer_name,' Imran Hussain ',Imran Hussain,leading/trailing spaces stripped,0.0
+week1,160,WEEK1-0502,2026-11,whitespace,customer_name,' Noor Khan ',Noor Khan,leading/trailing spaces stripped,0.0
+week1,161,WEEK1-0524,2026-11,whitespace,customer_name,' Fatima Raza ',Fatima Raza,leading/trailing spaces stripped,0.0
+week1,162,WEEK1-0551,2026-11,whitespace,customer_name,'Hamza Khan ',Hamza Khan,leading/trailing spaces stripped,0.0
+week2,1,WEEK2-0037,2026-11,amount_as_text,line_amount_pkr,"Rs. 2,601",2601.0,parsed to a plain number (value unchanged),0.0
+week2,2,WEEK2-0077,2026-11,amount_as_text,line_amount_pkr,"Rs. 4,470",4470.0,parsed to a plain number (value unchanged),0.0
+week2,3,WEEK2-0107,2026-11,amount_as_text,line_amount_pkr,"5,222",5222.0,parsed to a plain number (value unchanged),0.0
+week2,4,WEEK2-0127,2026-11,amount_as_text,line_amount_pkr,"46,903",46903.0,parsed to a plain number (value unchanged),0.0
+week2,5,WEEK2-0178,2026-11,amount_as_text,line_amount_pkr,"Rs. 9,307",9307.0,parsed to a plain number (value unchanged),0.0
+week2,6,WEEK2-0211,2026-11,amount_as_text,line_amount_pkr,"1,362",1362.0,parsed to a plain number (value unchanged),0.0
+week2,7,WEEK2-0216,2026-11,amount_as_text,line_amount_pkr,"Rs. 11,910",11910.0,parsed to a plain number (value unchanged),0.0
+week2,8,WEEK2-0222,2026-11,amount_as_text,line_amount_pkr,"11,670",11670.0,parsed to a plain number (value unchanged),0.0
+week2,9,WEEK2-0309,2026-11,amount_as_text,line_amount_pkr,"Rs. 2,512",2512.0,parsed to a plain number (value unchanged),0.0
+week2,10,WEEK2-0340,2026-11,amount_as_text,line_amount_pkr,"Rs. 20,249",20249.0,parsed to a plain number (value unchanged),0.0
+week2,11,WEEK2-0343,2026-11,amount_as_text,line_amount_pkr,"Rs. 3,504",3504.0,parsed to a plain number (value unchanged),0.0
+week2,12,WEEK2-0385,2026-11,amount_as_text,line_amount_pkr,"Rs. 2,378",2378.0,parsed to a plain number (value unchanged),0.0
+week2,13,WEEK2-0480,2026-11,amount_as_text,line_amount_pkr,"2,085",2085.0,parsed to a plain number (value unchanged),0.0
+week2,14,WEEK2-0551,2026-11,amount_as_text,line_amount_pkr,"Rs. 23,018",23018.0,parsed to a plain number (value unchanged),0.0
+week2,15,WEEK2-0005,2026-11,category_variant,category,beauty & care,Beauty & Care,rewritten to the canonical category,0.0
+week2,16,WEEK2-0063,2026-11,category_variant,category,home & kitchen,Home & Kitchen,rewritten to the canonical category,0.0
+week2,17,WEEK2-0137,2026-11,category_variant,category,Beauty & Care ,Beauty & Care,rewritten to the canonical category,0.0
+week2,18,WEEK2-0186,2026-11,category_variant,category,Home & Kitchen ,Home & Kitchen,rewritten to the canonical category,0.0
+week2,19,WEEK2-0218,2026-11,category_variant,category,beauty & care,Beauty & Care,rewritten to the canonical category,0.0
+week2,20,WEEK2-0270,2026-11,category_variant,category,ELECTRONICS,Electronics,rewritten to the canonical category,0.0
+week2,21,WEEK2-0438,2026-11,category_variant,category,Beauty & Care ,Beauty & Care,rewritten to the canonical category,0.0
+week2,22,WEEK2-0450,2026-11,category_variant,category,Groceries ,Groceries,rewritten to the canonical category,0.0
+week2,23,WEEK2-0483,2026-11,category_variant,category,ELECTRONICS,Electronics,rewritten to the canonical category,0.0
+week2,24,WEEK2-0500,2026-11,category_variant,category,HOME & KITCHEN,Home & Kitchen,rewritten to the canonical category,0.0
+week2,25,WEEK2-0512,2026-11,category_variant,category,Beauty and Care,Beauty & Care,rewritten to the canonical category,0.0
+week2,26,WEEK2-0565,2026-11,category_variant,category,Home & Kitchen ,Home & Kitchen,rewritten to the canonical category,0.0
+week2,27,WEEK2-0041,2026-11,city_variant,city,Islamabad ,Islamabad,rewritten to the canonical city,0.0
+week2,28,WEEK2-0061,2026-11,city_variant,city,Lahore ,Lahore,rewritten to the canonical city,0.0
+week2,29,WEEK2-0257,2026-11,city_variant,city,rawalpindi,Rawalpindi,rewritten to the canonical city,0.0
+week2,30,WEEK2-0261,2026-11,city_variant,city,PESHAWAR,Peshawar,rewritten to the canonical city,0.0
+week2,31,WEEK2-0301,2026-11,city_variant,city,Islamabad ,Islamabad,rewritten to the canonical city,0.0
+week2,32,WEEK2-0302,2026-11,city_variant,city,Islamabad ,Islamabad,rewritten to the canonical city,0.0
+week2,33,WEEK2-0325,2026-11,city_variant,city,ISLAMABAD,Islamabad,rewritten to the canonical city,0.0
+week2,34,WEEK2-0420,2026-11,city_variant,city,LAHORE,Lahore,rewritten to the canonical city,0.0
+week2,35,WEEK2-0481,2026-11,city_variant,city,islamabad,Islamabad,rewritten to the canonical city,0.0
+week2,36,WEEK2-0519,2026-11,city_variant,city,RAWALPINDI,Rawalpindi,rewritten to the canonical city,0.0
+week2,37,WEEK2-0032,2026-11,date_format,sale_date,09/11/2026,2026-11-09,re-stored as ISO YYYY-MM-DD,0.0
+week2,38,WEEK2-0143,2026-11,date_format,sale_date,10 Nov 2026,2026-11-10,re-stored as ISO YYYY-MM-DD,0.0
+week2,39,WEEK2-0201,2026-11,date_format,sale_date,11/11/2026,2026-11-11,re-stored as ISO YYYY-MM-DD,0.0
+week2,40,WEEK2-0321,2026-11,date_format,sale_date,12 Nov 2026,2026-11-12,re-stored as ISO YYYY-MM-DD,0.0
+week2,41,WEEK2-0422,2026-11,date_format,sale_date,13/11/2026,2026-11-13,re-stored as ISO YYYY-MM-DD,0.0
+week2,42,WEEK2-0425,2026-11,date_format,sale_date,13 Nov 2026,2026-11-13,re-stored as ISO YYYY-MM-DD,0.0
+week2,43,WEEK2-0437,2026-11,date_format,sale_date,13 Nov 2026,2026-11-13,re-stored as ISO YYYY-MM-DD,0.0
+week2,44,WEEK2-0463,2026-11,date_format,sale_date,14 Nov 2026,2026-11-14,re-stored as ISO YYYY-MM-DD,0.0
+week2,45,WEEK2-0537,2026-11,date_format,sale_date,15/11/2026,2026-11-15,re-stored as ISO YYYY-MM-DD,0.0
+week2,46,WEEK2-0571,2026-11,date_format,sale_date,15 Nov 2026,2026-11-15,re-stored as ISO YYYY-MM-DD,0.0
+week2,47,WEEK2-0593,2026-11,date_format,sale_date,15/11/2026,2026-11-15,re-stored as ISO YYYY-MM-DD,0.0
+week2,48,WEEK2-0612,2026-11,date_format,sale_date,15/11/2026,2026-11-15,re-stored as ISO YYYY-MM-DD,0.0
+week2,49,WEEK2-0189,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week2,50,WEEK2-0235,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week2,51,WEEK2-0255,2026-11,email_invalid,email,ahmed@,(blank),blanked — an email is never invented,0.0
+week2,52,WEEK2-0363,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week2,53,WEEK2-0538,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week2,54,WEEK2-0583,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week2,55,WEEK2-0051,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,6502.0
+week2,56,WEEK2-0052,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,4004.0
+week2,57,WEEK2-0134,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,56113.0
+week2,58,WEEK2-0146,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,8562.0
+week2,59,WEEK2-0225,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,1982.0
+week2,60,WEEK2-0271,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,2116.0
+week2,61,WEEK2-0337,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,3458.0
+week2,62,WEEK2-0408,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,9192.0
+week2,63,WEEK2-0461,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,4727.0
+week2,64,WEEK2-0552,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,5406.0
+week2,65,WEEK2-D001,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0399 (order ORD-WEEK2-0116), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,3858.0
+week2,66,WEEK2-D002,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0265 (order ORD-WEEK2-0263), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,3663.0
+week2,67,WEEK2-D003,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0464 (order ORD-WEEK2-0101), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,638.0
+week2,68,WEEK2-D004,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0334 (order ORD-WEEK2-0182), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,2692.0
+week2,69,WEEK2-0171,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,70,WEEK2-0542,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,71,WEEK2-0580,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,72,WEEK2-0604,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,73,WEEK2-0327,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
+week2,74,WEEK2-0584,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
+week2,75,WEEK2-0615,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
+week2,76,WEEK2-0068,2026-11,phone_format,phone,0369 9859047,0369-9859047,reformatted to 03XX-XXXXXXX,0.0
+week2,77,WEEK2-0079,2026-11,phone_format,phone,0392 6577580,0392-6577580,reformatted to 03XX-XXXXXXX,0.0
+week2,78,WEEK2-0087,2026-11,phone_format,phone,03934154540,0393-4154540,reformatted to 03XX-XXXXXXX,0.0
+week2,79,WEEK2-0196,2026-11,phone_format,phone,0317.9987596,0317-9987596,reformatted to 03XX-XXXXXXX,0.0
+week2,80,WEEK2-0241,2026-11,phone_format,phone,+92 321 6320132,0321-6320132,reformatted to 03XX-XXXXXXX,0.0
+week2,81,WEEK2-0266,2026-11,phone_format,phone,03758646534,0375-8646534,reformatted to 03XX-XXXXXXX,0.0
+week2,82,WEEK2-0296,2026-11,phone_format,phone,+92 364 8281424,0364-8281424,reformatted to 03XX-XXXXXXX,0.0
+week2,83,WEEK2-0323,2026-11,phone_format,phone,0371 5968829,0371-5968829,reformatted to 03XX-XXXXXXX,0.0
+week2,84,WEEK2-0345,2026-11,phone_format,phone,0394.4730446,0394-4730446,reformatted to 03XX-XXXXXXX,0.0
+week2,85,WEEK2-0350,2026-11,phone_format,phone,03415781291,0341-5781291,reformatted to 03XX-XXXXXXX,0.0
+week2,86,WEEK2-0466,2026-11,phone_format,phone,+92 356 5756703,0356-5756703,reformatted to 03XX-XXXXXXX,0.0
+week2,87,WEEK2-0474,2026-11,phone_format,phone,03331925680,0333-1925680,reformatted to 03XX-XXXXXXX,0.0
+week2,88,WEEK2-0599,2026-11,phone_format,phone,+92 376 1502904,0376-1502904,reformatted to 03XX-XXXXXXX,0.0
+week2,89,WEEK2-0613,2026-11,phone_format,phone,0356.2355251,0356-2355251,reformatted to 03XX-XXXXXXX,0.0
+week2,90,WEEK2-0014,2026-11,product_variant,product,non-stick cookware set,Non-stick Cookware Set,rewritten to the canonical product name,0.0
+week2,91,WEEK2-0046,2026-11,product_variant,product,WINTER SHAWL,Winter Shawl,rewritten to the canonical product name,0.0
+week2,92,WEEK2-0082,2026-11,product_variant,product,Face  Cream,Face Cream,rewritten to the canonical product name,0.0
+week2,93,WEEK2-0106,2026-11,product_variant,product,led tv 43in,LED TV 43in,rewritten to the canonical product name,0.0
+week2,94,WEEK2-0117,2026-11,product_variant,product,perfume 100ml,Perfume 100ml,rewritten to the canonical product name,0.0
+week2,95,WEEK2-0170,2026-11,product_variant,product,Atta  10kg,Atta 10kg,rewritten to the canonical product name,0.0
+week2,96,WEEK2-0184,2026-11,product_variant,product,NON-STICK COOKWARE SET,Non-stick Cookware Set,rewritten to the canonical product name,0.0
+week2,97,WEEK2-0194,2026-11,product_variant,product,Kurti  2pc,Kurti 2pc,rewritten to the canonical product name,0.0
+week2,98,WEEK2-0293,2026-11,product_variant,product,WINTER SHAWL,Winter Shawl,rewritten to the canonical product name,0.0
+week2,99,WEEK2-0397,2026-11,product_variant,product,Basmati  Rice  5kg,Basmati Rice 5kg,rewritten to the canonical product name,0.0
+week2,100,WEEK2-0453,2026-11,product_variant,product,Sofa  Cover  Set,Sofa Cover Set,rewritten to the canonical product name,0.0
+week2,101,WEEK2-0511,2026-11,product_variant,product,face cream,Face Cream,rewritten to the canonical product name,0.0
+week2,102,WEEK2-0573,2026-11,product_variant,product,ceiling fan,Ceiling Fan,rewritten to the canonical product name,0.0
+week2,103,WEEK2-0579,2026-11,product_variant,product,Winter  Shawl,Winter Shawl,rewritten to the canonical product name,0.0
+week2,104,WEEK2-0595,2026-11,product_variant,product,CURTAIN SET,Curtain Set,rewritten to the canonical product name,0.0
+week2,105,WEEK2-0607,2026-11,product_variant,product,microwave oven,Microwave Oven,rewritten to the canonical product name,0.0
+week2,106,WEEK2-0026,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week2,107,WEEK2-0040,2026-11,qty_as_text,qty,3 pcs,3,parsed to a plain integer (value unchanged),0.0
+week2,108,WEEK2-0094,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,109,WEEK2-0164,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,110,WEEK2-0205,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week2,111,WEEK2-0264,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,112,WEEK2-0381,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,113,WEEK2-0429,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,114,WEEK2-0504,2026-11,qty_as_text,qty,4 pcs,4,parsed to a plain integer (value unchanged),0.0
+week2,115,WEEK2-0506,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,116,WEEK2-0535,2026-11,qty_as_text,qty,3 pcs,3,parsed to a plain integer (value unchanged),0.0
+week2,117,WEEK2-0568,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week2,118,WEEK2-0003,2026-11,whitespace,customer_name,' Khadija Awan ',Khadija Awan,leading/trailing spaces stripped,0.0
+week2,119,WEEK2-0016,2026-11,whitespace,customer_name,' Bilal Ali ',Bilal Ali,leading/trailing spaces stripped,0.0
+week2,120,WEEK2-0091,2026-11,whitespace,customer_name,' Ahmed Abbasi ',Ahmed Abbasi,leading/trailing spaces stripped,0.0
+week2,121,WEEK2-0097,2026-11,whitespace,customer_name,' Amna Ali',Amna Ali,leading/trailing spaces stripped,0.0
+week2,122,WEEK2-0112,2026-11,whitespace,customer_name,' Rabia Siddiqui',Rabia Siddiqui,leading/trailing spaces stripped,0.0
+week2,123,WEEK2-0151,2026-11,whitespace,customer_name,' Imran Abbasi ',Imran Abbasi,leading/trailing spaces stripped,0.0
+week2,124,WEEK2-0160,2026-11,whitespace,customer_name,' Ali Ali',Ali Ali,leading/trailing spaces stripped,0.0
+week2,125,WEEK2-0268,2026-11,whitespace,customer_name,'Hassan Chaudhry ',Hassan Chaudhry,leading/trailing spaces stripped,0.0
+week2,126,WEEK2-0316,2026-11,whitespace,customer_name,'Sana Ansari ',Sana Ansari,leading/trailing spaces stripped,0.0
+week2,127,WEEK2-0509,2026-11,whitespace,customer_name,' Danish Gill',Danish Gill,leading/trailing spaces stripped,0.0
+week2,128,WEEK2-0531,2026-11,whitespace,customer_name,' Hamza Ansari',Hamza Ansari,leading/trailing spaces stripped,0.0
+week2,129,WEEK2-0578,2026-11,whitespace,customer_name,' Ali Ali ',Ali Ali,leading/trailing spaces stripped,0.0
+week3,1,WEEK3-0059,2026-11,amount_as_text,line_amount_pkr,"6,936",6936.0,parsed to a plain number (value unchanged),0.0
+week3,2,WEEK3-0202,2026-11,amount_as_text,line_amount_pkr,"Rs. 48,849",48849.0,parsed to a plain number (value unchanged),0.0
+week3,3,WEEK3-0224,2026-11,amount_as_text,line_amount_pkr,"Rs. 3,394",3394.0,parsed to a plain number (value unchanged),0.0
+week3,4,WEEK3-0280,2026-11,amount_as_text,line_amount_pkr,"3,442",3442.0,parsed to a plain number (value unchanged),0.0
+week3,5,WEEK3-0310,2026-11,amount_as_text,line_amount_pkr,"Rs. 3,659",3659.0,parsed to a plain number (value unchanged),0.0
+week3,6,WEEK3-0344,2026-11,amount_as_text,line_amount_pkr,"Rs. 6,864",6864.0,parsed to a plain number (value unchanged),0.0
+week3,7,WEEK3-0395,2026-11,amount_as_text,line_amount_pkr,"5,896",5896.0,parsed to a plain number (value unchanged),0.0
+week3,8,WEEK3-0520,2026-11,amount_as_text,line_amount_pkr,"7,692",7692.0,parsed to a plain number (value unchanged),0.0
+week3,9,WEEK3-0561,2026-11,amount_as_text,line_amount_pkr,"Rs. 47,940",47940.0,parsed to a plain number (value unchanged),0.0
+week3,10,WEEK3-0576,2026-11,amount_as_text,line_amount_pkr,"1,816",1816.0,parsed to a plain number (value unchanged),0.0
+week3,11,WEEK3-0594,2026-11,amount_as_text,line_amount_pkr,"Rs. 9,610",9610.0,parsed to a plain number (value unchanged),0.0
+week3,12,WEEK3-0604,2026-11,amount_as_text,line_amount_pkr,"3,284",3284.0,parsed to a plain number (value unchanged),0.0
+week3,13,WEEK3-0005,2026-11,category_variant,category,electronics,Electronics,rewritten to the canonical category,0.0
+week3,14,WEEK3-0028,2026-11,category_variant,category,Groceries ,Groceries,rewritten to the canonical category,0.0
+week3,15,WEEK3-0114,2026-11,category_variant,category,CLOTHING,Clothing,rewritten to the canonical category,0.0
+week3,16,WEEK3-0115,2026-11,category_variant,category,Clothing ,Clothing,rewritten to the canonical category,0.0
+week3,17,WEEK3-0221,2026-11,category_variant,category,GROCERIES,Groceries,rewritten to the canonical category,0.0
+week3,18,WEEK3-0271,2026-11,category_variant,category,groceries,Groceries,rewritten to the canonical category,0.0
+week3,19,WEEK3-0298,2026-11,category_variant,category,Electronics ,Electronics,rewritten to the canonical category,0.0
+week3,20,WEEK3-0313,2026-11,category_variant,category,Home and Kitchen,Home & Kitchen,rewritten to the canonical category,0.0
+week3,21,WEEK3-0456,2026-11,category_variant,category,ELECTRONICS,Electronics,rewritten to the canonical category,0.0
+week3,22,WEEK3-0500,2026-11,category_variant,category,Beauty and Care,Beauty & Care,rewritten to the canonical category,0.0
+week3,23,WEEK3-0078,2026-11,city_variant,city,Lahore ,Lahore,rewritten to the canonical city,0.0
+week3,24,WEEK3-0099,2026-11,city_variant,city,peshawar,Peshawar,rewritten to the canonical city,0.0
+week3,25,WEEK3-0116,2026-11,city_variant,city,lahore,Lahore,rewritten to the canonical city,0.0
+week3,26,WEEK3-0139,2026-11,city_variant,city,ISLAMABAD,Islamabad,rewritten to the canonical city,0.0
+week3,27,WEEK3-0207,2026-11,city_variant,city,lahore,Lahore,rewritten to the canonical city,0.0
+week3,28,WEEK3-0268,2026-11,city_variant,city,KARACHI,Karachi,rewritten to the canonical city,0.0
+week3,29,WEEK3-0556,2026-11,city_variant,city,RAWALPINDI,Rawalpindi,rewritten to the canonical city,0.0
+week3,30,WEEK3-0557,2026-11,city_variant,city,PESHAWAR,Peshawar,rewritten to the canonical city,0.0
+week3,31,WEEK3-0132,2026-11,date_format,sale_date,17 Nov 2026,2026-11-17,re-stored as ISO YYYY-MM-DD,0.0
+week3,32,WEEK3-0164,2026-11,date_format,sale_date,17/11/2026,2026-11-17,re-stored as ISO YYYY-MM-DD,0.0
+week3,33,WEEK3-0244,2026-11,date_format,sale_date,18/11/2026,2026-11-18,re-stored as ISO YYYY-MM-DD,0.0
+week3,34,WEEK3-0293,2026-11,date_format,sale_date,19 Nov 2026,2026-11-19,re-stored as ISO YYYY-MM-DD,0.0
+week3,35,WEEK3-0294,2026-11,date_format,sale_date,19 Nov 2026,2026-11-19,re-stored as ISO YYYY-MM-DD,0.0
+week3,36,WEEK3-0311,2026-11,date_format,sale_date,19/11/2026,2026-11-19,re-stored as ISO YYYY-MM-DD,0.0
+week3,37,WEEK3-0333,2026-11,date_format,sale_date,19/11/2026,2026-11-19,re-stored as ISO YYYY-MM-DD,0.0
+week3,38,WEEK3-0405,2026-11,date_format,sale_date,20/11/2026,2026-11-20,re-stored as ISO YYYY-MM-DD,0.0
+week3,39,WEEK3-0502,2026-11,date_format,sale_date,21 Nov 2026,2026-11-21,re-stored as ISO YYYY-MM-DD,0.0
+week3,40,WEEK3-0533,2026-11,date_format,sale_date,21 Nov 2026,2026-11-21,re-stored as ISO YYYY-MM-DD,0.0
+week3,41,WEEK3-0015,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week3,42,WEEK3-0030,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week3,43,WEEK3-0143,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week3,44,WEEK3-0176,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week3,45,WEEK3-0512,2026-11,email_invalid,email,(blank),(blank),blanked — an email is never invented,0.0
+week3,46,WEEK3-0227,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,43261.0
+week3,47,WEEK3-0228,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,12736.0
+week3,48,WEEK3-0274,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,26442.0
+week3,49,WEEK3-0312,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,649.0
+week3,50,WEEK3-0366,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,6168.0
+week3,51,WEEK3-0420,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,3788.0
+week3,52,WEEK3-0466,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,7896.0
+week3,53,WEEK3-0484,2026-11,exact_duplicate,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,18522.0
+week3,54,WEEK3-D001,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK3-0419 (order ORD-WEEK3-0173), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,18543.0
+week3,55,WEEK3-D002,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK3-0430 (order ORD-WEEK3-0208), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,20100.0
+week3,56,WEEK3-D003,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK3-0607 (order ORD-WEEK3-0233), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,9603.0
+week3,57,WEEK3-0258,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week3,58,WEEK3-0281,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week3,59,WEEK3-0346,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week3,60,WEEK3-0120,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
+week3,61,WEEK3-0211,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
+week3,62,WEEK3-0006,2026-11,phone_format,phone,0362.4838055,0362-4838055,reformatted to 03XX-XXXXXXX,0.0
+week3,63,WEEK3-0046,2026-11,phone_format,phone,0366.4537328,0366-4537328,reformatted to 03XX-XXXXXXX,0.0
+week3,64,WEEK3-0073,2026-11,phone_format,phone,03565480546,0356-5480546,reformatted to 03XX-XXXXXXX,0.0
+week3,65,WEEK3-0103,2026-11,phone_format,phone,0350 9922143,0350-9922143,reformatted to 03XX-XXXXXXX,0.0
+week3,66,WEEK3-0107,2026-11,phone_format,phone,0374 1945026,0374-1945026,reformatted to 03XX-XXXXXXX,0.0
+week3,67,WEEK3-0133,2026-11,phone_format,phone,03763127016,0376-3127016,reformatted to 03XX-XXXXXXX,0.0
+week3,68,WEEK3-0214,2026-11,phone_format,phone,0336.1606660,0336-1606660,reformatted to 03XX-XXXXXXX,0.0
+week3,69,WEEK3-0260,2026-11,phone_format,phone,0329 6214183,0329-6214183,reformatted to 03XX-XXXXXXX,0.0
+week3,70,WEEK3-0291,2026-11,phone_format,phone,0338.5453301,0338-5453301,reformatted to 03XX-XXXXXXX,0.0
+week3,71,WEEK3-0306,2026-11,phone_format,phone,+92 312 2928916,0312-2928916,reformatted to 03XX-XXXXXXX,0.0
+week3,72,WEEK3-0320,2026-11,phone_format,phone,+92 318 7835019,0318-7835019,reformatted to 03XX-XXXXXXX,0.0
+week3,73,WEEK3-0570,2026-11,phone_format,phone,0310 2291970,0310-2291970,reformatted to 03XX-XXXXXXX,0.0
+week3,74,WEEK3-0012,2026-11,product_variant,product,curtain set,Curtain Set,rewritten to the canonical product name,0.0
+week3,75,WEEK3-0034,2026-11,product_variant,product,dinner set 32pc,Dinner Set 32pc,rewritten to the canonical product name,0.0
+week3,76,WEEK3-0088,2026-11,product_variant,product,ATTA 10KG,Atta 10kg,rewritten to the canonical product name,0.0
+week3,77,WEEK3-0108,2026-11,product_variant,product,KIDS SUIT,Kids Suit,rewritten to the canonical product name,0.0
+week3,78,WEEK3-0240,2026-11,product_variant,product,MEN KURTA,Men Kurta,rewritten to the canonical product name,0.0
+week3,79,WEEK3-0276,2026-11,product_variant,product,Perfume  100ml,Perfume 100ml,rewritten to the canonical product name,0.0
+week3,80,WEEK3-0318,2026-11,product_variant,product,Air  Cooler,Air Cooler,rewritten to the canonical product name,0.0
+week3,81,WEEK3-0379,2026-11,product_variant,product,Sugar  5kg,Sugar 5kg,rewritten to the canonical product name,0.0
+week3,82,WEEK3-0449,2026-11,product_variant,product,CURTAIN SET,Curtain Set,rewritten to the canonical product name,0.0
+week3,83,WEEK3-0469,2026-11,product_variant,product,AIR COOLER,Air Cooler,rewritten to the canonical product name,0.0
+week3,84,WEEK3-0534,2026-11,product_variant,product,ceiling fan,Ceiling Fan,rewritten to the canonical product name,0.0
+week3,85,WEEK3-0589,2026-11,product_variant,product,microwave oven,Microwave Oven,rewritten to the canonical product name,0.0
+week3,86,WEEK3-0040,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week3,87,WEEK3-0076,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week3,88,WEEK3-0084,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week3,89,WEEK3-0161,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week3,90,WEEK3-0327,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week3,91,WEEK3-0452,2026-11,qty_as_text,qty,3 pcs,3,parsed to a plain integer (value unchanged),0.0
+week3,92,WEEK3-0522,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week3,93,WEEK3-0580,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week3,94,WEEK3-0628,2026-11,qty_as_text,qty,1 pcs,1,parsed to a plain integer (value unchanged),0.0
+week3,95,WEEK3-0637,2026-11,qty_as_text,qty,2 pcs,2,parsed to a plain integer (value unchanged),0.0
+week3,96,WEEK3-0024,2026-11,whitespace,customer_name,' Shahid Ahmed',Shahid Ahmed,leading/trailing spaces stripped,0.0
+week3,97,WEEK3-0038,2026-11,whitespace,customer_name,' Fatima Khan',Fatima Khan,leading/trailing spaces stripped,0.0
+week3,98,WEEK3-0045,2026-11,whitespace,customer_name,' Hira Chaudhry',Hira Chaudhry,leading/trailing spaces stripped,0.0
+week3,99,WEEK3-0162,2026-11,whitespace,customer_name,'Zainab Awan ',Zainab Awan,leading/trailing spaces stripped,0.0
+week3,100,WEEK3-0241,2026-11,whitespace,customer_name,' Nadia Malik ',Nadia Malik,leading/trailing spaces stripped,0.0
+week3,101,WEEK3-0383,2026-11,whitespace,customer_name,' Saad Ansari ',Saad Ansari,leading/trailing spaces stripped,0.0
+week3,102,WEEK3-0455,2026-11,whitespace,customer_name,'Zainab Butt ',Zainab Butt,leading/trailing spaces stripped,0.0
+week3,103,WEEK3-0458,2026-11,whitespace,customer_name,'Waqas Ahmed ',Waqas Ahmed,leading/trailing spaces stripped,0.0
+week3,104,WEEK3-0538,2026-11,whitespace,customer_name,'Rizwan Ali ',Rizwan Ali,leading/trailing spaces stripped,0.0
+week3,105,WEEK3-0596,2026-11,whitespace,customer_name,' Ali Ali ',Ali Ali,leading/trailing spaces stripped,0.0

@@ -1,0 +1,110 @@
+# P39 — Data Cleansing Automation Pack: cleaning rules, one file.
+#
+# This is the whole point of P39. P35 proved the one-off cleansing
+# service (intake spec + dedupe rules + dictionary + before/after
+# report on one file). P39 is the AUTOMATED follow-on: the setup is
+# done ONCE, here, and every weekly drop is cleaned by the same
+# rules without re-doing anything. A new week = a new file in the
+# watch folder, nothing else.
+#
+# The runner (src/run_pipeline.py) reads this file on every run.
+# Change a rule here and every future run uses the new rule; past
+# runs keep the rules_version they ran under (logged in run_history),
+# so an old report always explains itself.
+rules_version: "1.0"
+
+# The watch folder: one messy file per week, dropped by the client.
+# File names must match this pattern; anything else is ignored and
+# reported in the run log (never silently cleaned, never silently
+# skipped).
+watch_folder: "data/raw/drops"
+file_pattern: "sales_week*_SAMPLE.csv"
+
+# ---- dedupe: what counts as "the same sale, twice" ----
+dedupe:
+  # Exact: every column identical. Keep the first occurrence.
+  exact:
+    enabled: true
+    key: all_columns
+  # Fuzzy: the same sale re-typed — same order, same canonical
+  # product, same qty, same unit price, same amount, same customer,
+  # but different casing / spacing / date format / sale_id.
+  # Keep the first occurrence.
+  fuzzy:
+    enabled: true
+    key: [order_id, product_canonical, qty_parsed, unit_price_parsed,
+          amount_parsed, customer_id]
+
+# ---- standardisation: messy spelling -> canonical value ----
+# The dictionary itself lives in data/standardisation_dictionary.csv
+# (153 rows: product / category / city). The rules here say which
+# fields are dictionary-standardised and what happens to a value
+# the dictionary does not know.
+standardisation:
+  dictionary_file: "data/standardisation_dictionary.csv"
+  fields: [product, category, city]
+  unknown_value: quarantine   # never guessed, never silently kept
+
+# ---- parsing: the forms the intake accepts, per field ----
+parsing:
+  date_formats: ["%Y-%m-%d", "%d/%m/%Y", "%d %b %Y"]
+  amount_forms: ["1500", "1,500", "Rs. 1,500"]
+  qty_forms: ["2", "2 pcs", "-2"]
+  phone_forms: ["03012345678", "+92 301 2345678", "0301 2345678",
+                "0301.2345678"]
+  phone_canonical: "03XX-XXXXXXX"
+  email_pattern: "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+
+# ---- validation: ranges a clean value must sit inside ----
+# A value outside its range is NOT silently fixed: the row is
+# quarantined and the reason is logged. (The SAMPLE drops stay
+# inside these ranges except for the planted returns, which are
+# negative qty by design and are kept, flagged return_flag=1.)
+validation:
+  qty:
+    min: -2
+    max: 10
+    note: "negative qty is a return, kept and flagged — never deleted"
+  unit_price_pkr:
+    min: 100
+    max: 100000
+  line_amount_pkr:
+    min: -200000
+    max: 500000
+    must_equal_qty_x_price: true
+  sale_date:
+    earliest: "2026-01-01"
+    latest: "2026-12-31"
+
+# ---- quarantine: rows the pipeline refuses to invent ----
+# A row missing a qty or an amount is held back, listed with its
+# reason, and never filled in. A real client sends the missing
+# value and the next run cleans the row.
+quarantine:
+  missing_qty_or_amount: true
+  unparseable_date: true
+  amount_not_qty_x_price: true
+  value_outside_validation_range: true
+  unknown_product_category_or_city: true
+
+# ---- data quality: the four dimensions, scored before vs after ----
+# Definitions are stored in dq_scores with each run, so the score
+# always explains itself.
+data_quality:
+  dimensions:
+    completeness: "1 - (blank fields / all fields). A blank is missing data, not a wrong value."
+    validity: "1 - (non-blank values failing their strict format / non-blank values checked). Checked: qty a plain integer, amount a plain number, email matching the pattern, phone 03XX-XXXXXXX, date parseable."
+    consistency: "1 - (values differing from their canonical form / values checked). Checked: product, category, city against the dictionary; customer_name stripped."
+    uniqueness: "1 - (duplicate rows / all rows). A row is a duplicate when it is an exact copy or the same sale re-typed (fuzzy match)."
+  overall: "Mean of completeness, validity, consistency, uniqueness."
+
+# ---- idempotency: re-running a drop must change nothing ----
+# The runner records the SHA-256 of every drop it completes. A
+# re-run of the same file is logged as skipped_duplicate: no new
+# clean rows, no double-counted revenue, no second run_history row.
+# The checks prove the cleaned file is byte-identical after a
+# re-run (same SHA-256).
+idempotency:
+  hash: sha256
+  on_repeat: skip_and_log
+  log_table: run_attempts

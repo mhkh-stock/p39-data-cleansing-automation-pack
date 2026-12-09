@@ -1,0 +1,306 @@
+{
+  "client": "Margalla Traders, Islamabad (SAMPLE \u2014 fictional general store)",
+  "period": "2\u201322 Nov 2026 (3 weekly drops)",
+  "service": "P39 Data Cleansing Automation Pack \u2014 the scheduled pipeline: watch folder -> clean -> before/after report + run log. P35 proved the one-off service; P39 is the automated follow-on.",
+  "rules_version": "1.0",
+  "runs": [
+    {
+      "run_id": "week1",
+      "drop_file": "sales_week1_SAMPLE.csv",
+      "file_sha256": "d7945ba8ee66fc26fba785f9c7a2806f001762126c017ad3f0f21d6ffa0aaa53",
+      "rules_version": "1.0",
+      "status": "completed",
+      "rows_in": 617,
+      "rows_clean": 595,
+      "duplicates_removed": 17,
+      "rows_quarantined": 5,
+      "total_defects": 162,
+      "revenue_before_pkr": 6459301.0,
+      "revenue_after_pkr": 6290403.0,
+      "duplicate_revenue_pkr": 168898.0,
+      "dq_before_pct": 98.11,
+      "dq_after_pct": 99.97,
+      "cleaned_file_sha256": "c272e273e0abccc62d06751c78814f7d3eed5b007a2e7cabf27813f898fd518d",
+      "started_at": "2026-12-09T05:21:17",
+      "finished_at": "2026-12-09T05:21:17"
+    },
+    {
+      "run_id": "week2",
+      "drop_file": "sales_week2_SAMPLE.csv",
+      "file_sha256": "3c39ba4ed766cc14d6d946bdec600f727150acd83868ec688ae8425a46200855",
+      "rules_version": "1.0",
+      "status": "completed",
+      "rows_in": 634,
+      "rows_clean": 616,
+      "duplicates_removed": 14,
+      "rows_quarantined": 4,
+      "total_defects": 129,
+      "revenue_before_pkr": 6261692.0,
+      "revenue_after_pkr": 6148779.0,
+      "duplicate_revenue_pkr": 112913.0,
+      "dq_before_pct": 98.52,
+      "dq_after_pct": 99.98,
+      "cleaned_file_sha256": "8cb25e5eda53de0a6bb76b698138fb9e218b816ecc1b010625766a046691aa71",
+      "started_at": "2026-12-09T05:21:17",
+      "finished_at": "2026-12-09T05:21:17"
+    },
+    {
+      "run_id": "week3",
+      "drop_file": "sales_week3_SAMPLE.csv",
+      "file_sha256": "9d7ca6ecd208b689a202d128064f80cf5102dc30909cb1746f93121be3120569",
+      "rules_version": "1.0",
+      "status": "completed",
+      "rows_in": 651,
+      "rows_clean": 637,
+      "duplicates_removed": 11,
+      "rows_quarantined": 3,
+      "total_defects": 105,
+      "revenue_before_pkr": 6924763.0,
+      "revenue_after_pkr": 6757055.0,
+      "duplicate_revenue_pkr": 167708.0,
+      "dq_before_pct": 98.85,
+      "dq_after_pct": 99.98,
+      "cleaned_file_sha256": "534a294436a64fd8e6f8bda7ee2d814d9d2ca8f773ab30a308be8bf5a0c95bb2",
+      "started_at": "2026-12-09T05:21:17",
+      "finished_at": "2026-12-09T05:21:17"
+    }
+  ],
+  "run_summary": [
+    {
+      "run_id": "TOTAL",
+      "rows_in": 1902,
+      "rows_clean": 1848,
+      "duplicates_removed": 42,
+      "rows_quarantined": 12,
+      "total_defects": 396,
+      "revenue_before_pkr": 19645756.0,
+      "revenue_after_pkr": 19196237.0,
+      "duplicate_revenue_pkr": 449519.0,
+      "revenue_removed_pct": 2.29,
+      "dq_before_pct": 98.49,
+      "dq_after_pct": 99.98,
+      "dq_gain_pct_points": 1.48
+    },
+    {
+      "run_id": "week1",
+      "rows_in": 617,
+      "rows_clean": 595,
+      "duplicates_removed": 17,
+      "rows_quarantined": 5,
+      "total_defects": 162,
+      "revenue_before_pkr": 6459301.0,
+      "revenue_after_pkr": 6290403.0,
+      "duplicate_revenue_pkr": 168898.0,
+      "revenue_removed_pct": 2.61,
+      "dq_before_pct": 98.11,
+      "dq_after_pct": 99.97,
+      "dq_gain_pct_points": 1.86
+    },
+    {
+      "run_id": "week2",
+      "rows_in": 634,
+      "rows_clean": 616,
+      "duplicates_removed": 14,
+      "rows_quarantined": 4,
+      "total_defects": 129,
+      "revenue_before_pkr": 6261692.0,
+      "revenue_after_pkr": 6148779.0,
+      "duplicate_revenue_pkr": 112913.0,
+      "revenue_removed_pct": 1.8,
+      "dq_before_pct": 98.52,
+      "dq_after_pct": 99.98,
+      "dq_gain_pct_points": 1.46
+    },
+    {
+      "run_id": "week3",
+      "rows_in": 651,
+      "rows_clean": 637,
+      "duplicates_removed": 11,
+      "rows_quarantined": 3,
+      "total_defects": 105,
+      "revenue_before_pkr": 6924763.0,
+      "revenue_after_pkr": 6757055.0,
+      "duplicate_revenue_pkr": 167708.0,
+      "revenue_removed_pct": 2.42,
+      "dq_before_pct": 98.85,
+      "dq_after_pct": 99.98,
+      "dq_gain_pct_points": 1.13
+    }
+  ],
+  "dq_scores": [
+    {
+      "run_id": "week1",
+      "dimension": "completeness",
+      "before_pct": 99.83,
+      "after_pct": 99.9,
+      "definition": "1 - (blank fields / all fields). A blank is missing data, not a wrong value."
+    },
+    {
+      "run_id": "week1",
+      "dimension": "consistency",
+      "before_pct": 97.29,
+      "after_pct": 100.0,
+      "definition": "1 - (values differing from their canonical form / values checked). Checked: product, category, city against the dictionary; customer_name stripped."
+    },
+    {
+      "run_id": "week1",
+      "dimension": "overall",
+      "before_pct": 98.11,
+      "after_pct": 99.97,
+      "definition": "Mean of completeness, validity, consistency, uniqueness."
+    },
+    {
+      "run_id": "week1",
+      "dimension": "uniqueness",
+      "before_pct": 97.24,
+      "after_pct": 100.0,
+      "definition": "1 - (duplicate rows / all rows). A row is a duplicate when it is an exact copy or the same sale re-typed (fuzzy match)."
+    },
+    {
+      "run_id": "week1",
+      "dimension": "validity",
+      "before_pct": 98.08,
+      "after_pct": 100.0,
+      "definition": "1 - (non-blank values failing their strict format / non-blank values checked). Checked: qty a plain integer, amount a plain number, email matching the pattern, phone 03XX-XXXXXXX, date parseable."
+    },
+    {
+      "run_id": "week2",
+      "dimension": "completeness",
+      "before_pct": 99.85,
+      "after_pct": 99.93,
+      "definition": "1 - (blank fields / all fields). A blank is missing data, not a wrong value."
+    },
+    {
+      "run_id": "week2",
+      "dimension": "consistency",
+      "before_pct": 97.87,
+      "after_pct": 100.0,
+      "definition": "1 - (values differing from their canonical form / values checked). Checked: product, category, city against the dictionary; customer_name stripped."
+    },
+    {
+      "run_id": "week2",
+      "dimension": "overall",
+      "before_pct": 98.52,
+      "after_pct": 99.98,
+      "definition": "Mean of completeness, validity, consistency, uniqueness."
+    },
+    {
+      "run_id": "week2",
+      "dimension": "uniqueness",
+      "before_pct": 97.79,
+      "after_pct": 100.0,
+      "definition": "1 - (duplicate rows / all rows). A row is a duplicate when it is an exact copy or the same sale re-typed (fuzzy match)."
+    },
+    {
+      "run_id": "week2",
+      "dimension": "validity",
+      "before_pct": 98.57,
+      "after_pct": 100.0,
+      "definition": "1 - (non-blank values failing their strict format / non-blank values checked). Checked: qty a plain integer, amount a plain number, email matching the pattern, phone 03XX-XXXXXXX, date parseable."
+    },
+    {
+      "run_id": "week3",
+      "dimension": "completeness",
+      "before_pct": 99.88,
+      "after_pct": 99.94,
+      "definition": "1 - (blank fields / all fields). A blank is missing data, not a wrong value."
+    },
+    {
+      "run_id": "week3",
+      "dimension": "consistency",
+      "before_pct": 98.35,
+      "after_pct": 100.0,
+      "definition": "1 - (values differing from their canonical form / values checked). Checked: product, category, city against the dictionary; customer_name stripped."
+    },
+    {
+      "run_id": "week3",
+      "dimension": "overall",
+      "before_pct": 98.85,
+      "after_pct": 99.98,
+      "definition": "Mean of completeness, validity, consistency, uniqueness."
+    },
+    {
+      "run_id": "week3",
+      "dimension": "uniqueness",
+      "before_pct": 98.31,
+      "after_pct": 100.0,
+      "definition": "1 - (duplicate rows / all rows). A row is a duplicate when it is an exact copy or the same sale re-typed (fuzzy match)."
+    },
+    {
+      "run_id": "week3",
+      "dimension": "validity",
+      "before_pct": 98.86,
+      "after_pct": 100.0,
+      "definition": "1 - (non-blank values failing their strict format / non-blank values checked). Checked: qty a plain integer, amount a plain number, email matching the pattern, phone 03XX-XXXXXXX, date parseable."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "run_id": "week1",
+      "drop_file": "sales_week1_SAMPLE.csv",
+      "file_sha256": "d7945ba8ee66fc26fba785f9c7a2806f001762126c017ad3f0f21d6ffa0aaa53",
+      "outcome": "cleaned",
+      "note": "617 rows in -> 595 clean, 162 defects, DQ 98.11% -> 99.97%",
+      "attempted_at": "2026-12-09T05:21:17"
+    },
+    {
+      "attempt_id": 2,
+      "run_id": "week2",
+      "drop_file": "sales_week2_SAMPLE.csv",
+      "file_sha256": "3c39ba4ed766cc14d6d946bdec600f727150acd83868ec688ae8425a46200855",
+      "outcome": "cleaned",
+      "note": "634 rows in -> 616 clean, 129 defects, DQ 98.52% -> 99.98%",
+      "attempted_at": "2026-12-09T05:21:17"
+    },
+    {
+      "attempt_id": 3,
+      "run_id": "week3",
+      "drop_file": "sales_week3_SAMPLE.csv",
+      "file_sha256": "9d7ca6ecd208b689a202d128064f80cf5102dc30909cb1746f93121be3120569",
+      "outcome": "cleaned",
+      "note": "651 rows in -> 637 clean, 105 defects, DQ 98.85% -> 99.98%",
+      "attempted_at": "2026-12-09T05:21:17"
+    },
+    {
+      "attempt_id": 4,
+      "run_id": "week1",
+      "drop_file": "sales_week1_SAMPLE.csv",
+      "file_sha256": "d7945ba8ee66fc26fba785f9c7a2806f001762126c017ad3f0f21d6ffa0aaa53",
+      "outcome": "skipped_duplicate",
+      "note": "already completed as week1 \u2014 no re-clean, no double-count",
+      "attempted_at": "2026-12-09T05:21:18"
+    },
+    {
+      "attempt_id": 5,
+      "run_id": "week2",
+      "drop_file": "sales_week2_SAMPLE.csv",
+      "file_sha256": "3c39ba4ed766cc14d6d946bdec600f727150acd83868ec688ae8425a46200855",
+      "outcome": "skipped_duplicate",
+      "note": "already completed as week2 \u2014 no re-clean, no double-count",
+      "attempted_at": "2026-12-09T05:21:18"
+    },
+    {
+      "attempt_id": 6,
+      "run_id": "week3",
+      "drop_file": "sales_week3_SAMPLE.csv",
+      "file_sha256": "9d7ca6ecd208b689a202d128064f80cf5102dc30909cb1746f93121be3120569",
+      "outcome": "skipped_duplicate",
+      "note": "already completed as week3 \u2014 no re-clean, no double-count",
+      "attempted_at": "2026-12-09T05:21:18"
+    }
+  ],
+  "totals": {
+    "runs_completed": 3,
+    "attempts_logged": 6,
+    "runs_skipped_duplicate": 3,
+    "rows_in": 1902,
+    "rows_clean": 1848,
+    "duplicates_removed": 42,
+    "rows_quarantined": 12,
+    "total_defects": 396,
+    "revenue_before_pkr": 19645756.0,
+    "revenue_after_pkr": 19196237.0,
+    "duplicate_revenue_pkr": 449519.0
+  }
+}
