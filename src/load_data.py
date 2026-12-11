@@ -44,7 +44,16 @@ DB = ROOT / "data" / "processed" / "margalla.db"
 DROPS = ROOT / "data" / "raw" / "drops"
 
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
-RUNS = ["week1", "week2", "week3"]
+def discover_runs():
+    """Every sales_week<N>_SAMPLE.csv in the drops folder, in week
+    order (week10 after week9, not after week1). A new week is a new
+    file — nothing in this loader names the weeks."""
+    runs = []
+    for f in DROPS.glob("sales_week*_SAMPLE.csv"):
+        m = re.match(r"sales_(week\d+)_SAMPLE\.csv$", f.name)
+        if m:
+            runs.append((int(m.group(1)[4:]), m.group(1)))
+    return [r for _n, r in sorted(runs)]
 
 
 def run_sql_file(conn, path):
@@ -80,7 +89,7 @@ def parse_qty(text):
     t = (text or "").strip()
     if not t:
         return None
-    m = re.match(r"^(-?\d+)", t)
+    m = re.match(r"^(-?\d+)(?:\s*pcs)?$", t)
     return int(m.group(1)) if m else None
 
 
@@ -116,11 +125,23 @@ def main():
 
         total_rows = 0
         n_bad_date = 0
-        for run_id in RUNS:
+        runs = discover_runs()
+        if not runs:
+            raise SystemExit(f"no sales_week*_SAMPLE.csv drops in {DROPS}")
+        for run_id in runs:
             with open(DROPS / f"sales_{run_id}_SAMPLE.csv",
                       newline="") as f:
                 rows = list(csv.DictReader(f))
-            cols = list(rows[0])
+            expected = ["sale_id", "sale_date", "order_id",
+                        "customer_id", "customer_name", "phone",
+                        "email", "channel", "product", "category",
+                        "city", "qty", "unit_price_pkr",
+                        "line_amount_pkr"]
+            cols = list(rows[0]) if rows else expected
+            if cols != expected:
+                raise SystemExit(
+                    f"sales_{run_id}_SAMPLE.csv: expected columns "
+                    f"{expected}, got {cols}")
             placeholders = ", ".join("?" * (len(cols) + 2))
             conn.executemany(
                 f"INSERT INTO staging_messy (run_id, row_no, "
@@ -176,7 +197,7 @@ def main():
     finally:
         conn.close()
 
-    print(f"loaded: {total_rows} messy rows across 3 drops -> {DB.name}")
+    print(f"loaded: {total_rows} messy rows across {len(runs)} drops -> {DB.name}")
     print(f"dictionary: {len(dictionary)} rows; "
           f"unparseable dates: {n_bad_date}")
 

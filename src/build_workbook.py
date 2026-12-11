@@ -140,43 +140,44 @@ def main():
     # ---------- Summary (live KPIs over Run History) ----------
     sm = wb.create_sheet("Summary")
     title_row(sm, "Summary — Margalla Traders cleansing pipeline, "
-                  "3 weekly runs (SAMPLE)", 3)
+                  f"{len(runs)} weekly runs (SAMPLE)", 3)
     sm.column_dimensions["A"].width = 42
     sm.column_dimensions["B"].width = 22
     sm.column_dimensions["C"].width = 46
+    last = 2 + len(runs)  # last run row on Run History
     kpis = [
-        ("Runs completed", "=COUNTA('Run History'!A3:A5)",
+        ("Runs completed", f"=COUNTA('Run History'!A3:A{last})",
          "Count of completed runs in the run log"),
-        ("Rows received (all runs)", "=SUM('Run History'!C3:C5)",
+        ("Rows received (all runs)", f"=SUM('Run History'!C3:C{last})",
          "Every row in the three weekly drops"),
-        ("Rows cleaned", "=SUM('Run History'!D3:D5)",
+        ("Rows cleaned", f"=SUM('Run History'!D3:D{last})",
          "Rows in the three clean files the client received"),
-        ("Duplicates removed", "=SUM('Run History'!E3:E5)",
+        ("Duplicates removed", f"=SUM('Run History'!E3:E{last})",
          "Sales counted twice, removed once"),
-        ("Rows quarantined", "=SUM('Run History'!F3:F5)",
+        ("Rows quarantined", f"=SUM('Run History'!F3:F{last})",
          "Held back — never invented, listed on Quarantine"),
-        ("Total defects logged", "=SUM('Run History'!G3:G5)",
+        ("Total defects logged", f"=SUM('Run History'!G3:G{last})",
          "One register row per defect, all three runs"),
-        ("Revenue as received (PKR)", "=SUM('Run History'!H3:H5)",
+        ("Revenue as received (PKR)", f"=SUM('Run History'!H3:H{last})",
          "Duplicates counted, quarantined rows contribute nothing"),
-        ("Revenue after cleaning (PKR)", "=SUM('Run History'!I3:I5)",
+        ("Revenue after cleaning (PKR)", f"=SUM('Run History'!I3:I{last})",
          "The clean files' revenue — the money bridge closes"),
-        ("Duplicate revenue removed (PKR)", "=SUM('Run History'!J3:J5)",
+        ("Duplicate revenue removed (PKR)", f"=SUM('Run History'!J3:J{last})",
          "Money that was the same sale counted twice"),
         ("Revenue removed %", "=IF(B8=0,0,B10/B8)",
          "Share of received revenue removed with duplicates"),
-        ("Average DQ before %", "=AVERAGE('Run History'!L3:L5)",
+        ("Average DQ before %", f"=AVERAGE('Run History'!L3:L{last})",
          "Mean data-quality score of the drops as received"),
-        ("Average DQ after %", "=AVERAGE('Run History'!M3:M5)",
+        ("Average DQ after %", f"=AVERAGE('Run History'!M3:M{last})",
          "Mean data-quality score of the clean files"),
-        ("Best DQ after % (MAXIFS)", '=_xlfn.MAXIFS(\'Run History\'!'
-         'M3:M5,\'Run History\'!O3:O5,"completed")',
+        ("Best DQ after % (MAXIFS)", f'=_xlfn.MAXIFS(\'Run History\'!'
+         f'M3:M{last},\'Run History\'!O3:O{last},"completed")',
          "Best single run, among completed runs only"),
-        ("Worst revenue removed % (MINIFS)", '=_xlfn.MINIFS('
-         '\'Run History\'!K3:K5,\'Run History\'!O3:O5,"completed")',
+        ("Worst revenue removed % (MINIFS)", f'=_xlfn.MINIFS('
+         f'\'Run History\'!K3:K{last},\'Run History\'!O3:O{last},"completed")',
          "Cleanest single run by duplicate money"),
-        ("Median DQ after % (AGGREGATE)", '=_xlfn.AGGREGATE(12,6,'
-         '\'Run History\'!M3:M5)',
+        ("Median DQ after % (AGGREGATE)", f'=_xlfn.AGGREGATE(12,6,'
+         f'\'Run History\'!M3:M{last})',
          "Median of the three runs' after-cleaning DQ scores"),
         ("Re-runs skipped as duplicates",
          totals["runs_skipped_duplicate"],
@@ -207,21 +208,23 @@ def main():
     # ---------- Defects by Run ----------
     classes = sorted({d["defect_type"] for d in defects})
     db = wb.create_sheet("Defects by Run")
-    db_cols = ["Defect class", "week1", "week2", "week3", "Total"]
+    run_ids = [r["run_id"] for r in runs]
+    db_cols = ["Defect class", *run_ids, "Total"]
     title_row(db, "Defects by class and run — one row per defect found "
-                  "(SAMPLE)", 5)
-    header_row(db, 2, db_cols, [26, 12, 12, 12, 12])
+                  "(SAMPLE)", len(db_cols))
+    header_row(db, 2, db_cols, [26] + [12] * (len(db_cols) - 1))
     for i, cls in enumerate(classes, start=3):
         db.cell(row=i, column=1, value=cls)
-        for j, run in enumerate(("week1", "week2", "week3"), start=2):
+        for j, run in enumerate(run_ids, start=2):
             db.cell(row=i, column=j, value=sum(
                 1 for d in defects
                 if d["defect_type"] == cls and d["run_id"] == run))
-        db.cell(row=i, column=5,
-               value=f"=SUM(B{i}:D{i})").font = HDR_FONT
+        db.cell(row=i, column=len(db_cols),
+               value=f"=SUM(B{i}:{get_column_letter(len(db_cols)-1)}{i})"
+               ).font = HDR_FONT
     t = 3 + len(classes)
     db.cell(row=t, column=1, value="TOTAL").font = HDR_FONT
-    for j in (2, 3, 4, 5):
+    for j in range(2, len(db_cols) + 1):
         letter = get_column_letter(j)
         c = db.cell(row=t, column=j,
                    value=f"=SUM({letter}3:{letter}{t - 1})")

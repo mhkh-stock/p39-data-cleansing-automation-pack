@@ -32,6 +32,7 @@ Usage:  python3 src/run_pipeline.py
 import csv
 import hashlib
 import json
+import re
 import sqlite3
 import sys
 from datetime import datetime
@@ -62,8 +63,10 @@ def main():
     watch = ROOT / rules["watch_folder"]
     pattern = rules["file_pattern"]
     # file_pattern is "sales_week*_SAMPLE.csv" — glob it, in week order.
-    drop_files = sorted(watch.glob(pattern),
-                        key=lambda p: p.name)
+    def week_no(path):
+        m = re.search(r"week(\d+)", path.name)
+        return int(m.group(1)) if m else 0
+    drop_files = sorted(watch.glob(pattern), key=week_no)
     if not drop_files:
         print(f"no drops in the watch folder: {watch}")
         return 0
@@ -177,7 +180,7 @@ def main():
         history = {
             "client": "Margalla Traders, Islamabad (SAMPLE — fictional "
                       "general store)",
-            "period": "2–22 Nov 2026 (3 weekly drops)",
+            f"period": f"{len(runs)} weekly drops",
             "service": "P39 Data Cleansing Automation Pack — the "
                        "scheduled pipeline: watch folder -> clean -> "
                        "before/after report + run log. P35 proved the "

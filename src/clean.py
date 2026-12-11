@@ -129,13 +129,27 @@ def clean_run(conn, run_id, rules):
 
     # ---- 3. quarantine (never invent a value) ----
     clean_rows = []
+    seen_sale_ids = set()
     for r in survivors:
         m = messy[r["row_no"]]
         reasons = []
-        if m["qty_parsed"] is None or m["amount_parsed"] is None:
-            missing = [c for c in ("qty", "line_amount_pkr")
-                       if (r[c] or "").strip() == ""]
-            reasons.append("missing " + " and ".join(missing))
+        if (m["qty_parsed"] is None or m["amount_parsed"] is None
+                or m["unit_price_parsed"] is None):
+            missing = [c for c, v in (
+                ("qty", m["qty_parsed"]),
+                ("unit_price_pkr", m["unit_price_parsed"]),
+                ("line_amount_pkr", m["amount_parsed"])) if v is None]
+            reasons.append("missing/unparseable " + " and ".join(missing))
+        if not (r["sale_id"] or "").strip():
+            reasons.append("blank sale_id")
+        elif r["sale_id"] in seen_sale_ids:
+            reasons.append("duplicate sale_id in this drop")
+        else:
+            seen_sale_ids.add(r["sale_id"])
+        if m["sale_date_iso"] and not (
+                val["sale_date"]["earliest"] <= m["sale_date_iso"]
+                <= val["sale_date"]["latest"]):
+            reasons.append("sale_date outside the validation range")
         if m["date_format"] == "bad":
             reasons.append("unparseable sale_date")
         if (m["qty_parsed"] is not None and m["amount_parsed"] is not None
@@ -332,13 +346,19 @@ def clean_run(conn, run_id, rules):
                             m["customer_name_clean"]))
         if raw != canon)
     cons_before = pct(len(messy) * 4 - cons_fail_b, len(messy) * 4)
-    cons_after = 100.0
+    cons_fail_a = sum(
+        1 for r in clean_db
+        for field in ("product", "category", "city")
+        if r[field] not in _known_values(conn, field))
+    cons_after = pct(len(clean_db) * 3 - cons_fail_a,
+                     len(clean_db) * 3) if clean_db else 100.0
 
     n_dup = sum(1 for d in decisions
                 if d["defect_type"] in ("exact_duplicate",
                                         "fuzzy_duplicate"))
     uniq_before = pct(len(staging) - n_dup, len(staging))
-    uniq_after = 100.0
+    clean_ids = [r["sale_id"] for r in clean_db]
+    uniq_after = pct(len(set(clean_ids)), len(clean_ids))
 
     dq_defs = rules["data_quality"]["dimensions"]
     dq = {
@@ -423,8 +443,8 @@ def _known_values(conn, field):
 
 
 def main():
-    if len(sys.argv) != 2 or sys.argv[1] not in ("week1", "week2", "week3"):
-        print("usage: python3 src/clean.py <week1|week2|week3>")
+    if len(sys.argv) != 2 or not re.fullmatch(r"week\d+", sys.argv[1]):
+        print("usage: python3 src/clean.py <weekN>")
         print("       (the real entry point is src/run_pipeline.py)")
         sys.exit(2)
     rules = load_rules()

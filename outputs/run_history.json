@@ -1,6 +1,6 @@
 {
   "client": "Margalla Traders, Islamabad (SAMPLE \u2014 fictional general store)",
-  "period": "2\u201322 Nov 2026 (3 weekly drops)",
+  "period": "3 weekly drops",
   "service": "P39 Data Cleansing Automation Pack \u2014 the scheduled pipeline: watch folder -> clean -> before/after report + run log. P35 proved the one-off service; P39 is the automated follow-on.",
   "rules_version": "1.0",
   "runs": [
@@ -21,8 +21,8 @@
       "dq_before_pct": 98.11,
       "dq_after_pct": 99.97,
       "cleaned_file_sha256": "c272e273e0abccc62d06751c78814f7d3eed5b007a2e7cabf27813f898fd518d",
-      "started_at": "2026-12-09T05:21:17",
-      "finished_at": "2026-12-09T05:21:17"
+      "started_at": "2026-12-11T17:40:36",
+      "finished_at": "2026-12-11T17:40:36"
     },
     {
       "run_id": "week2",
@@ -41,8 +41,8 @@
       "dq_before_pct": 98.52,
       "dq_after_pct": 99.98,
       "cleaned_file_sha256": "8cb25e5eda53de0a6bb76b698138fb9e218b816ecc1b010625766a046691aa71",
-      "started_at": "2026-12-09T05:21:17",
-      "finished_at": "2026-12-09T05:21:17"
+      "started_at": "2026-12-11T17:40:36",
+      "finished_at": "2026-12-11T17:40:37"
     },
     {
       "run_id": "week3",
@@ -61,8 +61,8 @@
       "dq_before_pct": 98.85,
       "dq_after_pct": 99.98,
       "cleaned_file_sha256": "534a294436a64fd8e6f8bda7ee2d814d9d2ca8f773ab30a308be8bf5a0c95bb2",
-      "started_at": "2026-12-09T05:21:17",
-      "finished_at": "2026-12-09T05:21:17"
+      "started_at": "2026-12-11T17:40:37",
+      "finished_at": "2026-12-11T17:40:37"
     }
   ],
   "run_summary": [
@@ -242,7 +242,7 @@
       "file_sha256": "d7945ba8ee66fc26fba785f9c7a2806f001762126c017ad3f0f21d6ffa0aaa53",
       "outcome": "cleaned",
       "note": "617 rows in -> 595 clean, 162 defects, DQ 98.11% -> 99.97%",
-      "attempted_at": "2026-12-09T05:21:17"
+      "attempted_at": "2026-12-11T17:40:36"
     },
     {
       "attempt_id": 2,
@@ -251,7 +251,7 @@
       "file_sha256": "3c39ba4ed766cc14d6d946bdec600f727150acd83868ec688ae8425a46200855",
       "outcome": "cleaned",
       "note": "634 rows in -> 616 clean, 129 defects, DQ 98.52% -> 99.98%",
-      "attempted_at": "2026-12-09T05:21:17"
+      "attempted_at": "2026-12-11T17:40:37"
     },
     {
       "attempt_id": 3,
@@ -260,7 +260,7 @@
       "file_sha256": "9d7ca6ecd208b689a202d128064f80cf5102dc30909cb1746f93121be3120569",
       "outcome": "cleaned",
       "note": "651 rows in -> 637 clean, 105 defects, DQ 98.85% -> 99.98%",
-      "attempted_at": "2026-12-09T05:21:17"
+      "attempted_at": "2026-12-11T17:40:37"
     },
     {
       "attempt_id": 4,
@@ -269,7 +269,7 @@
       "file_sha256": "d7945ba8ee66fc26fba785f9c7a2806f001762126c017ad3f0f21d6ffa0aaa53",
       "outcome": "skipped_duplicate",
       "note": "already completed as week1 \u2014 no re-clean, no double-count",
-      "attempted_at": "2026-12-09T05:21:18"
+      "attempted_at": "2026-12-11T17:40:38"
     },
     {
       "attempt_id": 5,
@@ -278,7 +278,7 @@
       "file_sha256": "3c39ba4ed766cc14d6d946bdec600f727150acd83868ec688ae8425a46200855",
       "outcome": "skipped_duplicate",
       "note": "already completed as week2 \u2014 no re-clean, no double-count",
-      "attempted_at": "2026-12-09T05:21:18"
+      "attempted_at": "2026-12-11T17:40:38"
     },
     {
       "attempt_id": 6,
@@ -287,7 +287,7 @@
       "file_sha256": "9d7ca6ecd208b689a202d128064f80cf5102dc30909cb1746f93121be3120569",
       "outcome": "skipped_duplicate",
       "note": "already completed as week3 \u2014 no re-clean, no double-count",
-      "attempted_at": "2026-12-09T05:21:18"
+      "attempted_at": "2026-12-11T17:40:38"
     }
   ],
   "totals": {

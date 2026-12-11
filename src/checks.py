@@ -16,8 +16,11 @@ import csv
 import hashlib
 import json
 import re
+import shutil
 import sqlite3
+import subprocess
 import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -414,6 +417,51 @@ def main():
           f"{history['totals']}")
 
     conn.close()
+    # ---- 11. variant-input regression (deep review) ----
+    with tempfile.TemporaryDirectory() as td:
+        var = Path(td) / "p39"
+        shutil.copytree(ROOT, var, ignore=shutil.ignore_patterns(
+            "*.db", ".recalc", "__pycache__"))
+        # a distinct week4 (new sale_ids/dates) + two bad rows in week1
+        w3 = list(csv.DictReader(open(
+            var / "data/raw/drops/sales_week3_SAMPLE.csv")))
+        w4 = [dict(r, sale_id=r["sale_id"].replace("WEEK3", "WEEK4"),
+                   order_id=r["order_id"].replace("WEEK3", "WEEK4"))
+              for r in w3]
+        with open(var / "data/raw/drops/sales_week4_SAMPLE.csv", "w",
+                  newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(w3[0]))
+            w.writeheader(); w.writerows(w4)
+        w1f = var / "data/raw/drops/sales_week1_SAMPLE.csv"
+        w1 = list(csv.DictReader(open(w1f)))
+        with open(w1f, "a", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(w1[0]))
+            w.writerow(dict(w1[0], sale_id="VAR-PRICE",
+                            unit_price_pkr=""))
+            w.writerow(dict(w1[0], sale_id="VAR-DATE",
+                            sale_date="2027-06-01"))
+        r1 = subprocess.run([sys.executable, "src/load_data.py"],
+                            cwd=var, capture_output=True, text=True)
+        r2 = subprocess.run([sys.executable, "src/run_pipeline.py"],
+                            cwd=var, capture_output=True, text=True)
+        check("variant: week4 drop loads and cleans (not empty)",
+              r1.returncode == 0 and r2.returncode == 0
+              and "week4:" in r2.stdout
+              and "0 rows in" not in r2.stdout,
+              (r1.stdout + r1.stderr + r2.stdout + r2.stderr)[-400:])
+        vh = json.loads((var / "outputs/run_history.json").read_text())
+        check("variant: run log holds 4 completed runs",
+              vh["totals"]["runs_completed"] == 4)
+        cleaned1 = (var / "outputs/cleaned_week1_SAMPLE.csv").read_text()
+        check("variant: blank unit price quarantined, not crashed/kept",
+              "VAR-PRICE" not in cleaned1)
+        check("variant: out-of-range date quarantined, not kept",
+              "VAR-DATE" not in cleaned1)
+        check("variant: cleaned_week4 file written with rows",
+              (var / "outputs/cleaned_week4_SAMPLE.csv").exists()
+              and len((var / "outputs/cleaned_week4_SAMPLE.csv")
+                      .read_text().splitlines()) > 100)
+
     print(f"\n{len(CHECKS)} checks, {len(FAILS)} failures")
     if FAILS:
         print("FAILURES:")

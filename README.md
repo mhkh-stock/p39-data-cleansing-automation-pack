@@ -14,7 +14,7 @@ three clean files, a before/after report that proves what changed,
 and a run log that keeps every week's proof in one place
 
 > ⚠️ **What this is and is not.** Margalla Traders, the customers,
-> the products and the 1,860 sale lines are synthetic SAMPLE data,
+> the products and the 1,902 sale lines are synthetic SAMPLE data,
 > generated in this repo with a fixed seed — not a real shop's
 > books. What is real is the pipeline: the same rules file, the
 > same dictionary, the same run log and the same before/after
@@ -79,7 +79,7 @@ never deleted.
 register naming every defect by `sale_id` and run, an idempotency
 proof (re-running all three drops changed nothing — 3
 `skipped_duplicate` attempts, byte-identical clean files), and a
-verification suite (`src/checks.py`, 232 checks, 0 failures) that
+verification suite (`src/checks.py`, 237 checks, 0 failures) that
 independently recomputes the whole pipeline from the raw drops
 and compares it with the database, the workbook (recalculated in
 LibreOffice), the report PDF and the summary JSON.
@@ -121,7 +121,7 @@ missing value is reported as missing, not filled in.
 | `src/load_data.py` | Schema + staging + parsed tables + audit tables |
 | `src/build_charts.py` / `src/build_workbook.py` / `src/build_report.py` / `src/build_guide.py` | Charts, workbook, report PDF, guide PDF |
 | `src/recalc.py` | Recalculates the workbook in LibreOffice (headless) |
-| `src/checks.py` | Verification suite — 232 checks, all passing |
+| `src/checks.py` | Verification suite — 237 checks, all passing |
 
 ## The numbers (computed, not typed)
 
@@ -159,20 +159,14 @@ missing value is reported as missing, not filled in.
 ```bash
 pip install -r requirements.txt
 python3 src/generate_data.py   # SAMPLE drops -> data/raw/drops/ (seed 39)
-python3 src/load_data.py       # drops + dictionary -> margalla.db
-python3 src/run_pipeline.py    # clean all 3 drops -> run log + clean CSVs
-python3 src/run_pipeline.py    # run again: all 3 skipped (idempotency proof)
-python3 src/build_charts.py    # 3 charts -> outputs/
-python3 src/build_workbook.py  # outputs/run_log_workbook_SAMPLE.xlsx
-python3 src/recalc.py          # LibreOffice recalc -> outputs/.recalc/
-python3 src/build_report.py    # outputs/before_after_report_SAMPLE.pdf
-python3 src/build_guide.py     # docs/pipeline_guide.pdf
-python3 src/checks.py          # verification suite — 232 checks, 0 failures
+python3 src/load_data.py && python3 src/run_pipeline.py && python3 src/run_pipeline.py   # load, clean, re-run = idempotency proof
+python3 src/build_charts.py && python3 src/build_workbook.py && python3 src/recalc.py && python3 src/build_report.py && python3 src/build_guide.py
+python3 src/checks.py          # verification suite — expect all passing
 ```
 
 To reuse it for a real client: replace `data/raw/drops/` with
 their weekly files (same 14 columns), keep the rules file and the
-dictionary, then re-run steps 2–9. The pipeline, the workbook and
+dictionary, then re-run steps 3–5. The pipeline, the workbook and
 the PDF rebuild themselves from the new drops. To add week 4:
 drop the file in the watch folder and run the pipeline — the
 rules, the dictionary and the run log carry over unchanged.

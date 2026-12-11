@@ -107,7 +107,7 @@ def main():
                             author="Muhammad Hashir")
     story = []
     story.append(p("Data Cleansing Automation Pack", H1))
-    story.append(p("Margalla Traders, Islamabad — three weekly runs, "
+    story.append(p("Margalla Traders, Islamabad — weekly runs, "
                    "2–22 November 2026 &nbsp;·&nbsp; SAMPLE delivery on "
                    "synthetic data", SMALL))
     story.append(p(
@@ -135,18 +135,18 @@ def main():
         "one back every week”.", BODY))
     story.append(p(
         "<b>What this is and is not.</b> Margalla Traders, the "
-        "customers, the products and the 1,860 sale lines are "
+        f"customers, the products and the {totals['rows_in']:,} sale lines are "
         "synthetic SAMPLE data, generated in this repo with a fixed "
         "seed — not a real shop's books. What is real is the "
         "pipeline: the same rules file, the same dictionary, the same "
         "run log and the same before/after report run unchanged on "
         "the client's real weekly file, and every number in this "
         "report is recomputed from the loaded data, never typed. "
-        "The 396 defects in the sample were planted on purpose so "
+        f"The {totals['total_defects']} defects in the sample were planted on purpose so "
         "the pipeline could be proven against them — it re-found "
-        "exactly those 396, no more, no fewer.", BODY))
+        f"exactly those {totals['total_defects']}, no more, no fewer.", BODY))
 
-    story.append(p("The three runs", H2))
+    story.append(p("The runs", H2))
     rows = []
     for r in runs:
         rows.append([
@@ -167,15 +167,11 @@ def main():
         rows, [16 * mm, 14 * mm, 13 * mm, 12 * mm, 13 * mm, 14 * mm,
                30 * mm, 30 * mm, 28 * mm], total_row=True))
     story.append(p(
-        "Read it across: the drops get cleaner as the weeks pass — "
-        f"defects fall {runs[0]['total_defects']} → "
-        f"{runs[1]['total_defects']} → {runs[2]['total_defects']}, and "
-        "the as-received DQ score climbs "
-        f"{runs[0]['dq_before_pct']:.2f}% → "
-        f"{runs[1]['dq_before_pct']:.2f}% → "
-        f"{runs[2]['dq_before_pct']:.2f}%. That is the service "
-        "working: the shop's file improves because the same rules "
-        "come back every week.", BODY))
+        "Read it across: defects by run — "
+        + ", ".join(f"{r['run_id']} {r['total_defects']}" for r in runs)
+        + "; as-received DQ by run — "
+        + ", ".join(f"{r['run_id']} {r['dq_before_pct']:.2f}%"
+                    for r in runs) + ".", BODY))
 
     story.append(p("The money bridge — it closes to the rupee", H2))
     story.append(p(
@@ -185,13 +181,9 @@ def main():
         f"{money(totals['revenue_after_pkr'])}. The {totals['duplicates_removed']} "
         "duplicate rows were the same sales counted twice — removing "
         "them is not lost revenue, it is double-counted revenue. "
-        f"Per run: week1 −{money(runs[0]['duplicate_revenue_pkr'])} "
-        f"({runs[0]['duplicate_revenue_pkr'] / runs[0]['revenue_before_pkr'] * 100:.2f}%), "
-        f"week2 −{money(runs[1]['duplicate_revenue_pkr'])} "
-        f"({runs[1]['duplicate_revenue_pkr'] / runs[1]['revenue_before_pkr'] * 100:.2f}%), "
-        f"week3 −{money(runs[2]['duplicate_revenue_pkr'])} "
-        f"({runs[2]['duplicate_revenue_pkr'] / runs[2]['revenue_before_pkr'] * 100:.2f}%).",
-        BODY))
+        "Per run: " + ", ".join(
+            f"{r['run_id']} -{money(r['duplicate_revenue_pkr'])}"
+            for r in runs) + ".", BODY))
     story.append(Image(str(OUT / "revenue_before_after.png"),
                        width=170 * mm, height=79 * mm))
     story.append(Image(str(OUT / "dq_trend.png"), width=170 * mm,
@@ -220,12 +212,12 @@ def main():
     rows.append(["TOTAL", *[sum(d["n"] for d in defects
                                 if d["run_id"] == r["run_id"])
                            for r in runs], totals["total_defects"]])
-    story.append(table(["Defect class", "week1", "week2", "week3", "Total"],
+    story.append(table(["Defect class", *[r["run_id"] for r in runs], "Total"],
                        rows, [86 * mm, 20 * mm, 20 * mm, 20 * mm, 20 * mm],
                        total_row=True))
     story.append(p(
         "Every defect is named by sale in outputs/defects.csv and in "
-        "the workbook's Defect Register — 396 rows, one per defect. "
+        f"the workbook's Defect Register — {totals['total_defects']} rows, one per defect. "
         "Nothing is fixed silently: a rewritten spelling, a parsed "
         "amount and a blanked email are each logged with the raw "
         "value, the clean value and the action.", BODY))
@@ -240,7 +232,7 @@ def main():
             f"{dq[(r['run_id'], dim)]['before_pct']:.2f}% → "
             f"{dq[(r['run_id'], dim)]['after_pct']:.2f}%"
             for r in runs])
-    story.append(table(["Dimension", "week1", "week2", "week3"], rows,
+    story.append(table(["Dimension", *[r["run_id"] for r in runs]], rows,
                        [42 * mm, 43 * mm, 43 * mm, 43 * mm]))
     story.append(p(
         "Definitions (stored with every run in dq_scores): "
@@ -254,8 +246,8 @@ def main():
 
     story.append(p("Quarantine and returns — what was NOT deleted", H2))
     story.append(p(
-        f"{totals['rows_quarantined']} rows were quarantined — one per "
-        "week with a blank qty and amount — listed below with their "
+        f"{totals['rows_quarantined']} rows were quarantined — "
+        "listed below with their "
         "reasons and never filled in. A real client sends the missing "
         "values and the next run cleans the row. "
         + " ".join(
@@ -271,10 +263,10 @@ def main():
     story.append(p("Idempotency — re-running a drop changes nothing", H2))
     story.append(p(
         "The runner records the SHA-256 of every drop it completes. "
-        "Re-running all three drops after the first run logged three "
+        "Re-running the drops after the first run logged "
         f"skipped_duplicate attempts "
         f"({totals['runs_skipped_duplicate']} in the run log) and "
-        "changed nothing: the run log still holds 3 completed runs, "
+        f"changed nothing: the run log still holds {len(runs)} completed runs, "
         "the clean files are byte-identical (same SHA-256), and total "
         "revenue after cleaning is still "
         f"{money(totals['revenue_after_pkr'])}. A scheduled job that "
@@ -309,7 +301,7 @@ def main():
         "missing, not filled in.", BODY))
     story.append(p("Next steps", H2))
     story.append(p(
-        "1. Confirm the 12 quarantined rows against the paper bills "
+        f"1. Confirm the {totals['rows_quarantined']} quarantined rows against the paper bills "
         "— send the missing qty/price and the pack re-cleans them. "
         "2. Re-send the blank emails so the next file is complete. "
         "3. Keep sending the weekly file in the same columns — the "
