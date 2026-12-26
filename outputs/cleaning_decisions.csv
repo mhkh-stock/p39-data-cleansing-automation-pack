@@ -84,11 +84,11 @@ week1,82,WEEK1-D002,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0014
 week1,83,WEEK1-D003,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0276 (order ORD-WEEK1-0070), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,1018.0
 week1,84,WEEK1-D004,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0254 (order ORD-WEEK1-0357), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,1922.0
 week1,85,WEEK1-D005,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK1-0126 (order ORD-WEEK1-0194), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,6168.0
-week1,86,WEEK1-0006,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week1,87,WEEK1-0019,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week1,88,WEEK1-0190,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week1,89,WEEK1-0319,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week1,90,WEEK1-0487,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,86,WEEK1-0006,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,87,WEEK1-0019,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,88,WEEK1-0190,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,89,WEEK1-0319,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week1,90,WEEK1-0487,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
 week1,91,WEEK1-0024,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
 week1,92,WEEK1-0162,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
 week1,93,WEEK1-0402,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
@@ -229,10 +229,10 @@ week2,65,WEEK2-D001,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0399
 week2,66,WEEK2-D002,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0265 (order ORD-WEEK2-0263), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,3663.0
 week2,67,WEEK2-D003,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0464 (order ORD-WEEK2-0101), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,638.0
 week2,68,WEEK2-D004,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK2-0334 (order ORD-WEEK2-0182), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,2692.0
-week2,69,WEEK2-0171,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week2,70,WEEK2-0542,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week2,71,WEEK2-0580,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week2,72,WEEK2-0604,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,69,WEEK2-0171,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,70,WEEK2-0542,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,71,WEEK2-0580,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week2,72,WEEK2-0604,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
 week2,73,WEEK2-0327,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
 week2,74,WEEK2-0584,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
 week2,75,WEEK2-0615,2026-11,negative_qty_return,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
@@ -346,9 +346,9 @@ week3,53,WEEK3-0484,2026-11,exact_duplicate,(whole row),identical copy of the sa
 week3,54,WEEK3-D001,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK3-0419 (order ORD-WEEK3-0173), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,18543.0
 week3,55,WEEK3-D002,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK3-0430 (order ORD-WEEK3-0208), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,20100.0
 week3,56,WEEK3-D003,2026-11,fuzzy_duplicate,(whole row),"same sale as WEEK3-0607 (order ORD-WEEK3-0233), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,9603.0
-week3,57,WEEK3-0258,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week3,58,WEEK3-0281,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
-week3,59,WEEK3-0346,2026-11,missing_qty_price,qty / line_amount_pkr,missing qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week3,57,WEEK3-0258,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week3,58,WEEK3-0281,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
+week3,59,WEEK3-0346,2026-11,missing_qty_price,qty / line_amount_pkr,missing/unparseable qty and line_amount_pkr,quarantined — never invented,quarantined — never invented,0.0
 week3,60,WEEK3-0120,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
 week3,61,WEEK3-0211,2026-11,negative_qty_return,qty,-1,-1,"kept as a return, flagged return_flag=1",0.0
 week3,62,WEEK3-0006,2026-11,phone_format,phone,0362.4838055,0362-4838055,reformatted to 03XX-XXXXXXX,0.0

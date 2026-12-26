@@ -94,4 +94,4 @@ same pipeline on the client's own file.
 - Revenue PKR 19,645,756 → PKR 19,196,237 — PKR 449,519 (2.29%) was the same sales counted twice
 - Data-quality score 98.49% → 99.98% on average; the files get cleaner every week (defects 162 → 129 → 105)
 - Idempotency proven: re-running all 3 drops changed nothing — 3 runs skipped as duplicates, clean files byte-identical
-- 232 verification checks, 0 failures
+- 237 verification checks, 0 failures

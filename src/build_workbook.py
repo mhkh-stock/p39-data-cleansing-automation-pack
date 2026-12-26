@@ -173,7 +173,7 @@ def main():
         ("Best DQ after % (MAXIFS)", f'=_xlfn.MAXIFS(\'Run History\'!'
          f'M3:M{last},\'Run History\'!O3:O{last},"completed")',
          "Best single run, among completed runs only"),
-        ("Worst revenue removed % (MINIFS)", f'=_xlfn.MINIFS('
+        ("Cleanest revenue removed % (MINIFS)", f'=_xlfn.MINIFS('
          f'\'Run History\'!K3:K{last},\'Run History\'!O3:O{last},"completed")',
          "Cleanest single run by duplicate money"),
         ("Median DQ after % (AGGREGATE)", f'=_xlfn.AGGREGATE(12,6,'

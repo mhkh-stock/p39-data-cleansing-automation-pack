@@ -295,8 +295,7 @@ Four SQL files sit in `sql/`. The client keeps them:
 The workbook's Summary sheet holds 16 KPI rows. Fifteen are live formulas over the Run History sheet. One, re-runs skipped, is a value written by the builder. The
 formulas use SUM, AVERAGE, and COUNTA, plus three post-2007 functions written with the `_xlfn.` prefix, or LibreOffice shows an error: MAXIFS for the best DQ after
 among completed runs, MINIFS over revenue removed percent, and AGGREGATE function 12 for the median DQ after. The Run History TOTAL row and the Defects by Run totals
-are also live SUM formulas. The register, quarantine, and dictionary sheets hold values. Section 8 lists each sheet. Section 12 notes one wrong label: the MINIFS row is
-titled "Worst revenue removed %", but MIN returns the smallest percent, which is the cleanest run by duplicate money, not the worst.
+are also live SUM formulas. The register, quarantine, and dictionary sheets hold values. Section 8 lists each sheet. Section 12 notes the MINIFS row's label: "Cleanest revenue removed %", because MIN returns the smallest percent, the cleanest run by duplicate money.
 
 ## 8. Outputs
 
@@ -372,8 +371,7 @@ the 4-page report are expected values. On a client's real file, those checks fai
 tests new input shapes. Second, the suite needs the built outputs. On a fresh clone, before the build steps, it stops early. Without the LibreOffice recalc copy, the
 workbook group reports a failure and the rest of that group does not run. The reproduce steps in section 10 run the recalc before the checks.
 
-The README states 237 checks. That is correct. The pipeline guide and the package note still say 232. They predate the 5 variant-input checks. I use 237 in this
-document, because that is what the suite runs.
+The README, the pipeline guide, and the package note all state 237 checks, which is what the suite runs.
 ## 10. How to run / reproduce
 
 From a fresh clone, five steps rebuild everything. Python 3.12 and LibreOffice are required. LibreOffice is not in `requirements.txt`. It is needed for step 4's recalc,
@@ -507,9 +505,7 @@ What this pack does not do, stated plainly:
   table lists every quarantined row, which suits 12 rows and would not suit hundreds. Numbers follow the data. Labels do not.
 - The generator overwrites. Run over a client's drops, it replaces them with sample data, and also replaces the manifest, the dictionary, and the dictionary document.
   The pipeline guide's reuse steps point at the generator. The README's reuse steps do not. Follow the README.
-- Two documents carry a stale check count. The pipeline guide and the package note say 232 checks. The suite runs 237. The README says 237, which is correct.
-- The workbook's MINIFS row is mislabelled "Worst revenue removed %". MIN returns the smallest percent, the cleanest run by duplicate money. The note beside it says so.
-  The title does not.
+- The workbook's MINIFS row is labelled "Cleanest revenue removed %": MIN returns the smallest percent, the cleanest run by duplicate money.
 - There are no foreign keys and no indexes. The audit tables are keyless `CREATE TABLE ... AS SELECT` results. For three weekly drops this is fine. It is not a design I
   would scale unchanged.
 - Run timestamps are local time with no timezone, at one-second precision. In the sample, each run starts and finishes inside the same second or the next.

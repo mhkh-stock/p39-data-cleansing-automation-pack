@@ -130,12 +130,14 @@ python3 src/build_workbook.py  # outputs/run_log_workbook_SAMPLE.xlsx
 python3 src/recalc.py          # LibreOffice recalc -> outputs/.recalc/
 python3 src/build_report.py    # outputs/before_after_report_SAMPLE.pdf
 python3 src/build_guide.py     # docs/pipeline_guide.pdf
-python3 src/checks.py          # verification suite — expect 232 checks, 0 failures
+python3 src/checks.py          # verification suite — expect 237 checks, 0 failures
 ```
 
 To reuse it for a real client: replace `data/raw/drops/` with
 their weekly files (same 14 columns), keep the rules file and the
-dictionary, then re-run steps 2–9. The pipeline, the workbook and
+dictionary, then re-run from `src/load_data.py` onward (skip
+`src/generate_data.py` — it regenerates the SAMPLE drops and would
+overwrite the client's files). The pipeline, the workbook and
 the PDF rebuild themselves from the new drops. The `.db` file is
 never committed; it rebuilds from the scripts. To add week 4:
 drop the file in the watch folder and run the pipeline — the
